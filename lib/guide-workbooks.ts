@@ -1,3 +1,4 @@
+import {buildingPermitsGuide,buildingPermitsWorkbook} from './building-permits-november-2026';
 import {housingExpectationsGuide,housingExpectationsWorkbook} from './housing-expectations-november-2026';
 import {socialRentalGuide,socialRentalWorkbook} from './social-rental-november-2026';
 import {propertyTaxGuide,propertyTaxWorkbook} from './property-tax-november-2026';
@@ -20,6 +21,7 @@ import {urbanGuideWorkbook} from './urban-article';
 import {urbanSlug} from './urban-sources';
 export type GuideWorkbook={question:string;deliverable:string;rows:{finding:string;evidence:string;action:string}[]};
 export const guideWorkbooks:Record<string,GuideWorkbook>={
+ [buildingPermitsGuide.slug]:buildingPermitsWorkbook,
  [housingExpectationsGuide.slug]:housingExpectationsWorkbook,
  [socialRentalGuide.slug]:socialRentalWorkbook,
  [propertyTaxGuide.slug]:propertyTaxWorkbook,
