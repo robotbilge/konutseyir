@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<rect width="1080" height="1350" fill="#092b23"/>
+<rect x="52" y="52" width="976" height="1246" rx="46" fill="#f5faf7"/>
+<rect x="94" y="88" width="892" height="101" rx="22" fill="#09684b"/>
+<text x="540" y="153" font-family="DejaVu Sans" font-size="51" font-weight="bold" text-anchor="middle" fill="#ffffff">KonutSeyir</text>
+<text x="540" y="266" font-family="DejaVu Sans" font-size="30" text-anchor="middle" fill="#34594b">EKİM 2026 · GEÇEN YILIN AYNI AYINA GÖRE</text>
+<text x="540" y="349" font-family="DejaVu Sans" font-size="65" font-weight="bold" text-anchor="middle" fill="#07392d">YAZLIK BÖLGELERDE</text>
+<text x="540" y="429" font-family="DejaVu Sans" font-size="76" font-weight="bold" text-anchor="middle" fill="#bb3f32">SATIŞLAR ÇAKILDI!</text>
+<rect x="104" y="478" width="872" height="218" rx="28" fill="#e2eee8"/>
+<text x="540" y="532" font-family="DejaVu Sans" font-size="34" font-weight="bold" text-anchor="middle" fill="#174d3b">KIYI İLÇELERİNDE YILLIK DÜŞÜŞ</text>
+<text x="175" y="593" font-family="DejaVu Sans" font-size="35" fill="#1e4437">BODRUM</text>
+<text x="900" y="593" font-family="DejaVu Sans" font-size="43" font-weight="bold" text-anchor="end" fill="#a93730">%44,2 ↓</text>
+<text x="175" y="642" font-family="DejaVu Sans" font-size="35" fill="#1e4437">KUŞADASI</text>
+<text x="900" y="642" font-family="DejaVu Sans" font-size="43" font-weight="bold" text-anchor="end" fill="#a93730">%36,3 ↓</text>
+<rect x="104" y="730" width="872" height="323" rx="28" fill="#ffffff" stroke="#d6e6dc" stroke-width="4"/>
+<text x="540" y="796" font-family="DejaVu Sans" font-size="34" font-weight="bold" text-anchor="middle" fill="#174d3b">İLLERE GÖRE KONUT SATIŞLARI</text>
+<text x="154" y="862" font-family="DejaVu Sans" font-size="35" fill="#1e4437">ÇANAKKALE</text><text x="922" y="862" font-family="DejaVu Sans" font-size="41" font-weight="bold" text-anchor="end" fill="#ad4034">%41,1 ↓</text>
+<text x="154" y="918" font-family="DejaVu Sans" font-size="35" fill="#1e4437">MUĞLA</text><text x="922" y="918" font-family="DejaVu Sans" font-size="41" font-weight="bold" text-anchor="end" fill="#ad4034">%33,1 ↓</text>
+<text x="154" y="974" font-family="DejaVu Sans" font-size="35" fill="#1e4437">BALIKESİR</text><text x="922" y="974" font-family="DejaVu Sans" font-size="41" font-weight="bold" text-anchor="end" fill="#ad4034">%27,8 ↓</text>
+<rect x="104" y="1081" width="872" height="115" rx="23" fill="#09684b"/>
+<text x="540" y="1128" font-family="DejaVu Sans" font-size="34" font-weight="bold" text-anchor="middle" fill="#ffffff">KONUT PİYASASINDA NELER OLUYOR?</text>
+<text x="540" y="1170" font-family="DejaVu Sans" font-size="28" text-anchor="middle" fill="#ffffff">Analiz için profildeki bağlantıya git</text>
+<text x="540" y="1245" font-family="DejaVu Sans" font-size="23" text-anchor="middle" fill="#48655b">Kaynak: TÜİK Ekim 2026 · Kıyı ilçeleri: haber derlemeleri</text>
+</svg>
