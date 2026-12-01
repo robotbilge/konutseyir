@@ -66,3 +66,5 @@ test('city HTML provides official initial values and distinguishes missing distr
   }else assert.match(html,/doğrulanmış ilçe satış listesi henüz mevcut değil/,slug);
  }
 });
+
+test('land analysis page is crawlable, linked from navigation and states source limits',()=>{const html=readFileSync('dist/arsa-analizi/index.html','utf8'),routes=readFileSync('src/routes.tsx','utf8'),nav=readFileSync('components/site-chrome.tsx','utf8');assert.match(html,/<title>Arsa Analizi/);assert.match(html,/KAKS/);assert.match(html,/m² emsali kullanıcı tarafından girilir/);assert.match(html,/parselsorgu\.tkgm\.gov\.tr/);assert.ok(readFileSync('dist/sitemap.xml','utf8').includes('https://konutseyir.com/arsa-analizi'));assert.match(routes,/\/arsa-analizi/);assert.match(nav,/\["Arsa Analizi","\/arsa-analizi\/"\]/);assert.doesNotMatch(nav,/Konutunu analiz et/)});

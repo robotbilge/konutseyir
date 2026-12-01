@@ -4,6 +4,7 @@ import {AnalyticsConsent} from './analytics-consent';
 
 const navItems=[
  ["Konut Analizi","/ev-analizi/"],
+ ["Arsa Analizi","/arsa-analizi/"],
  ["Hesap Araçları","/hesaplama/"],
  ["Karşılaştır","/karsilastir/"],
  ["Şehirler","/sehirler/"],
@@ -18,7 +19,7 @@ export function Header({back=false}:{back?:boolean}){
    <div className="header-brand-block"><a className="brand" href="/" aria-label="KonutSeyir ana sayfa"><span><Building2 size={20}/></span><span>Konut<b>Seyir</b></span></a><span className="header-brand-tagline">Kamu Verileriyle Karar Destek Platformu</span></div>
    <button className="menu-button" type="button" aria-label={open?"Menüyü kapat":"Menüyü aç"} aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?<X/>:<Menu/>}</button>
    <nav className={open?"open":""} aria-label="Ana menü">{navItems.map(([label,href])=><a key={href} href={href} onClick={()=>setOpen(false)}>{label}</a>)}</nav>
-   <a className="network-link" href="https://altinseyir.com/hesaplama#araclar" target="_blank" rel="noopener noreferrer" title="Altın fiyatları ve altın hesaplama araçları"><Coins size={16}/> Altın araçları <ArrowUpRight size={14}/></a><a className="header-cta" href="/ev-analizi/">Konutunu analiz et <ArrowUpRight size={16}/></a>
+   <a className="network-link" href="https://altinseyir.com/hesaplama#araclar" target="_blank" rel="noopener noreferrer" title="Altın fiyatları ve altın hesaplama araçları"><Coins size={16}/> Altın araçları <ArrowUpRight size={14}/></a>
   </div>
   {back&&<div className="backbar"><button className="header-back" type="button" onClick={()=>{if(history.length>1)history.back();else location.assign('/')}}><ArrowLeft size={18}/> Geri</button></div>}
  </header>
@@ -44,7 +45,7 @@ export function Footer(){return <footer className="site-footer">
    <div className="footer-social"><InstagramLink/></div>
   </div>
   <div className="footer-nav">
-   <div><strong>Hesap Araçları</strong><a href="/ev-analizi/">Konut yatırım analizi</a><a href="/hesaplama/mevduat/">Net mevduat getirisi</a><a href="/kredi-hesaplama/#maksimum-butce">Bütçeye göre konut tutarı</a><a href="/hesaplama/kira-carpani/">Kira çarpanı</a><a href="/hesaplama/net-kira/">Net kira getirisi</a><a href="/hesaplama/kira-artis-orani/">Kira artış oranı</a><a href="/hesaplama/tapu-harci/">Tapu harcı</a><a href="/hesaplama/emlak-komisyonu/">Emlakçı komisyonu</a><a href="/kredi-hesaplama/">Konut kredisi</a></div>
+   <div><strong>Hesap Araçları</strong><a href="/ev-analizi/">Konut yatırım analizi</a><a href="/arsa-analizi/">Arsa analizi</a><a href="/hesaplama/mevduat/">Net mevduat getirisi</a><a href="/kredi-hesaplama/#maksimum-butce">Bütçeye göre konut tutarı</a><a href="/hesaplama/kira-carpani/">Kira çarpanı</a><a href="/hesaplama/net-kira/">Net kira getirisi</a><a href="/hesaplama/kira-artis-orani/">Kira artış oranı</a><a href="/hesaplama/tapu-harci/">Tapu harcı</a><a href="/hesaplama/emlak-komisyonu/">Emlakçı komisyonu</a><a href="/kredi-hesaplama/">Konut kredisi</a></div>
    <div><strong>Araştırma</strong><a href="/karsilastir/">TÜİK geçmiş getirileri</a><a href="/hesaplama/altin-bazli-konut/">Konutun altın karşılığı</a><a href="/sehirler/">Şehir konut verileri</a><a href="/karar-araclari/#net-satis">Net satış tutarı</a><a href="/kontrol-listesi/">Alım kontrol listesi</a><a href="/kentsel-donusum/">Kentsel dönüşüm bütçesi</a><a href="/resmi-kontroller/">Resmî kontroller</a><a href="/rehber/">Makaleler</a><a href="/haberler">Emlak gündemi</a></div>
    <div><strong>KonutSeyir</strong><a href="/hakkimizda/">Hakkımızda</a><a href="/veri/">Veri kaynakları</a><a href="/yayin-ilkeleri/">Yayın ilkeleri</a><a href="/iletisim/">İletişim</a><a href="/gizlilik/">Gizlilik</a><a href="/cerez-politikasi/">Çerez politikası</a><a href="/kullanim-kosullari/">Kullanım koşulları</a></div>
   </div>

@@ -57,6 +57,7 @@ export default function Home(){return <><Header/><main className="home-page">
         <article><img className="home-path-image" src="/images/articles/home-documents.jpg" alt="Ev satışına hazırlık için tapu ve belge kontrolü" width="1200" height="720" loading="lazy" decoding="async"/><p className="eyebrow">EVİMİ SATACAĞIM</p><h3>Satışı hazırlayın, tutarı görün</h3><p>Satış fiyatından borç ve giderleri düşün; tapu ve resmî kayıt kontrollerini tamamlayın.</p><a className="home-path-primary" href="/karar-araclari#net-satis">Net satış tutarını hesapla <ArrowUpRight size={16}/></a><div><a href="/hesaplama/tapu-harci">Tapu gideri</a><a href="/resmi-kontroller">Resmî kontroller</a></div></article>
       </div>
     </section>
+    <a className="home-land-entry" href="/arsa-analizi/"><span><b>ARSA ALACAĞIM</b><small>m² fiyatını kendi emsallerinizle kıyaslayın; KAKS/TAKS ve tapu kontrollerine geçin.</small></span><strong>Arsa analizini aç <ArrowUpRight size={16}/></strong></a>
     <section className="home-renewal" aria-labelledby="home-renewal-title">
       <div className="home-renewal-copy">
         <p className="eyebrow">KENTSEL DÖNÜŞÜM</p>
