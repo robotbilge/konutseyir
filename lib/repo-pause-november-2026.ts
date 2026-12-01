@@ -2,10 +2,10 @@ export const repoPauseGuide={
  slug:'tcmb-repo-arasi-sabit-konut-kredisi-taksiti',
  title:'TCMB repo arası: Konut kredisi taksitiniz otomatik artar mı?',
  summary:'26 Kasım TCMB kararlarını mevcut sabit faizli krediyle yeni banka teklifinden ayırın. Taksit rezervini iki açık varsayım ve belge kontrolüyle sınayın.',
- publishedAt:'2026-11-30',updatedAt:'2026-11-30',
+ publishedAt:'2026-12-01',updatedAt:'2026-12-01',
  body:[
   'TCMB, 26 Kasım 2026 tarihli 2026-51 sayılı duyurusuyla bir hafta vadeli repo ihalelerine geçici ara verdi. Aynı gün 2026-52 sayılı duyuruda TL mevduat için tesis edilen zorunlu karşılıklara ödenen faiz veya telafi tutarının, ağırlıklı ortalama fonlama maliyetinin %86’sı yerine %90’ı üzerinden belirleneceğini açıkladı. İkinci karardaki %90, vatandaşa sunulan mevduat faizi veya konut kredisi oranı değildir.',
-  '30 Kasım itibarıyla konut alıcısının bu haberden çıkarması gereken soru, bütün kredilerin hemen pahalanıp pahalanmadığından önce gelir: Kullandığınız sözleşme mi var, yoksa henüz yeni teklif mi topluyorsunuz? Bu ayrımı yapmadan haber başlığını mevcut taksite uygulamak hatalı olur. Aşağıda kararın kapsamını, sözleşme kontrolünü ve yeni kredi bütçesinde kullanılabilecek öğretici bir dayanıklılık hesabını birlikte ele alıyoruz.'
+  '1 Aralık 2026 itibarıyla konut alıcısının bu haberden çıkarması gereken soru, bütün kredilerin hemen pahalanıp pahalanmadığından önce gelir: Kullandığınız sözleşme mi var, yoksa henüz yeni teklif mi topluyorsunuz? Bu ayrımı yapmadan haber başlığını mevcut taksite uygulamak hatalı olur. Aşağıda kararın kapsamını, sözleşme kontrolünü ve yeni kredi bütçesinde kullanılabilecek öğretici bir dayanıklılık hesabını birlikte ele alıyoruz.'
  ]
 };
 export const repoPauseSections=[
@@ -35,9 +35,9 @@ export const repoPauseEvidence={takeaways:[
  'Mevcut sözleşmenin faiz türü ile yeni kredi teklifini ayırın; sabit faiz kuralını bütün yan giderlerin sabitliğiyle karıştırmayın.',
  '2 milyon TL/120 ay öğretici örnekte aylık %3,00 ile %3,20 arasındaki taksit farkı yaklaşık 3.715 TL’dir; ek giderler hariçtir.'
 ],sources:[
- {label:'TCMB · Türk Lirası Likidite Yönetimi duyurusu (2026-51)',url:'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Duyurular/Basin/2026/DUY2026-51',scope:'26 Kasım 2026. Bir hafta vadeli repo ihalelerine geçici ara kararı; bireysel konut kredisi fiyatı ilanı değildir. Kontrol: 30 Kasım 2026.'},
+ {label:'TCMB · Türk Lirası Likidite Yönetimi duyurusu (2026-51)',url:'https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB%2BTR/Main%2BMenu/Duyurular/Basin/2026/DUY2026-51',scope:'26 Kasım 2026. Bir hafta vadeli repo ihalelerine geçici ara kararı; bireysel konut kredisi fiyatı ilanı değildir. Kontrol: 1 Aralık 2026.'},
  {label:'TCMB · Makroihtiyati Çerçeve duyurusu (2026-52)',url:'https://www.tcmb.gov.tr/wps/wcm/connect/1ac76266-65fc-4470-8004-0e91fb58849e/DUY2026-52.pdf?MOD=AJPERES',scope:'26 Kasım 2026. TL mevduat zorunlu karşılıklarına faiz/telafi ödemesinin fonlama maliyetine göre hesaplanması; %86 ve %90 müşteri mevduat getirisi değildir.'},
- {label:'Ticaret Bakanlığı · Konut Finansmanı Sözleşmeleri Yönetmeliği, madde 14',url:'https://tuketici.ticaret.gov.tr/data/5e819a8e13b876a1b04c7a4a/Konut%20Finansman%C4%B1%20S%C3%B6zle%C5%9Fmeleri%20Y%C3%B6netmeli%C4%9Fi.pdf',scope:'Sabit/değişken faiz, ayarlama ve ödeme planı bildirimi kuralları. 30 Kasım 2026 kontrolü. Bireysel sözleşme uyuşmazlığı değerlendirmesi yerine geçmez.'},
+ {label:'Ticaret Bakanlığı · Konut Finansmanı Sözleşmeleri Yönetmeliği, madde 14',url:'https://tuketici.ticaret.gov.tr/data/5e819a8e13b876a1b04c7a4a/Konut%20Finansman%C4%B1%20S%C3%B6zle%C5%9Fmeleri%20Y%C3%B6netmeli%C4%9Fi.pdf',scope:'Sabit/değişken faiz, ayarlama ve ödeme planı bildirimi kuralları. 1 Aralık 2026 kontrolü. Bireysel sözleşme uyuşmazlığı değerlendirmesi yerine geçmez.'},
  {label:'Anadolu Ajansı · İki TCMB kararının haber doğrulaması',url:'https://www.aa.com.tr/tr/ekonomi/tcmbden-turk-lirasi-likidite-yonetimi-ve-zorunlu-karsiliklara-iliskin-yeni-adimlar/4139619',scope:'26 Kasım 2026. Karar tarihi ve kapsamının çapraz kontrolü. Makaledeki aylık %3,00/%3,20 ve 70.000 TL varsayımları piyasa verisi değildir.'}
 ]};
 export const repoPauseWorkbook={question:'Repo haberi karşısında hangi belge ve nakit hesabını kontrol etmelisiniz?',deliverable:'Mevcut sözleşme türü veya yeni teklif tarihi, ödeme planı, yan giderler ve taksit sonrası rezervi ayrı gösteren dosya.',rows:[
