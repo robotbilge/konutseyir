@@ -1,3 +1,4 @@
+import {rentCpiGuide,rentCpiEvidence} from './rent-cpi-december-2026';
 import {repoPauseGuide,repoPauseEvidence} from './repo-pause-november-2026';
 import {buildingPermitsGuide,buildingPermitsEvidence} from './building-permits-november-2026';
 import {housingExpectationsGuide,housingExpectationsEvidence} from './housing-expectations-november-2026';
@@ -24,6 +25,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:string[];sources:EditorialSource[]}>= {
+ [rentCpiGuide.slug]:rentCpiEvidence,
  [repoPauseGuide.slug]:repoPauseEvidence,
  [buildingPermitsGuide.slug]:buildingPermitsEvidence,
  [housingExpectationsGuide.slug]:housingExpectationsEvidence,
