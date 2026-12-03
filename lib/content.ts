@@ -1,3 +1,4 @@
+import {rentBudgetGuide,rentBudgetSections} from './rent-budget-december-2026';
 import {rentCpiGuide,rentCpiSections} from './rent-cpi-december-2026';
 import {repoPauseGuide,repoPauseSections} from './repo-pause-november-2026';
 import {buildingPermitsGuide,buildingPermitsSections} from './building-permits-november-2026';
@@ -160,12 +161,13 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
- rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide
+ rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide
 ] as const;
 
 export type GuideSection={heading:string;paragraphs:string[];bullets?:string[]};
 
 export const guideExpansions:Record<string,GuideSection[]>={
+ [rentBudgetGuide.slug]:rentBudgetSections,
  [rentCpiGuide.slug]:rentCpiSections,
  [repoPauseGuide.slug]:repoPauseSections,
  [buildingPermitsGuide.slug]:buildingPermitsSections,

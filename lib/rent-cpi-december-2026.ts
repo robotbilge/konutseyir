@@ -1,9 +1,10 @@
 export const rentCpiGuide={
  slug:'kira-artisinda-hangi-tufe-satiri-aralik-2026',
  title:'Aralık kirasını hesaplarken hangi TÜFE satırını seçmelisiniz?',
- summary:'Aylık TÜFE, yıllık enflasyon ve 12 aylık ortalama aynı oran değildir. Açıklanmamış Aralık oranını kullanmadan, yanlış satırın kira bütçesine etkisini örnekle görün.',
- publishedAt:'2026-12-02',updatedAt:'2026-12-02',
+ summary:'Aylık TÜFE, yıllık enflasyon ve 12 aylık ortalama aynı oran değildir. Veri dönemi ile yenileme tarihini ayırın; yanlış satırın kira bütçesine etkisini örnekle görün.',
+ publishedAt:'2026-12-02',updatedAt:'2026-12-03',
  body:[
+  'Güncellik notu — 3 Aralık 2026: Kasım TÜFE bülteni yayımlandı; on iki aylık ortalamalara göre değişim %31,13 oldu. Aşağıdaki metin 2 Aralık hazırlık aşamasını ve Ekim verisiyle satır seçimi örneğini korur; “henüz yayımlanmadı” ifadeleri o tarih içindir. Yeni dönem nakit hesabı için Makaleler’deki “Aralık kira artış sınırı %31,13” yazısını okuyun.',
   '2 Aralık 2026 itibarıyla TÜİK’in Kasım ayı TÜFE bülteni henüz yayımlanmadı. Son açıklanan Ekim bülteninde aylık değişim %2,58, yıllık değişim %29,77 ve on iki aylık ortalamalara göre değişim %31,23. Bunlar aynı tablodaki farklı ölçülerdir. %31,23’ü yeni açıklanmış Aralık kira artış oranı diye paylaşmak, veri dönemi ile uygulama takvimini karıştırır.',
   'TÜİK’in 3 Kasım tarihli bülteni, bir sonraki yayını 3 Aralık 2026 olarak duyuruyor; Anadolu Ajansının 29 Kasım ekonomi takvimi de bu tarihi doğruluyor. Açıklama öncesinde yapılabilecek yararlı iş oran tahmin etmek değil, doğru satırı seçen bir hesap dosyası hazırlamaktır. Bu yazı mevcut TL konut kirasının olağan yenileme kontrolünü ele alır; yeni kiracıya ilk fiyat belirleme, beş yıl sonrası kira tespiti ve bireysel uyuşmazlıklar ayrıca değerlendirilmelidir.'
  ]
