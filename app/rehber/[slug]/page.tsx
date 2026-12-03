@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ "aralik-2026-kira-artisi-butce-acigi":{title:"Kendi kiranızla hesaplayın",text:"Mevcut tutarı, dönemi ve sözleşme koşullarını doğrulayarak yeni kira hesabını kontrol edin.",href:"/hesaplama/kira-artis-orani/",label:"Kira artışı aracını aç →"},
  "emlak-vergisi-ikinci-taksit-2026-kira-rezervi":{title:"Yıllık gideri net kiraya ekleyin",text:"Belediyeden doğruladığınız yıllık emlak vergisini malik giderleri içinde bir kez sayın.",href:"/hesaplama/net-kira",label:"Net kira hesabını aç"},
  "sabit-taksit-konut-kampanyasi-ara-odeme":{title:"Satış bedeli dışındaki giderleri tamamlayın",text:"Taksitli ödeme takviminize ekleyeceğiniz başlangıç giderlerini ayrı hesaplayın; ara ödemeleri ikinci kez masraf saymayın.",href:"/hesaplama/alim-maliyeti",label:"Alım maliyeti hesabını aç →"},
  [urbanSlug]:{title:"Dönüşümde aylık nakit ihtiyacınızı görün",text:"Yazılı bedel, kira ve doğrulanmış destek takvimini aynı hesapta çalıştırın.",href:"/kentsel-donusum#donusum-butcesi",label:"Dönüşüm bütçesini aç →"},
