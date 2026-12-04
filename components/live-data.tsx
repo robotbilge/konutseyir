@@ -27,7 +27,7 @@ export function MarketSnapshot(){
 }
 
 function newsImageFor(_item:any,index:number){
- return ['/images/editorial/sales-radar.svg','/images/editorial/investment-returns.svg','/images/editorial/purchase-plan.svg'][index%3];
+ return ['/images/editorial/sales-radar.webp','/images/editorial/investment-returns.webp','/images/editorial/purchase-plan.webp'][index%3];
 }
 export function LatestNews(){
  const[items,setItems]=useState<any[]>([]);

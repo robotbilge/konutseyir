@@ -8,27 +8,27 @@ const dateFormat = new Intl.DateTimeFormat('tr-TR', {
 
 function articleVisual(guide: (typeof guidesByPublication)[number]) {
   if (guide.slug === 'arsa-imar-durumu-nasil-okunur') {
-    return {src:'/images/editorial/land-zoning.svg',alt:'Arsa parseli, plan sınırı ve yapılaşma koşullarını gösteren özgün çizim'};
+    return {src:'/images/editorial/land-zoning.webp',alt:'Ölçüm kazıkları bulunan arsayı gösteren temsili fotoğraf'};
   }
   if (guide.slug === 'ev-alirken-yonetim-plani-ve-apartman-kararlari') {
-    return {src:'/images/editorial/management-plan.svg',alt:'Apartman yönetim planı ve ortak giderleri gösteren özgün çizim'};
+    return {src:'/images/editorial/management-plan.webp',alt:'Apartman lobisindeki kat planı ve anahtarları gösteren temsili fotoğraf'};
   }
   const searchText = `${guide.title} ${guide.summary}`.toLocaleLowerCase('tr-TR');
   if (/tapu|ipotek|vergi|borç|miras|önalım|iskan|kat mülkiyeti|teminat|evrak|belge/.test(searchText)) {
     return {
-      src: '/images/editorial/purchase-plan.svg',
-      alt: 'Konut alımındaki belge kontrolünü gösteren özgün çizim',
+      src: '/images/editorial/purchase-plan.webp',
+      alt: 'Aydınlık bir dairede konut alım evrakları ve anahtarlar',
     };
   }
   if (/kira|kiracı|kiralama|depozito|kredi|faiz|getiri|hesap|mevduat|bütçe|maliyet|taksit/.test(searchText)) {
     return {
-      src: '/images/editorial/investment-returns.svg',
-      alt: 'Konut bütçesi, kira ve getiri karşılaştırmasını gösteren özgün çizim',
+      src: '/images/editorial/investment-returns.webp',
+      alt: 'Konut yatırımı için bütçe defteri, hesap makinesi ve anahtar',
     };
   }
   return {
-    src: '/images/editorial/sales-radar.svg',
-    alt: 'Şehir ve konut piyasası verilerini gösteren özgün çizim',
+    src: '/images/editorial/sales-radar.webp',
+    alt: 'Türkiye’de apartmanlardan oluşan şehir dokusu',
   };
 }
 

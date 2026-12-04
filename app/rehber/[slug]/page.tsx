@@ -4,8 +4,8 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
- 'arsa-imar-durumu-nasil-okunur':{src:'/images/editorial/land-zoning.svg',alt:'Parsel sınırı, plan katmanı ve teorik yapılaşma alanı çizimi',caption:'Harita ve imar ekranı ön inceleme sağlar; parsel için yetkili idareden güncel yazılı belge alın.'},
- 'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.svg',alt:'Apartman, yönetim planı ve ortak giderleri anlatan özgün çizim',caption:'Yönetim planı, kararlar ve işletme bütçesini satın alacağınız bağımsız bölümle eşleştirin.'}
+ 'arsa-imar-durumu-nasil-okunur':{src:'/images/editorial/land-zoning.webp',alt:'Ölçüm kazıkları bulunan boş arsa ve plan dosyası',caption:'Temsili görsel. Parsel hakkı için yetkili idareden güncel yazılı imar belgesi alın.'},
+ 'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
  "aralik-2026-kira-artisi-butce-acigi":{title:"Kendi kiranızla hesaplayın",text:"Mevcut tutarı, dönemi ve sözleşme koşullarını doğrulayarak yeni kira hesabını kontrol edin.",href:"/hesaplama/kira-artis-orani/",label:"Kira artışı aracını aç →"},
