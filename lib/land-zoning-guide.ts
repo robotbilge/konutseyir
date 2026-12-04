@@ -25,6 +25,11 @@ export const landZoningSections = [
   { heading: '4. Kapora öncesi yazılı cevap alın', paragraphs: [
     'Yetkili idareden tarih ve sayı taşıyan imar durumu/çap belgesini, yürürlükteki plan paftası ve notlarını, yol kotu ve terk bilgilerini isteyin. Parselde yapı ruhsatı bulunduğu söyleniyorsa ruhsatı veren idare, ruhsat tarihi, geçerliliği, proje eki ve ruhsatın mevcut durumunu kontrol edin. Eski ruhsatı yeni malik veya güncel proje için otomatik izin saymayın.',
     'Satış sözleşmesine, arsa bilgilerini ve belgelerin hangi tarihteki sürümünün esas alındığını açıkça yazın. İmar değişikliği, kamulaştırma, hisseli mülkiyet, sit/koruma, kıyı veya taşkın kısıtı gibi başlıkları ilgili kurumdan ayrıca sorgulayın. Bir belgeye ulaşılamıyorsa varsayım üzerinden kapora vermek yerine bağımsız şehir plancısı/mimar ve gayrimenkul hukuku uzmanından görüş alın.'
+  ] },
+  { heading: '5. Aynı bedeli farklı alan tanımlarıyla sınayın', paragraphs: [
+    'Öğretici bir senaryoda satış bedeli 4.200.000 TL, kayıtlı parsel alanı 500 m² olsun. Bu tanımla arsa birim bedeli 8.400 TL/m² çıkar. Yetkili idare ve teknik çalışma sonucunda 80 m² alanın terk edileceğinin doğrulandığını ve hesapta kullanılacak net alanın 420 m² olduğunun yazılı teyit edildiğini varsayalım. Aynı satış bedeli net alan üzerinden 10.000 TL/m² olur. İki sayı farklı alan tanımlarını ölçer; tek başına piyasa rayici veya teklif edilmesi gereken fiyat değildir.',
+    'Yalnız bu örnekte, yazılı koşulların emsal 0,60 katsayısını 420 m² net alana uygulattığını da varsayarsak teorik emsale dahil alan 252 m² bulunur. İlanın 500 × 0,60 = 300 m² hesabıyla aradaki fark 48 m²’dir. Bu, 252 m² büyüklüğünde bitmiş daire yapılabileceği veya satılabileceği anlamına gelmez. Emsal hesabının hangi alanı esas aldığı her parselde belgelerden doğrulanmalıdır; örnekteki terk miktarını başka arsaya taşımayın.',
+    'Karşılaştırma dosyanızda satış bedeli, kayıtlı yüzölçümü, varsayılan veya doğrulanan terk, net alan ve katsayının kaynağı ayrı sütunlarda yer alsın. Harç, altyapı ve proje giderlerini ayrıca listeleyin. Belgeler farklı tarihlere aitse önce sürümleri eşitleyin; belirsiz bir alanı hesap tablosunda kesin veri gibi kullanmayın.'
   ] }
 ] as const;
 
