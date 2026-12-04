@@ -22,10 +22,12 @@ import {installmentGuide,installmentGuideEvidence} from './installment-guide';
 import {energyGuide,energyGuideEvidence} from './energy-guide';
 import {urbanGuideEvidence} from './urban-article';
 import {urbanSlug,urbanSources} from './urban-sources';
+import {landZoningGuide,landZoningEvidence} from './land-zoning-guide';
+import {managementPlanGuide,managementPlanEvidence} from './management-plan-guide';
 export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
-export const guideEvidence:Record<string,{takeaways:string[];sources:EditorialSource[]}>= {
+export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
  [rentBudgetGuide.slug]:rentBudgetEvidence,
  [rentCpiGuide.slug]:rentCpiEvidence,
  [repoPauseGuide.slug]:repoPauseEvidence,
@@ -86,6 +88,8 @@ export const guideEvidence:Record<string,{takeaways:string[];sources:EditorialSo
  [saleChainGuide.slug]:saleChainGuideEvidence,
  [installmentGuide.slug]:installmentGuideEvidence,
  [energyGuide.slug]:energyGuideEvidence,
+ [landZoningGuide.slug]:landZoningEvidence,
+ [managementPlanGuide.slug]:managementPlanEvidence,
  [urbanSlug]:urbanGuideEvidence,
   "kira-carpani-nedir": {
     "takeaways": [

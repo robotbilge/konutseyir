@@ -27,7 +27,7 @@ export function MarketSnapshot(){
 }
 
 function newsImageFor(_item:any,index:number){
- return ['/images/articles/housing-market.jpg','/images/articles/housing-budget.jpg','/images/articles/home-documents.jpg'][index%3];
+ return ['/images/editorial/sales-radar.svg','/images/editorial/investment-returns.svg','/images/editorial/purchase-plan.svg'][index%3];
 }
 export function LatestNews(){
  const[items,setItems]=useState<any[]>([]);

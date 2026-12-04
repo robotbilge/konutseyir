@@ -13,12 +13,12 @@ test('homepage surfaces recent illustrated articles before user pathways and off
   assert.ok(articles>=0&&articles<notifications&&notifications<pathways,'homepage content order');
   assert.match(html,/class="home-hero-image"[^>]*src="\/images\/articles\/housing-market\.jpg"/);
   assert.equal([...home.matchAll(/className="home-path-image"/g)].length,3,'three user decision cards have imagery');
-  assert.match(home,/className="home-renewal-image"[^>]*src="\/images\/articles\/housing-market\.jpg"/);
-  assert.match(home,/className="home-sales-radar-image"[^>]*src="\/images\/articles\/housing-market\.jpg"/);
+  assert.match(home,/className="home-renewal-image"[^>]*src="\/images\/editorial\/urban-renewal\.svg"/);
+  assert.match(home,/className="home-sales-radar-image"[^>]*src="\/images\/editorial\/sales-radar\.svg"/);
   assert.match(home,/TÜRKİYE KONUT SATIŞ RADARI/);
   assert.match(liveData,/className="news-card-image"/);
   assert.match(liveData,/function newsImageFor\(_item:any,index:number\)/);
-  assert.match(liveData,/housing-market\.jpg','\/images\/articles\/housing-budget\.jpg','\/images\/articles\/home-documents\.jpg/);
+  assert.match(liveData,/sales-radar\.svg','\/images\/editorial\/investment-returns\.svg','\/images\/editorial\/purchase-plan\.svg/);
   const css=readFileSync('src/style.css','utf8');
   assert.match(css,/\.home-page>\.home-hero::before/);
   assert.match(css,/\.home-page>\.home-hero \.home-hero-image/);
@@ -40,10 +40,10 @@ test('homepage surfaces recent illustrated articles before user pathways and off
   const articleGrid=html.slice(articles,notifications);
   assert.equal([...articleGrid.matchAll(/class="latest-article-image"/g)].length,3);
   assert.equal([...articleGrid.matchAll(/class="latest-article-read"/g)].length,3);
-  for(const image of ['home-documents.jpg','housing-budget.jpg','housing-market.jpg']){
-    assert.ok(existsSync(`dist/images/articles/${image}`),image);
+  for(const image of ['purchase-plan.svg','investment-returns.svg','urban-renewal.svg','sales-radar.svg','land-zoning.svg','management-plan.svg']){
+    assert.ok(existsSync(`dist/images/editorial/${image}`),image);
   }
-  for(const [,image] of articleGrid.matchAll(/src="(\/images\/articles\/[^\"]+)"/g))assert.ok(existsSync(`dist${image}`),`${image}: rendered article image missing`);
-  assert.equal([...articleGrid.matchAll(/src="\/images\/articles\//g)].length,3);
+  for(const [,image] of articleGrid.matchAll(/src="(\/images\/editorial\/[^\"]+)"/g))assert.ok(existsSync(`dist${image}`),`${image}: rendered article image missing`);
+  assert.equal([...articleGrid.matchAll(/src="\/images\/editorial\//g)].length,3);
   assert.match(articleGrid,/alt="Konut/);
 });

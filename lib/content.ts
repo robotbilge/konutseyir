@@ -25,6 +25,8 @@ import {installmentGuide,installmentGuideSections} from './installment-guide';
 import {energyGuide,energyGuideSections} from './energy-guide';
 import {urbanGuide,urbanGuideSections} from './urban-article';
 import {urbanSlug} from './urban-sources';
+import {landZoningGuide,landZoningSections} from './land-zoning-guide';
+import {managementPlanGuide,managementPlanSections} from './management-plan-guide';
 export const cities=[
  {slug:"istanbul",name:"İstanbul",region:"İstanbul",note:"İstanbul’da ulaşım vaadini zamanla sınayın."},
  {slug:"ankara",name:"Ankara",region:"Ankara",note:"Ankara’da toplam aylık barınma giderini karşılaştırın."},
@@ -161,12 +163,12 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
- rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide
+ rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
 ] as const;
 
-export type GuideSection={heading:string;paragraphs:string[];bullets?:string[]};
+export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
-export const guideExpansions:Record<string,GuideSection[]>={
+export const guideExpansions:Record<string,readonly GuideSection[]>={
  [rentBudgetGuide.slug]:rentBudgetSections,
  [rentCpiGuide.slug]:rentCpiSections,
  [repoPauseGuide.slug]:repoPauseSections,
@@ -192,6 +194,8 @@ export const guideExpansions:Record<string,GuideSection[]>={
  [saleChainGuide.slug]:saleChainGuideSections,
  [installmentGuide.slug]:installmentGuideSections,
  [energyGuide.slug]:energyGuideSections,
+ [landZoningGuide.slug]:landZoningSections,
+ [managementPlanGuide.slug]:managementPlanSections,
  [urbanSlug]:urbanGuideSections,
   "kira-carpani-nedir": [
     {
