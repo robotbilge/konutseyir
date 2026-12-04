@@ -1,0 +1,13 @@
+İmar haritasında bir parseli görmek, o arsaya istediğiniz konutu yapabileceğiniz anlamına gelmez. Kapora öncesinde üç kontrolü birlikte yapın: İlandaki ada ve parseli kadastro kaydıyla eşleştirin, yürürlükteki planın notlarını okuyun, yetkili idareden güncel yazılı imar durumunu alın.
+
+Yeni örneğimizde 4.200.000 TL bedelli bir arsanın kayıtlı 500 m² alanı ile yazılı olarak doğrulandığı varsayılan 420 m² net alanı farklı birim bedeller üretir. Bu fark indirim veya fiyat tahmini değildir; hesabın paydası değişmiştir. Emsal çarpımı da satılabilir konut alanını garanti etmez. Terk, çekme mesafeleri ve parselin özel koşulları ayrıca incelenmelidir.
+
+Belge kontrol listesini ve açık varsayımlı hesabı profildeki site bağlantısından Makaleler bölümünde okuyun. Açıklamadaki URL tıklanabilir değildir:
+https://konutseyir.com/rehber/arsa-imar-durumu-nasil-okunur/
+
+Kaynaklar: Bakanlık e-Plan ve TKGM. Bilgilendirme amaçlıdır; parsel bazında teknik ve hukuki inceleme gerekir. Görsel yapay zekâ ile hazırlanmış temsili görseldir.
+
+#KonutSeyir #Arsa #İmarDurumu #EPlan #TKGM #Gayrimenkul #Parsel #Emlak
+
+Görsel üretim istemi (yerleşik görsel üretimi):
+Use case: ads-marketing. Create one finished portrait 4:5 Instagram editorial post for KonutSeyir, intended export 1080x1350. Photorealistic natural land inspection: empty green Turkish suburban plot, small survey stakes, distant modest homes, foreground architect's plan folder on wood, warm daylight. NOT a cartoon, not flat geometric illustration, no fake government seals, no personal documents. Premium emerald and ivory magazine design, large exceptionally legible Turkish typography, ample margins. Exact headline very large: 'İmar haritası,\ninşaat izni değildir.' Top small brand 'KonutSeyir' and date '4 Aralık 2026'. Three concise checklist lines: '01  Ada ve parseli eşleştirin' '02  Plan notlarını okuyun' '03  Yazılı imar durumunu alın'. Bottom supporting text: 'Teorik alan ≠ satılabilir alan'. Footer CTA: 'Profildeki bağlantı → Makaleler' and 'konutseyir.com'. Small readable source 'Kaynak: Bakanlık e-Plan · TKGM' and disclosure 'Yapay zekâ ile hazırlanmış temsili görsel'. Keep no other claims, no invented statistics, no price guarantee. Photography occupies substantial middle/lower area; all text high contrast and within safe crop margins. Render correct Turkish accents.
