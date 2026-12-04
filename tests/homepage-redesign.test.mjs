@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 
-test('homepage surfaces recent illustrated articles before user pathways and offers an explicit push opt-in',()=>{
+test('homepage surfaces photographic articles before user pathways and offers an explicit push opt-in',()=>{
   const html=readFileSync('dist/index.html','utf8');
   const pushComponent=readFileSync('components/push-signup.tsx','utf8');
   const home=readFileSync('app/page.tsx','utf8');
@@ -13,12 +13,12 @@ test('homepage surfaces recent illustrated articles before user pathways and off
   assert.ok(articles>=0&&articles<notifications&&notifications<pathways,'homepage content order');
   assert.match(html,/class="home-hero-image"[^>]*src="\/images\/articles\/housing-market\.jpg"/);
   assert.equal([...home.matchAll(/className="home-path-image"/g)].length,3,'three user decision cards have imagery');
-  assert.match(home,/className="home-renewal-image"[^>]*src="\/images\/editorial\/urban-renewal\.svg"/);
-  assert.match(home,/className="home-sales-radar-image"[^>]*src="\/images\/editorial\/sales-radar\.svg"/);
+  assert.match(home,/className="home-renewal-image"[^>]*src="\/images\/editorial\/urban-renewal\.webp"/);
+  assert.match(home,/className="home-sales-radar-image"[^>]*src="\/images\/editorial\/sales-radar\.webp"/);
   assert.match(home,/TÜRKİYE KONUT SATIŞ RADARI/);
   assert.match(liveData,/className="news-card-image"/);
   assert.match(liveData,/function newsImageFor\(_item:any,index:number\)/);
-  assert.match(liveData,/sales-radar\.svg','\/images\/editorial\/investment-returns\.svg','\/images\/editorial\/purchase-plan\.svg/);
+  assert.match(liveData,/sales-radar\.webp','\/images\/editorial\/investment-returns\.webp','\/images\/editorial\/purchase-plan\.webp/);
   const css=readFileSync('src/style.css','utf8');
   assert.match(css,/\.home-page>\.home-hero::before/);
   assert.match(css,/\.home-page>\.home-hero \.home-hero-image/);
@@ -40,7 +40,7 @@ test('homepage surfaces recent illustrated articles before user pathways and off
   const articleGrid=html.slice(articles,notifications);
   assert.equal([...articleGrid.matchAll(/class="latest-article-image"/g)].length,3);
   assert.equal([...articleGrid.matchAll(/class="latest-article-read"/g)].length,3);
-  for(const image of ['purchase-plan.svg','investment-returns.svg','urban-renewal.svg','sales-radar.svg','land-zoning.svg','management-plan.svg']){
+  for(const image of ['purchase-plan.webp','investment-returns.webp','urban-renewal.webp','sales-radar.webp','land-zoning.webp','management-plan.webp']){
     assert.ok(existsSync(`dist/images/editorial/${image}`),image);
   }
   for(const [,image] of articleGrid.matchAll(/src="(\/images\/editorial\/[^\"]+)"/g))assert.ok(existsSync(`dist${image}`),`${image}: rendered article image missing`);
