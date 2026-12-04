@@ -7,22 +7,28 @@ const dateFormat = new Intl.DateTimeFormat('tr-TR', {
 });
 
 function articleVisual(guide: (typeof guidesByPublication)[number]) {
+  if (guide.slug === 'arsa-imar-durumu-nasil-okunur') {
+    return {src:'/images/editorial/land-zoning.svg',alt:'Arsa parseli, plan sınırı ve yapılaşma koşullarını gösteren özgün çizim'};
+  }
+  if (guide.slug === 'ev-alirken-yonetim-plani-ve-apartman-kararlari') {
+    return {src:'/images/editorial/management-plan.svg',alt:'Apartman yönetim planı ve ortak giderleri gösteren özgün çizim'};
+  }
   const searchText = `${guide.title} ${guide.summary}`.toLocaleLowerCase('tr-TR');
   if (/tapu|ipotek|vergi|borç|miras|önalım|iskan|kat mülkiyeti|teminat|evrak|belge/.test(searchText)) {
     return {
-      src: '/images/articles/home-documents.jpg',
-      alt: 'Konut alımındaki belge kontrolünü temsil eden evrak ve ev anahtarı',
+      src: '/images/editorial/purchase-plan.svg',
+      alt: 'Konut alımındaki belge kontrolünü gösteren özgün çizim',
     };
   }
   if (/kira|kiracı|kiralama|depozito|kredi|faiz|getiri|hesap|mevduat|bütçe|maliyet|taksit/.test(searchText)) {
     return {
-      src: '/images/articles/housing-budget.jpg',
-      alt: 'Konut bütçesi ve finansman planlamasını temsil eden hesap makinesi ve anahtar',
+      src: '/images/editorial/investment-returns.svg',
+      alt: 'Konut bütçesi, kira ve getiri karşılaştırmasını gösteren özgün çizim',
     };
   }
   return {
-    src: '/images/articles/housing-market.jpg',
-    alt: 'Konut piyasası makalesini temsil eden şehir içi konutlar',
+    src: '/images/editorial/sales-radar.svg',
+    alt: 'Şehir ve konut piyasası verilerini gösteren özgün çizim',
   };
 }
 
