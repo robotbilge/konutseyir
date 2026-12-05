@@ -4,7 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
- 'tapuda-guvenli-odeme-600-tl-nakit-plani':{src:'/images/editorial/purchase-plan.webp',alt:'Konut alım belgeleri, hesap makinesi ve anahtarları gösteren temsili görsel',caption:'Temsili görsel. Ödeme ve tapu bilgilerini yalnız resmî uygulamalardan doğrulayın.'},
+ 'tapuda-guvenli-odeme-600-tl-nakit-plani':{src:'/images/editorial/purchase-plan.webp',alt:'Ağaçlı bir konut sokağındaki apartman girişini gösteren temsili görsel',caption:'Temsili görsel. Ödeme ve tapu bilgilerini yalnız resmî uygulamalardan doğrulayın.'},
  'arsa-imar-durumu-nasil-okunur':{src:'/images/editorial/land-zoning.webp',alt:'Ölçüm kazıkları bulunan boş arsa ve plan dosyası',caption:'Temsili görsel. Parsel hakkı için yetkili idareden güncel yazılı imar belgesi alın.'},
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
