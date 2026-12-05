@@ -4,10 +4,12 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'tapuda-guvenli-odeme-600-tl-nakit-plani':{src:'/images/editorial/purchase-plan.webp',alt:'Konut alım belgeleri, hesap makinesi ve anahtarları gösteren temsili görsel',caption:'Temsili görsel. Ödeme ve tapu bilgilerini yalnız resmî uygulamalardan doğrulayın.'},
  'arsa-imar-durumu-nasil-okunur':{src:'/images/editorial/land-zoning.webp',alt:'Ölçüm kazıkları bulunan boş arsa ve plan dosyası',caption:'Temsili görsel. Parsel hakkı için yetkili idareden güncel yazılı imar belgesi alın.'},
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'tapuda-guvenli-odeme-600-tl-nakit-plani':{title:'Satış bedeli dışındaki giderleri ayrı hesaplayın',text:'Banka ve sözleşme belgelerinden doğruladığınız alım giderlerini nakit planınıza ekleyin; aynı kullanım bedelini iki kez saymayın.',href:'/hesaplama/alim-maliyeti/',label:'Alım maliyeti hesabını aç →'},
  "aralik-2026-kira-artisi-butce-acigi":{title:"Kendi kiranızla hesaplayın",text:"Mevcut tutarı, dönemi ve sözleşme koşullarını doğrulayarak yeni kira hesabını kontrol edin.",href:"/hesaplama/kira-artis-orani/",label:"Kira artışı aracını aç →"},
  "emlak-vergisi-ikinci-taksit-2026-kira-rezervi":{title:"Yıllık gideri net kiraya ekleyin",text:"Belediyeden doğruladığınız yıllık emlak vergisini malik giderleri içinde bir kez sayın.",href:"/hesaplama/net-kira",label:"Net kira hesabını aç"},
  "sabit-taksit-konut-kampanyasi-ara-odeme":{title:"Satış bedeli dışındaki giderleri tamamlayın",text:"Taksitli ödeme takviminize ekleyeceğiniz başlangıç giderlerini ayrı hesaplayın; ara ödemeleri ikinci kez masraf saymayın.",href:"/hesaplama/alim-maliyeti",label:"Alım maliyeti hesabını aç →"},

@@ -45,5 +45,10 @@ test('homepage surfaces photographic articles before user pathways and offers an
   }
   for(const [,image] of articleGrid.matchAll(/src="(\/images\/editorial\/[^\"]+)"/g))assert.ok(existsSync(`dist${image}`),`${image}: rendered article image missing`);
   assert.equal([...articleGrid.matchAll(/src="\/images\/editorial\//g)].length,3);
-  assert.match(articleGrid,/alt="Konut/);
+  const articleImages=[...articleGrid.matchAll(/<img\b[^>]*>/g)];
+  assert.equal(articleImages.length,3);
+  for(const [tag] of articleImages){
+    const alt=tag.match(/\balt="([^"]*)"/);
+    assert.ok(alt&&alt[1].trim().length>=15,'each article image has descriptive alternative text');
+  }
 });
