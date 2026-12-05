@@ -1,3 +1,4 @@
+import {securePaymentGuide,securePaymentEvidence} from './secure-payment-december-2026';
 import {rentBudgetGuide,rentBudgetEvidence} from './rent-budget-december-2026';
 import {rentCpiGuide,rentCpiEvidence} from './rent-cpi-december-2026';
 import {repoPauseGuide,repoPauseEvidence} from './repo-pause-november-2026';
@@ -28,6 +29,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [securePaymentGuide.slug]:securePaymentEvidence,
  [rentBudgetGuide.slug]:rentBudgetEvidence,
  [rentCpiGuide.slug]:rentCpiEvidence,
  [repoPauseGuide.slug]:repoPauseEvidence,

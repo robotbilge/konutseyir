@@ -17,7 +17,7 @@ function articleVisual(guide: (typeof guidesByPublication)[number]) {
   if (/tapu|ipotek|vergi|borç|miras|önalım|iskan|kat mülkiyeti|teminat|evrak|belge/.test(searchText)) {
     return {
       src: '/images/editorial/purchase-plan.webp',
-      alt: 'Aydınlık bir dairede konut alım evrakları ve anahtarlar',
+      alt: 'Ağaçlı konut sokağı ve aydınlık apartman girişi',
     };
   }
   if (/kira|kiracı|kiralama|depozito|kredi|faiz|getiri|hesap|mevduat|bütçe|maliyet|taksit/.test(searchText)) {
