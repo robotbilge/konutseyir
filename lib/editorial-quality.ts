@@ -1,3 +1,4 @@
+import {rentalIncomeGuide,rentalIncomeEvidence} from './social-rental-income-december-2026';
 import {securePaymentGuide,securePaymentEvidence} from './secure-payment-december-2026';
 import {rentBudgetGuide,rentBudgetEvidence} from './rent-budget-december-2026';
 import {rentCpiGuide,rentCpiEvidence} from './rent-cpi-december-2026';
@@ -29,6 +30,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [rentalIncomeGuide.slug]:rentalIncomeEvidence,
  [securePaymentGuide.slug]:securePaymentEvidence,
  [rentBudgetGuide.slug]:rentBudgetEvidence,
  [rentCpiGuide.slug]:rentCpiEvidence,
