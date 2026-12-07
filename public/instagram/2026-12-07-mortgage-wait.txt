@@ -1,0 +1,17 @@
+Faiz düşerse beklemek her zaman daha mı avantajlı? Ev fiyatı değişiyorsa yalnız kredi oranını karşılaştırmak yeterli değil.
+
+7 Aralık’ta hazırladığımız makalede, 10 Aralık TCMB kararı öncesinde sabit peşinatla alınabilecek konutun fiyat eşiğini hesapladık. Öğretici senaryoda 4 milyon TL ev, 2 milyon TL peşinat ve 120 ay vade kullanıyoruz. Aylık yüzde 3,00 yerine yüzde 2,80 varsayımı, fiyat değişmezse taksiti yaklaşık 3.666 TL azaltıyor. Ancak aynı peşinatla ev yaklaşık 126.160 TL pahalanırsa bu avantaj siliniyor.
+
+Bunlar güncel banka teklifleri veya faiz tahmini değildir. Ek kredi onayı, ücretler, sigorta ve bekleme maliyetleri ayrıca değerlendirilmelidir. Önce tarihli satış fiyatını, bankanın onayladığı tutarı ve ödeme planını birlikte kontrol edin.
+
+Hesabın formülü ve kontrol adımları için profildeki konutseyir.com bağlantısından Makaleler bölümüne gidin. Açıklamadaki URL tıklanabilir değildir:
+https://konutseyir.com/rehber/faiz-kararini-beklemek-konut-fiyati-kredi-esigi/
+
+Görsel yapay zekâ ile hazırlanmış temsili çalışmadır.
+
+#KonutSeyir #KonutKredisi #EvAlmak #KonutPiyasası #TCMB #KonutFinansmanı #BütçePlanlama #Makaleler
+
+Görsel üretim promptu:
+Create a premium photorealistic Turkish Instagram editorial portrait 1080x1350, aspect 4:5. KonutSeyir housing decision support brand, emerald green, warm ivory. Real contemporary Turkish apartment interior with daylight through windows, keys, simple calculator and neutral budget notebook on a wooden table, no people or personal data. Upper 55% calm ivory with emerald elegant bold mobile-readable typography. Exact Turkish copy: small brand 'KonutSeyir'; date '7 Aralık 2026'; eyebrow '10 ARALIK TCMB KARARI ÖNCESİ'; very large headline 'Düşük faiz, pahalı evi telafi eder mi?'; small badge '120 ay · Örnek senaryo'; subline 'Satış fiyatını ve kredi tutarını birlikte hesaplayın.' Lower photo area about 35% natural realistic home scene. Footer ivory with 'Profilde konutseyir.com → Makaleler' and readable disclosure 'Faiz tahmini değildir.' and 'Yapay zekâ ile hazırlanmış temsili görsel'. Strong typography hierarchy, plenty of padding, all text safe margins 80px, polished editorial photo cover, no charts no exact data graphics no bank logos no government seals no cartoon.
+
+Üretim: image_gen; JPEG 1080×1350.
