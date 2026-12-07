@@ -1,3 +1,4 @@
+import {mortgageWaitGuide,mortgageWaitSections} from './mortgage-wait-december-2026';
 import {rentalIncomeGuide,rentalIncomeSections} from './social-rental-income-december-2026';
 import {securePaymentGuide,securePaymentSections} from './secure-payment-december-2026';
 import {rentBudgetGuide,rentBudgetSections} from './rent-budget-december-2026';
@@ -165,12 +166,13 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
- rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
+ mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
 ] as const;
 
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [mortgageWaitGuide.slug]:mortgageWaitSections,
  [rentalIncomeGuide.slug]:rentalIncomeSections,
  [securePaymentGuide.slug]:securePaymentSections,
  [rentBudgetGuide.slug]:rentBudgetSections,
