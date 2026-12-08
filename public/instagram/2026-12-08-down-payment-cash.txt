@@ -1,0 +1,17 @@
+Peşinatınız mevduattaysa yalnız kazanç oranına bakmayın: Tapu gününde paranın gerçekten kullanılabilir olması da gerekir.
+
+TÜİK’in 8 Aralık’ta açıkladığı Kasım verisinde, brüt mevduatın aylık TÜFE sonrası reel getirisi yüzde 1,76. Bu oran, hesabınıza yatacak net faiz veya bugün açılacak mevduatın teklifi değildir. Reel getiri satın alma gücünü, banka dökümü nominal net bakiyeyi, vade koşulları ise ödeme gününde erişilebilir tutarı gösterir.
+
+Yeni makalemizde 2 milyon TL üzerinden öğretici hesap yapıyor; örnek kesintiyle net bakiyenin nasıl değiştiğini ve tapu tarihi vadeden önceyse hangi belgelerin kontrol edileceğini açıklıyoruz. Kullanılan kesinti ve nakit ihtiyacı varsayımdır; kendi hesabınızın koşullarını bankadan doğrulayın. Satış bedeli, kalan kapora ve diğer giderleri aynı ödeme takviminde bir kez sayın.
+
+Hesap ve kontrol listesi için profildeki konutseyir.com bağlantısından Makaleler bölümüne gidin. Açıklamadaki URL tıklanabilir değildir:
+https://konutseyir.com/rehber/pesinat-mevduatta-reel-getiri-tapu-gunu-nakit/
+
+Görsel yapay zekâ ile hazırlanmış temsili çalışmadır.
+
+#KonutSeyir #EvAlmak #Peşinat #Mevduat #TÜİK #Tapu #KonutPiyasası #BütçePlanlama
+
+Görsel promptu:
+Create original premium editorial Instagram portrait 1080x1350 aspect4:5 for KonutSeyir. Photorealistic cozy contemporary Turkish apartment interior, natural morning light, a wooden table with house keys, calculator, blank neutral bank-folder and calendar without personal data. Emerald green and warm ivory brand palette. Mobile-readable large typography, generous padding, all text safely within margins. Layout upper half warm ivory text field, lower half vivid real photographic apartment/table, footer ivory. Exact Turkish text: brand 'KonutSeyir'; date '8 Aralık 2026'; huge headline 'Tapu gününde paranız hazır mı?'; prominent emerald badge '%1,76'; associated clear label 'Kasım 2026 · Aylık brüt reel mevduat getirisi'; small qualifier 'TÜFE sonrası · Kaynak: TÜİK, 8 Aralık 2026'; subheading 'Reel getiri ≠ Net bakiye ≠ Hazır nakit'; footer CTA 'Profilde konutseyir.com → Makaleler'; disclosure 'Geçmiş veridir, banka teklifi değildir.'; small readable 'Yapay zekâ ile hazırlanmış temsili görsel'. Sophisticated realistic photo, no people, no charts, no invented bank logos or seals, no government branding, no visual clutter. Ensure 1,76% number tied to past monthly gross real return not future or net interest.
+
+Üretim: image_gen, JPEG 1080×1350.
