@@ -1,3 +1,4 @@
+import {downPaymentCashGuide,downPaymentCashEvidence} from './down-payment-cash-december-2026';
 import {mortgageWaitGuide,mortgageWaitEvidence} from './mortgage-wait-december-2026';
 import {rentalIncomeGuide,rentalIncomeEvidence} from './social-rental-income-december-2026';
 import {securePaymentGuide,securePaymentEvidence} from './secure-payment-december-2026';
@@ -31,6 +32,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [downPaymentCashGuide.slug]:downPaymentCashEvidence,
  [mortgageWaitGuide.slug]:mortgageWaitEvidence,
  [rentalIncomeGuide.slug]:rentalIncomeEvidence,
  [securePaymentGuide.slug]:securePaymentEvidence,
