@@ -1,0 +1,17 @@
+Yeniden değerleme oranı yüzde 27,83 açıklandı. Peki tapu harcı her konutta aynı oranda mı artacak?
+
+Tek başına bu yüzdeyle hesap yapılamaz. Gerçek satış bedeli, emlak vergi değeri ve harç oranı farklı kavramlardır. Olağan satışta harca esas tutarı belirlerken gerçek bedel ile emlak vergi değeri alt sınırını birlikte kontrol etmek gerekir. Düşük belediye değeri, daha yüksek gerçek satış bedelini eksik beyan etme hakkı vermez.
+
+Yeni makalemizde aynı varsayımsal vergi değeri artışını iki farklı satışa uyguladık. Birinde harç değişmezken diğerinde artabiliyor. Sonucu belirleyen, alt sınırın satış bedelini geçip geçmediği. Örnekler kişisel 2027 tahakkuku değildir; işlem tarihindeki geçerli oran ve belediye değeri ayrıca doğrulanmalıdır.
+
+İmza öncesinde hangi belge ve tutarları kontrol edeceğinizi görmek için profildeki konutseyir.com bağlantısından Makaleler bölümüne gidin. Açıklamadaki URL tıklanabilir değildir:
+https://konutseyir.com/rehber/yilbasinda-tapu-harci-yeniden-degerleme-matrah/
+
+Görsel yapay zekâ ile hazırlanmış temsili çalışmadır.
+
+#KonutSeyir #TapuHarcı #EvAlmak #EmlakVergisi #KonutPiyasası #Gayrimenkul #AlımMaliyeti #Makaleler
+
+Görsel üretim promptu:
+Use case ads-marketing, original premium photorealistic Turkish Instagram editorial portrait1080x1350 aspect4:5, KonutSeyir housing decision platform emerald green and warm ivory. Scene: realistic sunlit contemporary apartment desk, simple calculator, real house keys, neutral paperwork folder without official seals or personal information, apartment buildings visible through window. Strong graphic type with huge mobile readable Turkish headline on generous ivory upper half, realistic photograph lower third, no people and no charts. Exact text: 'KonutSeyir'; date '9 Aralık 2026'; huge headline 'Tapu harcı her evde aynı mı artar?'; clear emerald number badge '%27,83'; label tightly associated with number '2026 yeniden değerleme oranı'; subheading 'Önce satış bedelini ve vergi değerini karşılaştırın.'; small source 'Kaynak: GİB · 24 Kasım 2026'; footer CTA 'Profilde konutseyir.com → Makaleler'; readable disclaimer 'Örnekler kişisel tahakkuk değildir.' and 'Yapay zekâ ile hazırlanmış temsili görsel'. Elegant editorial visual, accurate Turkish diacritics, ample safe margins, no invented tax or bank logos, no government seal, no claim of a universal27.83% title fee rise. Photo must be original and natural.
+
+Üretim: image_gen; JPEG 1080×1350.
