@@ -1,3 +1,4 @@
+import {titleFeeYearendGuide,titleFeeYearendWorkbook} from './title-fee-yearend-december-2026';
 import {downPaymentCashGuide,downPaymentCashWorkbook} from './down-payment-cash-december-2026';
 import {mortgageWaitGuide,mortgageWaitWorkbook} from './mortgage-wait-december-2026';
 import {rentalIncomeGuide,rentalIncomeWorkbook} from './social-rental-income-december-2026';
@@ -30,6 +31,7 @@ import {landZoningGuide,landZoningWorkbook} from './land-zoning-guide';
 import {managementPlanGuide,managementPlanWorkbook} from './management-plan-guide';
 export type GuideWorkbook={question:string;deliverable:string;rows:readonly {finding:string;evidence:string;action:string}[]};
 export const guideWorkbooks:Record<string,GuideWorkbook>={
+ [titleFeeYearendGuide.slug]:titleFeeYearendWorkbook,
  [downPaymentCashGuide.slug]:downPaymentCashWorkbook,
  [mortgageWaitGuide.slug]:mortgageWaitWorkbook,
  [rentalIncomeGuide.slug]:rentalIncomeWorkbook,
