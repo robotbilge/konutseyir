@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'aylik-taksit-butcesi-ne-kadar-konut-kredisi':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Aylık ödeme kapasitesini banka kredi onayından ayrı değerlendirin.'},
  'yilbasinda-tapu-harci-yeniden-degerleme-matrah':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Gerçek satış bedeli, emlak vergi değeri ve tarafların harçlarını ayrı satırlarda kontrol edin.'},
  'pesinat-mevduatta-reel-getiri-tapu-gunu-nakit':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Tapu günündeki kullanılabilir net tutarı vade sonu bakiyesinden ayrı doğrulayın.'},
  'faiz-kararini-beklemek-konut-fiyati-kredi-esigi':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Daha düşük faiz ile değişen satış fiyatını aynı peşinat ve vadeyle karşılaştırın.'},
@@ -13,6 +14,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'aylik-taksit-butcesi-ne-kadar-konut-kredisi':{title:'Kendi tutarınızla ödeme planını sınayın',text:'Yazılı banka teklifindeki faiz ve vadeyi kullanın; alım giderlerini taksit hesabından ayrı kontrol edin.',href:'/kredi-hesaplama#kredi',label:'Kredi hesabını aç →'},
  'yilbasinda-tapu-harci-yeniden-degerleme-matrah':{title:'Doğruladığınız matrahla hesaplayın',text:'Gerçek satış bedelini emlak vergi değeri alt sınırıyla karşılaştırın; işlem tarihindeki tahakkuku kontrol edin.',href:'/hesaplama/tapu-harci/',label:'Tapu harcı hesabını aç →'},
  'pesinat-mevduatta-reel-getiri-tapu-gunu-nakit':{title:'Banka teklifinizin net tutarını hesaplayın',text:'Doğruladığınız anapara, gün, brüt oran ve kesintiyi kullanın; ödeme gününde çekilebilir tutarı ayrıca kontrol edin.',href:'/hesaplama/mevduat/',label:'Net mevduat hesabını aç →'},
  'faiz-kararini-beklemek-konut-fiyati-kredi-esigi':{title:'Kendi teklifinizle taksiti hesaplayın',text:'Bankadan doğruladığınız tutar, aylık faiz ve vadeyi kullanın; gelecekteki oranları varsayım olarak ayırın.',href:'/kredi-hesaplama#kredi',label:'Kredi hesabını aç →'},

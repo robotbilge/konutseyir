@@ -1,3 +1,4 @@
+import {creditCapacityGuide,creditCapacityEvidence} from './credit-capacity-december-2026';
 import {titleFeeYearendGuide,titleFeeYearendEvidence} from './title-fee-yearend-december-2026';
 import {downPaymentCashGuide,downPaymentCashEvidence} from './down-payment-cash-december-2026';
 import {mortgageWaitGuide,mortgageWaitEvidence} from './mortgage-wait-december-2026';
@@ -33,6 +34,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [creditCapacityGuide.slug]:creditCapacityEvidence,
  [titleFeeYearendGuide.slug]:titleFeeYearendEvidence,
  [downPaymentCashGuide.slug]:downPaymentCashEvidence,
  [mortgageWaitGuide.slug]:mortgageWaitEvidence,
