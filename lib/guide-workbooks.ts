@@ -1,3 +1,4 @@
+import {maintenanceReserveGuide,maintenanceReserveWorkbook} from './home-maintenance-december-2026';
 import {creditCapacityGuide,creditCapacityWorkbook} from './credit-capacity-december-2026';
 import {titleFeeYearendGuide,titleFeeYearendWorkbook} from './title-fee-yearend-december-2026';
 import {downPaymentCashGuide,downPaymentCashWorkbook} from './down-payment-cash-december-2026';
@@ -32,6 +33,7 @@ import {landZoningGuide,landZoningWorkbook} from './land-zoning-guide';
 import {managementPlanGuide,managementPlanWorkbook} from './management-plan-guide';
 export type GuideWorkbook={question:string;deliverable:string;rows:readonly {finding:string;evidence:string;action:string}[]};
 export const guideWorkbooks:Record<string,GuideWorkbook>={
+ [maintenanceReserveGuide.slug]:maintenanceReserveWorkbook,
  [creditCapacityGuide.slug]:creditCapacityWorkbook,
  [titleFeeYearendGuide.slug]:titleFeeYearendWorkbook,
  [downPaymentCashGuide.slug]:downPaymentCashWorkbook,
