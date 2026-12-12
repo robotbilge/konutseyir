@@ -1,3 +1,4 @@
+import {constructionCostGuide,constructionCostEvidence} from './construction-cost-december-2026';
 import {maintenanceReserveGuide,maintenanceReserveEvidence} from './home-maintenance-december-2026';
 import {creditCapacityGuide,creditCapacityEvidence} from './credit-capacity-december-2026';
 import {titleFeeYearendGuide,titleFeeYearendEvidence} from './title-fee-yearend-december-2026';
@@ -35,6 +36,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [constructionCostGuide.slug]:constructionCostEvidence,
  [maintenanceReserveGuide.slug]:maintenanceReserveEvidence,
  [creditCapacityGuide.slug]:creditCapacityEvidence,
  [titleFeeYearendGuide.slug]:titleFeeYearendEvidence,
