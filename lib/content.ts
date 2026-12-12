@@ -1,3 +1,4 @@
+import {constructionCostGuide,constructionCostSections} from './construction-cost-december-2026';
 import {maintenanceReserveGuide,maintenanceReserveSections} from './home-maintenance-december-2026';
 import {creditCapacityGuide,creditCapacitySections} from './credit-capacity-december-2026';
 import {titleFeeYearendGuide,titleFeeYearendSections} from './title-fee-yearend-december-2026';
@@ -170,12 +171,13 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
- maintenanceReserveGuide, creditCapacityGuide, titleFeeYearendGuide, downPaymentCashGuide, mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
+ constructionCostGuide, maintenanceReserveGuide, creditCapacityGuide, titleFeeYearendGuide, downPaymentCashGuide, mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
 ] as const;
 
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [constructionCostGuide.slug]:constructionCostSections,
  [maintenanceReserveGuide.slug]:maintenanceReserveSections,
  [creditCapacityGuide.slug]:creditCapacitySections,
  [titleFeeYearendGuide.slug]:titleFeeYearendSections,
