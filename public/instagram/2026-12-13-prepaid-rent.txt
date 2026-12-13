@@ -1,0 +1,18 @@
+Yıllık peşin kirada %10 indirim kulağa iyi geliyor. Peki ödeme tarihini de hesaba kattınız mı?
+
+Öğretici örneğimizde aylık kira 30.000 TL, on iki aylık toplam 360.000 TL. %10 indirimle bugün ödenecek tutar 324.000 TL oluyor. Ancak aylık seçenekte bütün para bugün çıkmıyor.
+
+İlk kira bugün, diğerleri izleyen ay başlarında ödenirse ve aylık net %2 iskonto varsayılırsa, aylık ödemelerin bugünkü değeri yaklaşık 323.605 TL. Peşin tutar bunun yaklaşık 395 TL üzerinde. Bu oran banka teklifi veya garanti getiri değil; sonuç varsayıma bağlı.
+
+Sözleşmedeki ödeme günü, hazır nakit ve peşin ödeme için borçlanma ihtiyacı kararı değiştirebilir. TCMB politika faizini kişisel net getiri yerine kullanmayın.
+
+Hesap ve kontrol listesi: https://konutseyir.com/rehber/yillik-pesin-kira-indirimi-bugunku-deger/
+
+Açıklamadaki URL tıklanamaz. Profildeki konutseyir.com bağlantısından Makaleler bölümüne ulaşın.
+
+Kaynaklar: TCMB 2026-53, TBK madde 314. Görsel yapay zekâ ile hazırlanmış temsili çalışmadır.
+
+#KonutSeyir #Kira #Kiracı #KiraPazarlığı #BütçePlanlama #Konut #FinansalOkuryazarlık
+
+IMAGE PROMPT
+Use case: ads-marketing. Create one original polished KonutSeyir Instagram editorial photo creative, portrait 4:5 for final 1080×1350 JPEG. Photorealistic attainable bright Turkish apartment interior, warm daylight and apartment buildings softly visible through window. In foreground an uncluttered wooden table with a rental folder without identifying data, house keys, a simple calculator and small desk calendar, tasteful emerald textile. No people, no banknotes, no bank logos, no fake official seals. Emerald green, warm ivory, subtle gold identity. Strong large mobile-readable Turkish typography with generous safe margins and substantial realistic photograph. No charts or data plots. Exact brand 'KonutSeyir', date '13 Aralık 2026'. Exact large headline '%10 indirimle\npeşin kira avantajlı mı?'. Small but prominent label 'Öğretici örnek'. Two short easy-to-read lines 'Aylık kira: 30.000 TL' and 'Yıllık peşin: 324.000 TL'. A clear insight panel 'Ödeme günü hesabı değiştirir'. Clearly legible disclaimer 'Gerçek kira teklifi değildir'. Footer CTA exact 'Profildeki konutseyir.com → Makaleler'. Turkish spelling and numeric punctuation exact. Do not imply that 324000TL is the present value or a current market quote; it is a hypothetical 10% discounted annual lump sum. Avoid guaranteed saving, investment returns, or conflating nominal rent and discounted present value. Photographic scene is an AI-created representative apartment, not a specific actual property.
