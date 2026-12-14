@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'ipotekli-satis-payi-kredi-onay-orani':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Gerçekleşen satışların payını kişisel kredi onayından ve alım bütçesinden ayırın.'},
  'yillik-pesin-kira-indirimi-bugunku-deger':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Peşin kira ile aylık takvimi aynı dönemde ve aynı tarihte karşılaştırın.'},
  'insaat-maliyet-endeksi-konut-ilan-fiyati':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Maliyet değişimini, talep edilen bedeli ve alternatif ilanları ayrı kontrol edin.'},
  'konut-bakim-butcesi-enflasyon-beklentisi-rezerv':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Bakım rezervini güncel teklif ve ödeme takvimine göre kontrol edin.'},
@@ -17,6 +18,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'ipotekli-satis-payi-kredi-onay-orani':{title:'Alım giderlerini ayrı hesaplayın',text:'Satış bedeli dışında doğruladığınız kalemleri bütçeye ekleyin; kullanılabilir nakit ve krediyi kendi dosyanızla karşılaştırın.',href:'/hesaplama/alim-maliyeti/',label:'Alım maliyeti hesabını aç →'},
  'yillik-pesin-kira-indirimi-bugunku-deger':{title:'Net alternatifinizi ayrı hesaplayın',text:'Doğruladığınız banka teklifinin net sonucunu kontrol edin; oranı ve vade boyunca nakde erişimi varsayımsal hesaptan ayırın.',href:'/hesaplama/mevduat/',label:'Net mevduat hesabını aç →'},
  'insaat-maliyet-endeksi-konut-ilan-fiyati':{title:'Karşılaştırılabilir ilan dosyası oluşturun',text:'Alan, konum, bina yaşı ve teslim koşullarını eşitleyin; maliyet endeksini tek başına emsal saymayın.',href:'/rehber/ilan-fiyati-pazarlik/',label:'İlan fiyatı ve pazarlık rehberini oku →'},
  'konut-bakim-butcesi-enflasyon-beklentisi-rezerv':{title:'Bakım giderini net kira hesabında ayrı izleyin',text:'Doğruladığınız malik giderini aynı dönemde bir kez hesaba katın; ayrılan rezerv ile ödenen faturayı iki kez gider yazmayın.',href:'/hesaplama/net-kira/',label:'Net kira hesabını aç →'},

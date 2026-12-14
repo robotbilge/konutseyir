@@ -1,3 +1,4 @@
+import {mortgageShareGuide,mortgageShareEvidence} from './mortgage-share-december-2026';
 import {prepaidRentGuide,prepaidRentEvidence} from './prepaid-rent-december-2026';
 import {constructionCostGuide,constructionCostEvidence} from './construction-cost-december-2026';
 import {maintenanceReserveGuide,maintenanceReserveEvidence} from './home-maintenance-december-2026';
@@ -37,6 +38,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [mortgageShareGuide.slug]:mortgageShareEvidence,
  [prepaidRentGuide.slug]:prepaidRentEvidence,
  [constructionCostGuide.slug]:constructionCostEvidence,
  [maintenanceReserveGuide.slug]:maintenanceReserveEvidence,
