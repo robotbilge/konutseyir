@@ -4,7 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
- 'kira-konut-fiyat-artisi-farki-kira-getirisi':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Endeks değişimi ile kendi dairenizin kira verimini ayrı hesaplayın.'},
+ 'kira-konut-fiyat-artisi-farki-kira-getirisi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Endeks değişimi ile kendi dairenizin kira verimini ayrı hesaplayın.'},
  'tadilat-teklifi-kapsam-birim-fiyat':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Tadilat tekliflerini aynı yüzey, malzeme ve iş listesiyle karşılaştırın.'},
  'ipotekli-satis-payi-kredi-onay-orani':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Gerçekleşen satışların payını kişisel kredi onayından ve alım bütçesinden ayırın.'},
  'yillik-pesin-kira-indirimi-bugunku-deger':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Peşin kira ile aylık takvimi aynı dönemde ve aynı tarihte karşılaştırın.'},
