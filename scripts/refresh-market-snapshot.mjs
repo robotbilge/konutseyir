@@ -9,7 +9,7 @@ function normalize(payload){
  const optionalNumber=value=>value===null||value===undefined||value===''?null:Number.isFinite(Number(value))?Number(value):null;
  const data=payload.data.flatMap(item=>{
   if(!item||typeof item.series!=='string'||!Number.isFinite(Number(item.value))||!/^\d{4}-\d{2}-\d{2}$/.test(item.period||'')||!Number.isFinite(Date.parse(item.retrievedAt)))return [];
-  return [{series:item.series,value:Number(item.value),period:item.period,status:'available',annualChange:optionalNumber(item.annualChange),twelveMonthAverage:optionalNumber(item.twelveMonthAverage),twelveMonthAveragePeriod:item.twelveMonthAveragePeriod||null,retrievedAt:item.retrievedAt}];
+  return [{series:item.series,value:Number(item.value),period:item.period,status:'available',annualChange:optionalNumber(item.annualChange),twelveMonthAverage:optionalNumber(item.twelveMonthAverage),twelveMonthAveragePeriod:item.twelveMonthAveragePeriod||null,monthlyChange:optionalNumber(item.monthlyChange),retrievedAt:item.retrievedAt}];
  });
  for(const series of required)if(!data.some(item=>item.series===series))throw Error(`Verified ${series} observation is missing`);
  return {version:1,generatedAt:new Date().toISOString(),sourceUrl,data};
