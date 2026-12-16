@@ -75,6 +75,9 @@ export async function refresh(env){
  await refreshSeries(env,'housing',env.EVDS_HOUSING_SERIES);
  await refreshSeries(env,'deposit',env.EVDS_DEPOSIT_SERIES,3);
  await refreshSeries(env,'deposit1m',env.EVDS_DEPOSIT_1M_SERIES,3);
+ await refreshSeries(env,'construction',env.EVDS_CONSTRUCTION_SERIES);
+ await refreshSeries(env,'constructionCalendar',env.EVDS_CONSTRUCTION_CALENDAR_SERIES);
+ await refreshSeries(env,'constructionAdjusted',env.EVDS_CONSTRUCTION_ADJUSTED_SERIES);
  for(const [slug,item] of Object.entries(cityHousingSeries))await refreshSeries(env,`housing:${slug}`,item.code);
  await refreshUnitPrices(env);
 }
@@ -429,6 +432,11 @@ export default {
      }
      if(series==='cpi'&&tcmbKey(env)&&env.EVDS_CPI_SERIES&&monthlyRefreshDue(sourceStatus)){
       await refreshSeries(env,'cpi',env.EVDS_CPI_SERIES);
+      sourceStatus=await env.DB.prepare('SELECT state,attempted_at FROM source_status WHERE series=?').bind(storageSeries).first();
+     }
+     const constructionSeriesConfig={construction:env.EVDS_CONSTRUCTION_SERIES,constructionCalendar:env.EVDS_CONSTRUCTION_CALENDAR_SERIES,constructionAdjusted:env.EVDS_CONSTRUCTION_ADJUSTED_SERIES};
+     if(constructionSeriesConfig[series]&&tcmbKey(env)&&monthlyRefreshDue(sourceStatus)){
+      await refreshSeries(env,series,constructionSeriesConfig[series]);
       sourceStatus=await env.DB.prepare('SELECT state,attempted_at FROM source_status WHERE series=?').bind(storageSeries).first();
      }
      const {results}=await env.DB.prepare('SELECT period,value,retrieved_at FROM observations WHERE series=? ORDER BY period DESC LIMIT 400').bind(storageSeries).all();
