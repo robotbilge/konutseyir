@@ -442,7 +442,7 @@ export default {
      const {results}=await env.DB.prepare('SELECT period,value,retrieved_at FROM observations WHERE series=? ORDER BY period DESC LIMIT 400').bind(storageSeries).all();
      data.push(observation(series,results,sourceStatus));
     }
-    return json({generatedAt:new Date().toISOString(),data});
+    return json({generatedAt:new Date().toISOString(),data},200,'no-store');
    }
    return json({error:'Not found'},404);
   }catch(error){if(error?.code==='D1_READ_LIMIT')return json({status:'unavailable',error:'Cloudflare D1 günlük okuma kotası doldu; veri sorguları UTC gece yarısına kadar durduruldu.',errorCode:'D1_READ_LIMIT',retryAt:error.retryAt},503,'no-store');return json({status:'unavailable',error:'Data store unavailable'},503,'no-store')}
