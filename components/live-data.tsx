@@ -3,9 +3,9 @@ import {ceilToHundredth} from '../lib/standard-math.mjs';
 import {marketChart} from '../lib/market-chart.mjs';
 import marketSnapshot from '../lib/market-snapshot.json';
 import {useEffect,useState} from 'react';
-import {ArrowUpRight,Landmark,Newspaper,Percent} from 'lucide-react';
+import {ArrowUpRight,Building2,Landmark,Newspaper,Percent} from 'lucide-react';
 
-export type MarketItem={series:string,value:number|null,period:string|null,status:string,annualChange:number|null,twelveMonthAverage:number|null,twelveMonthAveragePeriod:string|null,retrievedAt:string|null};
+export type MarketItem={series:string,value:number|null,period:string|null,status:string,annualChange:number|null,monthlyChange?:number|null,twelveMonthAverage:number|null,twelveMonthAveragePeriod:string|null,retrievedAt:string|null};
 const initialMarketData=marketSnapshot.data as MarketItem[];
 export function useMarketData(){
  const[data,setData]=useState<MarketItem[]>(initialMarketData);
@@ -16,14 +16,17 @@ const pct=(value:number|null)=>value==null?'—':`%${value.toLocaleString('tr-TR
 export function MarketSnapshot(){
  const data=useMarketData(),policy=data.find(x=>x.series==='policy'),cpi=data.find(x=>x.series==='cpi');
  const average=cpi?.twelveMonthAverage??null;
+ const construction=data.find(x=>x.series==='construction'),constructionCalendar=data.find(x=>x.series==='constructionCalendar'),constructionAdjusted=data.find(x=>x.series==='constructionAdjusted');
  const cards=[
-  {icon:Percent,label:'TCMB politika faizi',value:pct(policy?.value??null),detail:policy?.period,policy:true},
-  {icon:Landmark,label:'TÜFE yıllık değişim',value:pct(cpi?.annualChange??null),detail:cpi?.period,policy:false},
-  {icon:Landmark,label:'TÜFE 12 aylık ortalama (%)',value:average===null?'—':`%${ceilToHundredth(average).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}`,detail:average===null?null:cpi?.twelveMonthAveragePeriod??cpi?.period,policy:false}
+  {icon:Percent,label:'TCMB politika faizi',value:pct(policy?.value??null),detail:policy?.period||'Son doğrulanmış dönem',policy:true,construction:false},
+  {icon:Landmark,label:'TÜFE yıllık değişim',value:pct(cpi?.annualChange??null),detail:cpi?.period,policy:false,construction:false},
+  {icon:Landmark,label:'TÜFE 12 aylık ortalama (%)',value:average===null?'—':`%${ceilToHundredth(average).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}`,detail:average===null?null:cpi?.twelveMonthAveragePeriod??cpi?.period,policy:false,construction:false},
+  {icon:Building2,label:'TÜİK İnşaat Üretim Endeksi',value:construction?.value==null?'—':`${Number(construction.value).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})} puan`,detail:construction?.period,policy:false,construction:true}
  ];
  const cpiPeriod=(period?:string|null)=>period&&Number.isFinite(Date.parse(period+'T00:00:00Z'))?new Intl.DateTimeFormat('tr-TR',{month:'long',year:'numeric',timeZone:'Europe/Istanbul'}).format(new Date(period+'T00:00:00Z')):'Son doğrulanmış dönem';
  const verifiedTime=(value?:string|null)=>value?new Date(value).toLocaleString('tr-TR',{timeZone:'Europe/Istanbul'}):'Tarih kaydı yok';
- return <section className="market-snapshot" aria-label="Güncel piyasa göstergeleri"><div><p className="eyebrow">RESMÎ VERİLER</p><h2>Faiz ve enflasyon verileri</h2><a href="/veri">Kaynak ve çekim saatleri →</a></div>{cards.map(({icon:Icon,...item})=><article key={item.label}><Icon/><span>{item.label}</span><strong>{item.value}</strong><small>{item.policy?'Yürürlük tarihi':'Dönem'}: {item.policy?(item.detail||'Son doğrulanmış dönem'):cpiPeriod(item.detail)}</small>{!item.policy&&<><small>Aylık yayımlanır · TÜİK / TCMB EVDS</small><small>Son doğrulama: {verifiedTime(cpi?.retrievedAt)} (TSİ)</small></>}{item.policy&&<><small>Son doğrulama: {verifiedTime(policy?.retrievedAt)} (TSİ)</small></>}</article>)}</section>
+ const constructionRate=(value:number|null|undefined)=>value==null?'—':`${value<0?'−':''}%${Math.abs(value).toLocaleString('tr-TR',{maximumFractionDigits:2})}`;
+ return <section className="market-snapshot" aria-label="Güncel piyasa göstergeleri"><div><p className="eyebrow">RESMÎ VERİLER</p><h2>Faiz ve enflasyon verileri ile üretim göstergeleri</h2><a href="/veri">Kaynak ve çekim saatleri →</a></div>{cards.map(({icon:Icon,...item})=><article key={item.label}><Icon/><span>{item.label}</span><strong>{item.value}</strong>{item.construction?<><small>Dönem: {cpiPeriod(item.detail)} · 2021=100</small><small>Yıllık değişim: {constructionRate(constructionCalendar?.annualChange)}</small><small>Aylık değişim: {constructionRate(constructionAdjusted?.monthlyChange)}</small><small>TÜİK · Aylık yayımlanır</small><small>Son çekim: {verifiedTime(construction?.retrievedAt)} (TSİ)</small>{[construction,constructionCalendar,constructionAdjusted].some(x=>x&&x.status!=='available')&&<small role="status">Güncel kaynak doğrulanamadı; son doğrulanmış kayıt gösteriliyor.</small>}</>:<><small>{item.policy?'Yürürlük tarihi':'Dönem'}: {item.policy?(item.detail||'Son doğrulanmış dönem'):cpiPeriod(item.detail)}</small>{!item.policy&&<><small>Aylık yayımlanır · TÜİK / TCMB EVDS</small><small>Son doğrulama: {verifiedTime(cpi?.retrievedAt)} (TSİ)</small>{cpi&&cpi.status!=='available'&&<small role="status">Güncel kaynak doğrulanamadı; son başarılı dönem gösteriliyor.</small>}</>}{item.policy&&<><small>Son doğrulama: {verifiedTime(policy?.retrievedAt)} (TSİ)</small>{policy?.status!=='available'&&<small role="status">{policy?.value!=null?'Güncel kaynak doğrulanamadı; son başarılı kayıt gösteriliyor.':'Politika faizi şu anda doğrulanamıyor.'}</small>}</>}</>}</article>)}</section>
 }
 
 function newsImageFor(_item:any,index:number){
