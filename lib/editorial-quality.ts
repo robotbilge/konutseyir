@@ -1,3 +1,4 @@
+import {rentPriceGapGuide,rentPriceGapEvidence} from './rent-price-gap-december-2026';
 import {renovationQuoteGuide,renovationQuoteEvidence} from './renovation-quotes-december-2026';
 import {mortgageShareGuide,mortgageShareEvidence} from './mortgage-share-december-2026';
 import {prepaidRentGuide,prepaidRentEvidence} from './prepaid-rent-december-2026';
@@ -39,6 +40,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [rentPriceGapGuide.slug]:rentPriceGapEvidence,
  [renovationQuoteGuide.slug]:renovationQuoteEvidence,
  [mortgageShareGuide.slug]:mortgageShareEvidence,
  [prepaidRentGuide.slug]:prepaidRentEvidence,

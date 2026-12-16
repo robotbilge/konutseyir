@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'kira-konut-fiyat-artisi-farki-kira-getirisi':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Endeks değişimi ile kendi dairenizin kira verimini ayrı hesaplayın.'},
  'tadilat-teklifi-kapsam-birim-fiyat':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Tadilat tekliflerini aynı yüzey, malzeme ve iş listesiyle karşılaştırın.'},
  'ipotekli-satis-payi-kredi-onay-orani':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Gerçekleşen satışların payını kişisel kredi onayından ve alım bütçesinden ayırın.'},
  'yillik-pesin-kira-indirimi-bugunku-deger':{src:'/images/editorial/investment-returns.webp',alt:'Anahtar, hesap makinesi ve bütçe defterinden oluşan temsili konut görseli',caption:'Temsili görsel. Peşin kira ile aylık takvimi aynı dönemde ve aynı tarihte karşılaştırın.'},
@@ -19,6 +20,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'kira-konut-fiyat-artisi-farki-kira-getirisi':{title:'Kendi kira tahsilatı ve giderlerinizi hesaplayın',text:'Konut değerini, kira tutarını, boş kalma süresini ve sahibin giderlerini kendi belgelerinizle belirleyin; endeks oranlarını otomatik kira tutarı saymayın.',href:'/hesaplama/net-kira/',label:'Net kira hesabını aç →'},
  'tadilat-teklifi-kapsam-birim-fiyat':{title:'Tadilat bütçesini toplam alıma ekleyin',text:'Kapsamı doğrulanmış nihai tadilat tutarını alım giderleriyle birlikte kontrol edin; avansı ve toplam bedeli iki kez gider saymayın.',href:'/hesaplama/alim-maliyeti/',label:'Alım maliyeti hesabını aç →'},
  'ipotekli-satis-payi-kredi-onay-orani':{title:'Alım giderlerini ayrı hesaplayın',text:'Satış bedeli dışında doğruladığınız kalemleri bütçeye ekleyin; kullanılabilir nakit ve krediyi kendi dosyanızla karşılaştırın.',href:'/hesaplama/alim-maliyeti/',label:'Alım maliyeti hesabını aç →'},
  'yillik-pesin-kira-indirimi-bugunku-deger':{title:'Net alternatifinizi ayrı hesaplayın',text:'Doğruladığınız banka teklifinin net sonucunu kontrol edin; oranı ve vade boyunca nakde erişimi varsayımsal hesaptan ayırın.',href:'/hesaplama/mevduat/',label:'Net mevduat hesabını aç →'},
