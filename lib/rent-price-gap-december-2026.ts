@@ -1,0 +1,43 @@
+export const rentPriceGapGuide={
+ slug:'kira-konut-fiyat-artisi-farki-kira-getirisi',
+ title:'Kirada %24,9, konut fiyatında %19,5 artış: Aradaki fark kira getirisi mi?',
+ summary:'Kasım 2026 endekslerindeki 5,4 yüzde puanlık fark bir kira getirisi değildir. Aynı varsayımsal dairede değer, kira, boş kalma ve giderleri birlikte hesaplayarak farkın ne anlama geldiğini görün.',
+ publishedAt:'2026-12-16',updatedAt:'2026-12-16',
+ body:['TCMB’nin 16 Aralık 2026’da yayımladığı Kasım 2026 verilerinde Türkiye Konut Fiyat Endeksi yıllık nominal yüzde 19,5, Yeni Kiracı Kira Endeksi yüzde 24,9 arttı. Evini kiraya veren veya kiraya vermek için konut arayan kişinin sorusu anlaşılır: Kira daha hızlı yükseldiyse yatırımın getirisi de aradaki fark kadar mı arttı? Hayır. İki değişim oranının farkı 5,4 yüzde puandır; bu sayı ne yıllık kira verimi ne de net kazançtır. Aşağıdaki hesap, haberden kişisel bütçeye geçerken hangi pay ve paydayı kullanacağınızı gösteriyor.']
+};
+export const rentPriceGapSections=[
+ {heading:'Aynı dönemin iki endeksi, aynı dairenin hesabı değildir',paragraphs:[
+ 'Karşılaştırılan yıllık oranların dönemi Kasım 2025–Kasım 2026, kapsamı Türkiye genelidir. Bültenin yayımladığı oranlar bir ondalığa yuvarlanmıştır. Aylık değişimler ise konut fiyatında yüzde 1,3, yeni kiracı kirasında yüzde 2,2’dir; aylık oranla yıllık oranı birbirinden çıkarmayın. Bu yazıdaki 5,4 puan, yalnız iki yıllık nominal oranın farkıdır. Reel değişim veya enflasyondan arındırılmış kira geliri hesabı değildir.',
+ 'TCMB metaverisine göre KFE, bankalara kredi başvurusu sırasında hazırlanan değerleme raporlarından yararlanır; kredinin kullandırılmış olması şart değildir. Her iki endeks gözlemlenebilir konut özelliklerinin kalite etkisini ayıklamayı amaçlar. Yeni Kiracı Kira Endeksi de yeni kiracı kira değişimini izler. Seriler aynı tekil dairenin ardışık satış ve kira kaydı değildir. Bu nedenle ulusal oranları bir mahalleye, mevcut kiracınızın ödemesine veya sözleşme yenileme oranına otomatik taşıyamazsınız.'
+ ]},
+ {heading:'Önce kira veriminin payını ve paydasını yazın',paragraphs:[
+ 'Öğretici başlangıç varsayımımız: Değeri 5.000.000 TL olan bir dairenin aylık kirası 25.000 TL olsun. Kesintisiz on iki ay tahsilat kabulüyle yıllık brüt kira 25.000 × 12 = 300.000 TL, güncel değere göre brüt kira verimi 300.000 / 5.000.000 × 100 = yüzde 6’dır. Pay yıllık kira tutarı, payda konutun aynı tarihteki varsayımsal değeridir. Yüzde 6, fiyatın bir yıldaki artışı anlamına gelmez.',
+ 'Bu başlangıç tutarları resmî ortalama fiyat veya kira değildir; bağımsız örnek girdileridir. Eski satın alma bedelini payda yaparsanız maliyetinize göre başka bir oran bulursunuz. Onu bugünkü değere göre verimle aynı isim altında karşılaştırmayın. Yeni alım kararında ise satış bedeline eklenen işlem ve hazırlık giderlerini ayrıca hesaba katın. Bu örneğin paydası toplam edinim maliyeti değil, konutun varsayımsal değeridir.'
+ ]},
+ {heading:'5,4 puanlık fark örnekte verimi yalnız 0,27 puan artırıyor',paragraphs:[
+ 'Şimdi yalnız matematiği göstermek için aynı hayalî dairenin değerine yüzde 19,5, aylık kirasına yüzde 24,9 artış uygulayalım. Bu, endekslerden elde edilmiş gerçek bir daire gözlemi veya gelecek yıl tahmini değildir. Yeni değer 5.000.000 × 1,195 = 5.975.000 TL; aylık kira 25.000 × 1,249 = 31.225 TL olur. On iki aylık brüt kira 374.700 TL’ye çıkar.',
+ 'Yeni brüt verim 374.700 / 5.975.000 × 100 ≈ yüzde 6,27’dir. Önceki yüzde 6 ile fark yaklaşık 0,27 yüzde puandır. Haber oranları arasındaki 24,9 − 19,5 = 5,4 puanı buraya kira getirisi diye yazmak yanlış olur. Çünkü kira tutarı büyürken onu böldüğünüz konut değeri de büyümüştür. Hesapta resmî bültenin yuvarlanmış oranları kullanıldığı için sonuç da yaklaşık bir senaryodur; piyasanın ortalama kira verimini ölçmez.'
+ ]},
+ {heading:'Boş kalan ay ve sahibin giderleri sonucu yeniden değiştirir',paragraphs:[
+ 'Aynı yeni kira ve değerle, yılda bir ay boş kalma ve sahibin üstlendiği yıllık toplam 60.000 TL gider varsayalım. Tahsilat 31.225 × 11 = 343.475 TL, belirtilen giderler sonrası tutar 343.475 − 60.000 = 283.475 TL olur. Değere oranı yaklaşık yüzde 4,74’tür. Bu da kişisel gelir vergisi ve finansman ödemeleri düşülmüş nihai net kâr değildir; yalnız tanımladığımız iki kesintinin etkisini gösterir.',
+ 'Gerçek dosyada bakım, sigorta, sahibin sorumlu olduğu aidat ve kiracı değişimi giderlerini belgeleyin; kimin ödediğini bilmediğiniz kalemi kesin gider saymayın. Alım masrafı, kredi faizi ve vergi bu örneğin dışında tutulmuştur. Bunları ayrıca hesaplamadan yüzde 4,74’ü harcanabilir kazanç gibi okumayın. İlan kirası ile tahsil edilen kira da farklı olabilir; boş kalma süresini sıfır kabul etmek ayrıca gerekçelendirilmesi gereken bir varsayımdır.'
+ ]},
+ {heading:'Karardan önce üç satırlık kontrol yapın',paragraphs:[
+ 'Birinci satıra değerleme tarihini, tutarını ve dayanağını; ikinci satıra kira tarihini, tahsil edilebilir tutarı ve doluluk varsayımını yazın. Üçüncü satıra giderleri, finansmanı ve verginin dahil olup olmadığını ekleyin. Tarihi veya coğrafi kapsamı farklı verileri tek bir güncel piyasa oranı gibi birleştirmeyin. Kiracı mevcutsa yeni kiracı endeksini sözleşmeye otomatik zam talimatı olarak kullanmayın; sözleşme ve uygulanabilir kurallar ayrıca değerlendirilir.',
+ 'KonutSeyir’in net kira aracına kendi doğrulanmış tutarlarınızı girip boş kalma ve gider varsayımlarını değiştirin. Haber iki serinin farklı hızlarda hareket ettiğini gösterir; sizin dairenizdeki kazancı belirlemez. Satıcı için değer beklentisi, alıcı için toplam maliyet, ev sahibi için tahsilat planı ayrı kontrol gerektirir. Sonuç tablonuzda hem kullanılan tarihleri hem dışarıda bırakılan kalemleri görünür tutun; karşılaştırılabilir hesabı sağlayan şey tek bir manşet yüzdesi değildir.'
+ ]}
+];
+export const rentPriceGapEvidence={takeaways:[
+ 'Kasım 2026’da Türkiye genelinde yıllık nominal KFE %19,5, yeni kiracı kira endeksi %24,9 arttı; fark 5,4 yüzde puandır, kira verimi değildir.',
+ 'Öğretici örnekte iki oran aynı hayalî konuta uygulandığında brüt kira verimi %6’dan yaklaşık %6,27’ye çıkar; bu bir piyasa verim ölçümü değildir.',
+ 'Bir ay boş kalma ve yıllık 60.000 TL gider varsayımıyla oran yaklaşık %4,74 olur; vergi, finansman ve alım giderleri hesap dışında tutulmuştur.'
+],sources:[
+ {label:'TCMB · Konut Fiyat Endeksi ve Yeni Kiracı Kira Endeksi, Kasım 2026',url:'https://www.tcmb.gov.tr/wps/wcm/connect/8bbac42a-c854-4c58-8b0c-e7e55c35ec2d/KFE.pdf?MOD=AJPERES',scope:'Yayım: 16 Aralık 2026, 10.00. Türkiye, 2023=100; yıllık nominal değişim KFE %19,5, YKKE %24,9; aylık değişim sırasıyla %1,3 ve %2,2. Sayfa 1 ve 4. Makale bültendeki bir ondalığa yuvarlanmış oranları kullanır; bunlar mutlak TL fiyat veya tek konut kaydı değildir.'},
+ {label:'TCMB · Konut Fiyat Endeksi metaverisi',url:'https://www.tcmb.gov.tr/wps/wcm/connect/b4628fa9-11a7-4426-aee6-dae67fc56200/KFE-Metaveri.pdf?MOD=AJPERES',scope:'Kontrol: 16 Aralık 2026. KFE değerleme raporlarına dayanır; kredi kullandırım şartı aranmaz. KFE ve YKKE kalite etkisinden arındırılmış değişim endeksleridir. Ulusal endekslerin oranı, aynı dairenin kira verimi veya mevcut sözleşmenin zam oranı değildir.'},
+ {label:'CNBC-e · Merkez Bankası duyurdu: Konut fiyatları kasımda yıllık bazda azaldı',url:'https://www.cnbce.com/veriler/merkez-bankasi-duyurdu-konut-fiyatlari-kasimda-yillik-bazda-azaldi-h44149',scope:'16 Aralık 2026, 10.06 yayın, 10.21 güncelleme. İkincil haber üzerinden duyuru tarihi ve sonuç kontrolü. Başlıktaki azalma reel değişime ilişkindir; makaledeki nominal oranların asıl kaynağı TCMB bültenidir.'}
+]};
+export const rentPriceGapWorkbook={question:'Kira artışı ile konut fiyatı artışı arasındaki farkı, kira getirisiyle karıştırıyor musunuz?',deliverable:'Aynı tarihli konut değeri, kira tahsilatı ve gider varsayımlarıyla ayrı brüt ve gider sonrası oranlar.',rows:[
+ {finding:'%24,9 ile %19,5 arasındaki fark getiri sanılıyor.',evidence:'Kasım 2026 bültenindeki aynı kapsam ve döneme ait iki yıllık nominal oran.',action:'Farkı 5,4 yüzde puan olarak yazın; kira verimini yıllık kira / aynı tarihli konut değeri formülüyle ayrıca hesaplayın.'},
+ {finding:'Kira büyürken konut değeri sabit tutuluyor.',evidence:'Öğretici senaryoda 31.225 TL aylık kira ve 5.975.000 TL konut değeri.',action:'374.700 TL yıllık brüt kirayı yeni değere bölün: yaklaşık %6,27. Sonucu ulusal piyasa ortalaması saymayın.'},
+ {finding:'On iki ay gelir ve sıfır gider kesin kabul ediliyor.',evidence:'Doluluk kaydı, gider belgeleri ve dahil olmayan vergi/finansman kalemleri.',action:'Örnekte 11 aylık tahsilattan 60.000 TL gider düşülünce 283.475 TL kalır; yaklaşık %4,74 oranının kapsamını açık yazın.'}
+]};
