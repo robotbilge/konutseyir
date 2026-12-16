@@ -9,7 +9,7 @@ export type MarketItem={series:string,value:number|null,period:string|null,statu
 const initialMarketData=marketSnapshot.data as MarketItem[];
 export function useMarketData(){
  const[data,setData]=useState<MarketItem[]>(initialMarketData);
- useEffect(()=>{const controller=new AbortController();fetch('/api/market-data',{signal:controller.signal}).then(r=>r.ok?r.json():Promise.reject()).then(j=>Array.isArray(j.data)&&setData(j.data)).catch(()=>{});return()=>controller.abort()},[]);
+ useEffect(()=>{const controller=new AbortController();fetch('/api/market-data',{signal:controller.signal,cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject()).then(j=>Array.isArray(j.data)&&setData(j.data)).catch(()=>{});return()=>controller.abort()},[]);
  return data;
 }
 const pct=(value:number|null)=>value==null?'—':`%${value.toLocaleString('tr-TR',{maximumFractionDigits:2})}`;
