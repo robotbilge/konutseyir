@@ -1,3 +1,4 @@
+import {downPaymentInsuranceGuide,downPaymentInsuranceSections} from './down-payment-insurance-december-2026';
 import {saleWaitGuide,saleWaitSections} from './sale-wait-december-2026';
 import {rentPriceGapGuide,rentPriceGapSections} from './rent-price-gap-december-2026';
 import {renovationQuoteGuide,renovationQuoteSections} from './renovation-quotes-december-2026';
@@ -176,12 +177,13 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
- saleWaitGuide, rentPriceGapGuide, renovationQuoteGuide, mortgageShareGuide, prepaidRentGuide, constructionCostGuide, maintenanceReserveGuide, creditCapacityGuide, titleFeeYearendGuide, downPaymentCashGuide, mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
+ downPaymentInsuranceGuide, saleWaitGuide, rentPriceGapGuide, renovationQuoteGuide, mortgageShareGuide, prepaidRentGuide, constructionCostGuide, maintenanceReserveGuide, creditCapacityGuide, titleFeeYearendGuide, downPaymentCashGuide, mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
 ] as const;
 
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [downPaymentInsuranceGuide.slug]:downPaymentInsuranceSections,
  [saleWaitGuide.slug]:saleWaitSections,
  [rentPriceGapGuide.slug]:rentPriceGapSections,
  [renovationQuoteGuide.slug]:renovationQuoteSections,

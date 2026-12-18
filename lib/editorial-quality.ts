@@ -1,3 +1,4 @@
+import {downPaymentInsuranceGuide,downPaymentInsuranceEvidence} from './down-payment-insurance-december-2026';
 import {saleWaitGuide,saleWaitEvidence} from './sale-wait-december-2026';
 import {rentPriceGapGuide,rentPriceGapEvidence} from './rent-price-gap-december-2026';
 import {renovationQuoteGuide,renovationQuoteEvidence} from './renovation-quotes-december-2026';
@@ -41,6 +42,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [downPaymentInsuranceGuide.slug]:downPaymentInsuranceEvidence,
  [saleWaitGuide.slug]:saleWaitEvidence,
  [rentPriceGapGuide.slug]:rentPriceGapEvidence,
  [renovationQuoteGuide.slug]:renovationQuoteEvidence,
