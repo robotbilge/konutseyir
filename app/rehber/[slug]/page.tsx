@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'projeden-ev-muteahhit-yetki-belgesi-2027':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Sözleşmedeki şirketi, müteahhit yetki belgesini ve ruhsatı aynı proje dosyasında eşleştirin.'},
  'konut-pesinati-tmsf-2027-faiz-limiti':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Peşinatın sigorta kapsamını, faiz payını ve tapu günü kullanılabilirliğini ayrı kontrol edin.'},
  'ikinci-el-konut-satisi-bekleme-fiyat-esigi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Satış fiyatını, ödeme tarihini ve bekleme giderlerini birlikte karşılaştırın.'},
  'kira-konut-fiyat-artisi-farki-kira-getirisi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Endeks değişimi ile kendi dairenizin kira verimini ayrı hesaplayın.'},
@@ -22,6 +23,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'projeden-ev-muteahhit-yetki-belgesi-2027':{title:'Ödeme öncesi tapu kontrollerini tamamlayın',text:'Yetki belgesi kontrolünü, taşınmazın tapu ve hukuki durum incelemesiyle birlikte yürütün; farklı belgeleri birbirinin yerine koymayın.',href:'/rehber/tapu-kontrolu/',label:'Tapu kontrol listesini aç →'},
  'konut-pesinati-tmsf-2027-faiz-limiti':{title:'Vade sonu tutarını kendi teklifinizle hesaplayın',text:'Gerçek banka oranını, faiz işleyen gün sayısını ve kesinti koşullarını kullanın. Net vade sonu tutarını sigorta kapsamı hesabıyla aynı şey saymayın.',href:'/hesaplama/mevduat/',label:'Net mevduat hesabını aç →'},
  'ikinci-el-konut-satisi-bekleme-fiyat-esigi':{title:'Satış bedelinden kalan tutarı ayrıca kontrol edin',text:'Kredi kapama ve satış giderlerini kendi belgelerinizle hesaplayın; brüt teklif ile elinize geçecek tutarı ayrı tutun.',href:'/karar-araclari/#net-satis',label:'Net satış hesabını aç →'},
  'kira-konut-fiyat-artisi-farki-kira-getirisi':{title:'Kendi kira tahsilatı ve giderlerinizi hesaplayın',text:'Konut değerini, kira tutarını, boş kalma süresini ve sahibin giderlerini kendi belgelerinizle belirleyin; endeks oranlarını otomatik kira tutarı saymayın.',href:'/hesaplama/net-kira/',label:'Net kira hesabını aç →'},
