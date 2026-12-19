@@ -44,3 +44,16 @@ Hedef: https://konutseyir.com/rehber/projeden-ev-muteahhit-yetki-belgesi-2027/
 Servis kabulü cihazda gösterim garantisi değildir. Ayrı manuel push yapılmadı.
 
 Instagram yayın makbuzu ve analitik sonuçları doğrulama sonrası eklenecek.
+
+## Tamamlanan yayın makbuzu
+- Europe/Istanbul gün: 19 Aralık 2026.
+- Instagram: https://www.instagram.com/p/DhIQFrpjNY9/
+- Media ID: 18176854042511702.
+- Hesap: @konutseyir / 17841471336860196. Windsor create_image_post yalnız bir kez çağrıldı.
+- Tarayıcıda doğru hesap, tam açıklama, makale hedefi, yüklenmiş gerçek görsel ve görünür AI content etiketi doğrulandı. Görsel boş değil.
+- Açıklama: 132 kelime (hashtagler hariç), 8 hashtag. Profilde konutseyir.com bağlantısı ve açıklamada Makaleler yönlendirmesi doğrulandı.
+- GitHub Actions: completed / success; Pages ve Worker başarılı. Verify live guides and notify subscribers başarılı.
+- Push: configured=true; newGuides=1; sent=3; acceptedByPushService=3; failed=0; pending=0; undelivered=0. Bildirim başlığı makale başlığı, hedef canonical makale yolu. Cihazda gösterim garantisi verilmedi.
+- Analitik: Windsor okumaları Free plan hesap kotası nedeniyle kapalı. Metricool doğrulanmış @konutseyir markası 8076399 için 19 Aralık sorgusunda rows=[] döndü. Yeni gönderi erişimi, profil bağlantısı tıklaması ve GA4 oturumları ölçülemedi; sıfır olarak raporlanmadı.
+- Reklam harcaması, hesap ayarı değişikliği veya manuel ikinci push yok. Aynı gün ikinci makale/Instagram paylaşımı üretilmedi.
+- Medya dalı main'e birleştirilmedi; yeni üretim dağıtımı tetiklenmedi.
