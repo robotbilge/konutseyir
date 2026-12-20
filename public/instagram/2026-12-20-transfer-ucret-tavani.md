@@ -46,3 +46,14 @@ Hedef: https://konutseyir.com/rehber/tapu-para-transferi-2027-ucret-tavani-limit
 Başlık makale konusunu gösterir; servis kabulü cihazda gösterim garantisi değildir. Mevcut deploy-worker/Verify live guides and notify subscribers mekanizması kullanıldı; ayrı manuel push yok.
 
 Instagram makbuzu ve analitik sonucu doğrulama sonrasında eklenecek.
+
+## Tamamlanan yayın kaydı
+- Gün: 20 Aralık 2026, Türkiye saati.
+- Instagram: https://www.instagram.com/p/DhK0DMCDnm8/; media ID: 18121061354030145.
+- Hesap: @konutseyir / 17841471336860196; Windsor create_image_post yalnız bir kez çağrıldı.
+- 1080×1350 JPEG, gerçek yüklenmiş görsel, doğru açıklama ve görünür AI content etiketi tarayıcıda doğrulandı. Profilde konutseyir.com bağlantısı var; açıklama Makaleler bölümüne yönlendiriyor.
+- Açıklama: 139 kelime (hashtagler hariç), 8 hashtag. Açıklamadaki URL'nin tıklanabilir olmadığı belirtilmiştir.
+- Workflow: completed / success; Pages, Worker ve Verify live guides and notify subscribers başarılı.
+- Push: newGuides=1; configured=true; sent=3; acceptedByPushService=3; failed=0; pending=0; undelivered=0. Hedef yukarıdaki canonical makale URL'si. Cihazda kesin gösterim iddiası yok.
+- Analitik: Windsor okumaları Free plan hesap kotası nedeniyle kapalı; hesaplar/plan değiştirilmedi. Metricool doğrulanmış @konutseyir markası 8076399 için 20 Aralık sorgusunda rows=[] döndü. Organik erişim, profil tıklaması ve GA4 oturumları ölçülemedi; sıfır olarak raporlanmadı.
+- Reklam harcaması, manuel ikinci push veya mükerrer Instagram paylaşımı yok. Medya dalı main'e birleştirilmedi; yeniden üretim dağıtımı tetiklenmedi.
