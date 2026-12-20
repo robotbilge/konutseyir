@@ -1,3 +1,4 @@
+import {transferFeesGuide,transferFeesEvidence} from './transfer-fees-december-2026';
 import {contractorCheckGuide,contractorCheckEvidence} from './contractor-check-december-2026';
 import {downPaymentInsuranceGuide,downPaymentInsuranceEvidence} from './down-payment-insurance-december-2026';
 import {saleWaitGuide,saleWaitEvidence} from './sale-wait-december-2026';
@@ -43,6 +44,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [transferFeesGuide.slug]:transferFeesEvidence,
  [contractorCheckGuide.slug]:contractorCheckEvidence,
  [downPaymentInsuranceGuide.slug]:downPaymentInsuranceEvidence,
  [saleWaitGuide.slug]:saleWaitEvidence,
