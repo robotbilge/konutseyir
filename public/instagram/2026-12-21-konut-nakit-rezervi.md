@@ -44,3 +44,15 @@ Hedef: https://konutseyir.com/rehber/ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi/
 Başlık makale konusu; servis kabulü cihazda gösterim garantisi değildir. Mevcut deploy-worker/Verify live guides and notify subscribers adımı kullanıldı; ayrı manuel push yok.
 
 Instagram makbuzu ve analitik sonucu doğrulamadan sonra eklenecek.
+
+## Tamamlanan yayın makbuzu
+- Gün: 21 Aralık 2026, Türkiye saati.
+- Instagram: https://www.instagram.com/p/DhNZYWXiAaF/; media ID: 17885335638630808.
+- Hesap: @konutseyir / 17841471336860196. Windsor create_image_post yalnız bir kez çağrıldı.
+- Tarayıcıda yüklenmiş gerçek görsel, doğru metin, makale URL'si ve görünür AI content etiketi doğrulandı. 1080×1350 JPEG; açıklama 141 kelime (hashtagler hariç), 8 hashtag.
+- Profilde konutseyir.com bağlantısı ve açıklamada Makaleler yönlendirmesi var; açıklamadaki URL'nin tıklanabilir olmadığı belirtilmiştir.
+- Sabahki DhM7ZMDDZOv gönderisinin tam açıklaması okundu: TAKS/KAKS arsa analizi, kampanya taks_kaks_20261221; bu makalenin veya nakit rezervi konusunun tekrarı değil.
+- Workflow: completed / success. Pages, Worker ve Verify live guides and notify subscribers başarılı.
+- Push: newGuides=1; configured=true; sent=3; acceptedByPushService=3; failed=0; pending=0; undelivered=0. Hedef yukarıdaki canonical makale URL'si. Servis kabulü cihazda kesin gösterim garantisi olarak sunulmadı.
+- Analitik: Windsor Free plan hesap kotası nedeniyle okumalar kapalı; hesap/plan değiştirilmedi. Metricool doğrulanmış @konutseyir markası 8076399 için 21 Aralık sorgusunda rows=[] döndü. Organik erişim, profil tıklaması ve GA4 oturumları ölçülemedi; sıfır olarak kaydedilmedi.
+- Reklam harcaması, manuel ikinci push veya aynı makaleye mükerrer Instagram gönderisi yok. Medya dalı main'e birleştirilmedi; yeniden üretim dağıtımı tetiklenmedi.
