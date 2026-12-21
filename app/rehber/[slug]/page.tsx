@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ 'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Konut alımından sonra kalan nakdi, taahhüt edilmiş giderleri ve gelir kaybındaki aylık açığı ayrı hesaplayın.'},
  'tapu-para-transferi-2027-ucret-tavani-limit':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Tapu günü ödeme planında transfer ücretini, kullanılabilir limiti ve ödeme güvenliğini ayrı kontrol edin.'},
  'projeden-ev-muteahhit-yetki-belgesi-2027':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Sözleşmedeki şirketi, müteahhit yetki belgesini ve ruhsatı aynı proje dosyasında eşleştirin.'},
  'konut-pesinati-tmsf-2027-faiz-limiti':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Peşinatın sigorta kapsamını, faiz payını ve tapu günü kullanılabilirliğini ayrı kontrol edin.'},
@@ -24,6 +25,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ 'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{title:'Gerçek kredi yükünü bütçenize ekleyin',text:'Bankanın ödeme planını kullanın; varsayımsal taksiti kendi tutarınızla değiştirin. Kredi hesabı, gelir kaybı rezervi kontrolünün yerine geçmez.',href:'/kredi-hesaplama/',label:'Kredi hesabını aç →'},
  'tapu-para-transferi-2027-ucret-tavani-limit':{title:'Transfer ücretini güvenli ödeme bedelinden ayırın',text:'Tapu ödemesindeki havuz hesabı ve hizmet bedeli ayrı bir kontrol konusudur. İşlem tarihindeki güncel koşulları bankanızdan doğrulayın.',href:'/rehber/tapuda-guvenli-odeme-600-tl-nakit-plani/',label:'Tapuda ödeme planı rehberini aç →'},
  'projeden-ev-muteahhit-yetki-belgesi-2027':{title:'Ödeme öncesi tapu kontrollerini tamamlayın',text:'Yetki belgesi kontrolünü, taşınmazın tapu ve hukuki durum incelemesiyle birlikte yürütün; farklı belgeleri birbirinin yerine koymayın.',href:'/rehber/tapu-kontrolu/',label:'Tapu kontrol listesini aç →'},
  'konut-pesinati-tmsf-2027-faiz-limiti':{title:'Vade sonu tutarını kendi teklifinizle hesaplayın',text:'Gerçek banka oranını, faiz işleyen gün sayısını ve kesinti koşullarını kullanın. Net vade sonu tutarını sigorta kapsamı hesabıyla aynı şey saymayın.',href:'/hesaplama/mevduat/',label:'Net mevduat hesabını aç →'},
