@@ -51,5 +51,19 @@ Bildirim başlığı: Yıl sonu kira kontrolü: Bankaya gelen paranın tamamı 2
 Görsel doğrulaması: {"width":1080,"height":1350,"bytes":544081,"sourceWidth":1122,"sourceHeight":1402,"quality":94}. Görsel gerçekten açılıp metin ve rakamları kontrol edildi.
 Canva aktarım/export aracı bu bağlantıda bulunmadığı için izinli JPEG alternatifi kullanıldı.
 
-## Instagram sonucu
-Henüz gönderilmedi. Tek yayın için hazır; sonuç ayrıca kaydedilecek.
+## Kesin yayın kaydı
+- Instagram hesabı: @konutseyir / 17841471336860196 (Windsor bağlantısı ve kamu profili doğrulandı).
+- Medya ID: 18056250275818386
+- Gönderi URL: https://www.instagram.com/p/DhP-0-ODWjd/
+- Gerçek yayımlanan görsel, açıklama, tüm rakamlar, 7 hashtag, makale URL'si ve AI content etiketi tarayıcıda doğrulandı. Gönderi boş değildir.
+- Tek image-post çağrısı yapıldı. Yeniden gönderilmedi.
+- JPEG: 1080×1350, 544081 bayt, kalite 94. Üretilen ve yayımlanan dosya aynı içeriktir.
+- Üretim workflow: {"id":51048740239,"status":"completed","conclusion":"success","url":"https://github.com/robotbilge/konutseyir/actions/runs/51048740239"}
+- Web push: {"guidePublications":{"ok":true,"initialized":false,"newGuides":1,"push":{"configured":true,"sent":3,"failed":0,"pending":0,"undelivered":0}},"acceptedByPushService":3}
+- Push hedefi: https://konutseyir.com/rehber/kira-tahsilati-hangi-yilin-geliri/
+- Bildirim başlığı: Yıl sonu kira kontrolü: Bankaya gelen paranın tamamı 2026 geliri mi?
+
+## Analitik
+22 Aralık 2026 yayın sonrası kontrol: Metricool brand 8076399 instagramData=konutseyir. İstenen yeni feed gönderisi/tarih/ID/URL/organik erişim alanlarında rows=[]; bu yeni gönderi için ölçüm henüz dönmedi. Sıfır erişim anlamına gelmez.
+Windsor Instagram/GA4 okuması Free plan bağlı hesap kotası nedeniyle duraklatılmıştır. Hesap kaldırma, paket değiştirme veya harcama yapılmadı. Profil bağlantısı tıklaması ve site oturumları doğrulanamadı; sıfır diye kaydedilmedi.
+Reklam bütçesi harcanmadı. Analitik erişim hatası yayın engeli yapılmadı.
