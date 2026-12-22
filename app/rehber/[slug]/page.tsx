@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ "kira-tahsilati-hangi-yilin-geliri":{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Kira tahsilat tarihi ile ait olduğu dönemi ayırın; banka toplamı ile gayrisafi hasılat aynı olmayabilir.'},
  'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Konut alımından sonra kalan nakdi, taahhüt edilmiş giderleri ve gelir kaybındaki aylık açığı ayrı hesaplayın.'},
  'tapu-para-transferi-2027-ucret-tavani-limit':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Tapu günü ödeme planında transfer ücretini, kullanılabilir limiti ve ödeme güvenliğini ayrı kontrol edin.'},
  'projeden-ev-muteahhit-yetki-belgesi-2027':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Sözleşmedeki şirketi, müteahhit yetki belgesini ve ruhsatı aynı proje dosyasında eşleştirin.'},
@@ -25,6 +26,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ "kira-tahsilati-hangi-yilin-geliri":{title:'Tahsilatı net getiriden ayırın',text:'Hasılatın yılını belirledikten sonra gider ve boş kalma etkisini ayrıca inceleyin. Net kira getirisi hesabı, kişisel vergi beyanınızın yerine geçmez.',href:'/rehber/net-kira-getirisi/',label:'Net kira getirisi rehberini aç →'},
  'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{title:'Gerçek kredi yükünü bütçenize ekleyin',text:'Bankanın ödeme planını kullanın; varsayımsal taksiti kendi tutarınızla değiştirin. Kredi hesabı, gelir kaybı rezervi kontrolünün yerine geçmez.',href:'/kredi-hesaplama/',label:'Kredi hesabını aç →'},
  'tapu-para-transferi-2027-ucret-tavani-limit':{title:'Transfer ücretini güvenli ödeme bedelinden ayırın',text:'Tapu ödemesindeki havuz hesabı ve hizmet bedeli ayrı bir kontrol konusudur. İşlem tarihindeki güncel koşulları bankanızdan doğrulayın.',href:'/rehber/tapuda-guvenli-odeme-600-tl-nakit-plani/',label:'Tapuda ödeme planı rehberini aç →'},
  'projeden-ev-muteahhit-yetki-belgesi-2027':{title:'Ödeme öncesi tapu kontrollerini tamamlayın',text:'Yetki belgesi kontrolünü, taşınmazın tapu ve hukuki durum incelemesiyle birlikte yürütün; farklı belgeleri birbirinin yerine koymayın.',href:'/rehber/tapu-kontrolu/',label:'Tapu kontrol listesini aç →'},
