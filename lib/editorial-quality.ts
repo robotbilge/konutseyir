@@ -1,3 +1,4 @@
+import {buyerInterestGuide,buyerInterestEvidence} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsEvidence} from './rent-receipts-december-2026';
 import {cashReserveGuide,cashReserveEvidence} from './cash-reserve-december-2026';
 import {transferFeesGuide,transferFeesEvidence} from './transfer-fees-december-2026';
@@ -46,6 +47,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [buyerInterestGuide.slug]:buyerInterestEvidence,
  [rentReceiptsGuide.slug]:rentReceiptsEvidence,
  [cashReserveGuide.slug]:cashReserveEvidence,
  [transferFeesGuide.slug]:transferFeesEvidence,
