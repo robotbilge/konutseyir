@@ -1,3 +1,4 @@
+import {buyerInterestGuide,buyerInterestSections} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsSections} from './rent-receipts-december-2026';
 import {cashReserveGuide,cashReserveSections} from './cash-reserve-december-2026';
 import {transferFeesGuide,transferFeesSections} from './transfer-fees-december-2026';
@@ -181,6 +182,7 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
+ buyerInterestGuide,
  rentReceiptsGuide,
  cashReserveGuide, transferFeesGuide, contractorCheckGuide, downPaymentInsuranceGuide, saleWaitGuide, rentPriceGapGuide, renovationQuoteGuide, mortgageShareGuide, prepaidRentGuide, constructionCostGuide, maintenanceReserveGuide, creditCapacityGuide, titleFeeYearendGuide, downPaymentCashGuide, mortgageWaitGuide, rentalIncomeGuide, securePaymentGuide, rentBudgetGuide, rentCpiGuide, repoPauseGuide, buildingPermitsGuide, housingExpectationsGuide, socialRentalGuide, propertyTaxGuide, mortgageOfferGuide, newMortgageRuleGuide, housingNovemberGuide, urbanGuide, energyGuide, installmentGuide, saleChainGuide, appraisalGapGuide, daskBudgetGuide, rentalMoveGuide, refinanceGuide, homeSaleTaxGuide, duplicateListingGuide, shortStayGuide, sharedTitleGuide, rentalExpenseGuide, mortgagedHomeGuide, prepaidHomeGuide, newTenantRentGuide, landZoningGuide, managementPlanGuide
 ] as const;
@@ -188,6 +190,7 @@ export const guides=[
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [buyerInterestGuide.slug]:buyerInterestSections,
  [rentReceiptsGuide.slug]:rentReceiptsSections,
  [cashReserveGuide.slug]:cashReserveSections,
  [transferFeesGuide.slug]:transferFeesSections,
