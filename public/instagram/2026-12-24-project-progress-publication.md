@@ -47,6 +47,16 @@ KonutSeyir, 24 Aralık 2026. Temsili konut inşaatı ve iş programı dosyası. 
 Create an original premium Turkish Instagram article promotion image, portrait 4:5, exactly 1080x1350 if possible. KonutSeyir brand, emerald, warm ivory, muted gold. Upper half photorealistic daylight modern apartment construction scene, unfinished balcony in foreground, hardhat and a construction progress notebook on table; no people, no company logos, no fake official documents or approval stamps. Lower half crisp editorial typography with exact Turkish text and generous margins. Brand "KonutSeyir"; small source line "TÜİK · Aralık 2026"; main headline "İnşaat güveni 80,6"; subheadline "Bu, evinizin tamamlanma oranı değil."; useful hook "Teslim takvimini belgeyle kontrol edin"; text "İş programı · Kapsam · Teknik kayıt"; footer CTA "Hesap ve kontrol listesi: Profildeki site → Makaleler"; footer date "24 Aralık 2026 · Temsili yapay zekâ görseli". 80,6 is an index point level, do NOT put percent beside it. No extra figures, no statistical chart, no technical diagram. Realistic photography plus mobile-readable Turkish text, flawless characters, high contrast.
 
 ## Devam durumu
-Görsel üretimi başlatıldı; sonucu bekleniyor. Henüz Instagram gönderisi oluşturulmadı.
+Görsel üretimi tamamlandı. Bu çalışmanın yanıtında gerçek görsel açılıp kontrol edildi ve 1080×1350 JPEG olarak sunuldu. Dosya ortamı offline olduğundan yüklenebilir yerel dosya yolu oluşturulamadı; Instagram upload/create_image_post çağrısı yapılmadı. Instagram gönderisi oluşturulmadı; medya ID ve permalink yok.
 Çalışma sırasında yerel dosya ortamı offline oldu, tarayıcı bağlantısı kaldırıldı. PR/kaynaklar ve başarılı yayın sonuçları korunuyor; ikinci taslak, ikinci site yayını veya manuel ikinci push oluşturulmadı.
 Windsor Instagram hesabı @konutseyir / 17841471336860196 doğrulandı. Analitik okuması Free plan hesap kotası nedeniyle duraklatılmış; hesap veya plan değiştirilmedi.
+
+## Kesin sonuç ve devam notu
+- JPEG doğrulaması: {"width":1080,"height":1350,"bytes":496021,"quality":94}. PNG çıktısı yalnız format/boyut dönüşümüyle JPEG'e çevrildi; yeni içerik çizilmedi. Sayı 80,6 yüzde değildir, metin ve tarih doğru.
+- Görsel ve 130 kelimelik açıklama hazır; 7 hashtag, makalenin canonical URL'si ve profildeki site → Makaleler yönlendirmesi mevcut.
+- Instagram yayın durumu: NOT_PUBLISHED. Yükleme denemesi ve gönderi oluşturma yapılmadı; medya ID/URL bilinmiyor. Başarı iddiası yok.
+- Engel: yürütme ortamı offline ve tarayıcı bağlantısı kaldırılmış. Bu bir hesap yetkisi reddi veya Instagram servis arızası olarak sınıflandırılmadı.
+- Devam ederken makaleyi yeniden yayımlamayın, üretimi yeniden deploy etmeyin, manuel push göndermeyin. Aynı hazır görseli ve açıklamayı kullanın; önce Instagram'da aynı makale için gönderi oluşmadığını kontrol edin. Yeni günlük yayınla karıştırmayın.
+- Web push tamamlandı; hedef yeni makaledir. 3 servis kabulü, 0 failed/pending/undelivered; yapılandırma aktif. Cihaz gösterimi garanti değildir.
+- GA4/Instagram trafik verileri doğrulanamadı; sıfır kaydedilmedi. Reklam bütçesi harcanmadı.
+- Ortam kesintisi geçici kabul edildiğinden günlük çalışma kapatılmadı.
