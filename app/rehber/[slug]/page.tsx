@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ "insaat-guven-endeksi-proje-teslim-takvimi":{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Projedeki konutun teslim hazırlığını tarihli iş programı ve teknik kayıtlarla ayrı kontrol edin.'},
  "gayrimenkul-tercihi-hazir-alici-ilan-talebi":{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Genel yatırım tercihi ile belirli bir konut için yazılı teklif ve ödeme hazırlığı farklıdır.'},
  "kira-tahsilati-hangi-yilin-geliri":{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Kira tahsilat tarihi ile ait olduğu dönemi ayırın; banka toplamı ile gayrisafi hasılat aynı olmayabilir.'},
  'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{src:'/images/editorial/investment-returns.webp',alt:'Gün ışığı alan temsili konut iç mekânı',caption:'Temsili görsel. Konut alımından sonra kalan nakdi, taahhüt edilmiş giderleri ve gelir kaybındaki aylık açığı ayrı hesaplayın.'},
@@ -27,6 +28,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ "insaat-guven-endeksi-proje-teslim-takvimi":{title:'İlerleme kaydını sözleşme ve teminat kontrolüyle tamamlayın',text:'Saha ilerlemesi takibi, ön ödemeli satıştaki belge ve koruma koşullarının yerine geçmez. Kendi sözleşmeniz için ilgili başlıkları ayrıca inceleyin.',href:'/rehber/maketten-ev-alirken-teminat-hakedis/',label:'Ön ödemeli konut kontrolünü aç →'},
  "gayrimenkul-tercihi-hazir-alici-ilan-talebi":{title:'Fiyatı eşit koşullardaki konutlarla karşılaştırın',text:'Teklifin neden oluşmadığını incelerken alanı, konumu ve belge durumunu eşitleyin. Genel anket payından daireniz için fiyat türetmeyin.',href:'/rehber/ev-pahali-mi/',label:'Emsal karşılaştırma rehberini aç →'},
  "kira-tahsilati-hangi-yilin-geliri":{title:'Tahsilatı net getiriden ayırın',text:'Hasılatın yılını belirledikten sonra gider ve boş kalma etkisini ayrıca inceleyin. Net kira getirisi hesabı, kişisel vergi beyanınızın yerine geçmez.',href:'/rehber/net-kira-getirisi/',label:'Net kira getirisi rehberini aç →'},
  'ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi':{title:'Gerçek kredi yükünü bütçenize ekleyin',text:'Bankanın ödeme planını kullanın; varsayımsal taksiti kendi tutarınızla değiştirin. Kredi hesabı, gelir kaybı rezervi kontrolünün yerine geçmez.',href:'/kredi-hesaplama/',label:'Kredi hesabını aç →'},
