@@ -9,6 +9,7 @@ import '../app/legal.css';
 import '../app/analytics.css';
 import './style.css';
 import '../app/decision-tools.css';
+import './brand.css';
 const retired=['#ev-al-kirala','#satici-referans','#ilan-yardimcisi','#kayitli-senaryolar'];
 if(location.pathname.replace(/\/$/,'')==='/karar-araclari'&&location.hash==='#maksimum-butce')location.replace('/kredi-hesaplama#maksimum-butce');
 else if(location.pathname.replace(/\/$/,'')==='/karar-araclari'&&retired.includes(location.hash))location.replace('/hesaplama');

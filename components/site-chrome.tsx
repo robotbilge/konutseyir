@@ -1,5 +1,5 @@
 import {useState} from "react";
-import {Building2,Menu,X,ArrowUpRight,ArrowLeft,Coins} from "lucide-react";
+import {Menu,X,ArrowUpRight,ArrowLeft,Coins} from "lucide-react";
 import {AnalyticsConsent} from './analytics-consent';
 
 const navItems=[
@@ -12,11 +12,15 @@ const navItems=[
  ["Haberler","/haberler"]
 ];
 
+function Brand({footer=false}:{footer?:boolean}){
+ return <a className={footer?"brand footer-brand":"brand"} href="/" aria-label="KonutSeyir ana sayfa"><img className="brand-icon" src="/konutseyir-icon.svg?v=2" width="38" height="38" alt=""/><span className="brand-wordmark">Konut<b>Seyir</b></span></a>
+}
+
 export function Header({back=false}:{back?:boolean}){
  const[open,setOpen]=useState(false);
  return <header className="site-header">
   <div className="topbar">
-   <div className="header-brand-block"><a className="brand" href="/" aria-label="KonutSeyir ana sayfa"><span><Building2 size={20}/></span><span>Konut<b>Seyir</b></span></a><span className="header-brand-tagline">Kamu Verileriyle Karar Destek Platformu</span></div>
+   <div className="header-brand-block"><Brand/><span className="header-brand-tagline">Kamu Verileriyle Karar Destek Platformu</span></div>
    <button className="menu-button" type="button" aria-label={open?"Menüyü kapat":"Menüyü aç"} aria-expanded={open} onClick={()=>setOpen(v=>!v)}>{open?<X/>:<Menu/>}</button>
    <nav className={open?"open":""} aria-label="Ana menü">{navItems.map(([label,href])=><a key={href} href={href} onClick={()=>setOpen(false)}>{label}</a>)}</nav>
    <a className="network-link" href="https://altinseyir.com/hesaplama#araclar" target="_blank" rel="noopener noreferrer" title="Altın fiyatları ve altın hesaplama araçları"><Coins size={16}/> Altın araçları <ArrowUpRight size={14}/></a>
@@ -39,7 +43,7 @@ export function InstagramLink(){
 export function Footer(){return <footer className="site-footer">
  <div className="footer-main">
   <div className="footer-intro">
-   <a className="brand footer-brand" href="/"><span><Building2 size={18}/></span><span>Konut<b>Seyir</b></span></a>
+   <Brand footer/>
    <p>Konut fiyatını değil, yatırım mantığını ölçen bağımsız karar destek platformu.</p>
    <a className="footer-email" href="mailto:iletisim@konutseyir.com">iletisim@konutseyir.com</a>
    <div className="footer-social"><InstagramLink/></div>
