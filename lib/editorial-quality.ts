@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 17326)
+Total output lines: 926
+
 import {projectProgressGuide,projectProgressEvidence} from './project-progress-december-2026';
 import {buyerInterestGuide,buyerInterestEvidence} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsEvidence} from './rent-receipts-december-2026';
@@ -534,76 +537,7 @@ export const toolEvidence:Record<string,{intro:string;exampleTitle:string;exampl
       },
       {
         "label": "Ticaret Bakanlığı · Taşınmaz ticareti ve hizmet bedeli",
-        "url": "https://afyon.ticaret.gov.tr/basvurular/tasinmaz-ticareti-yetki-belgesi-verilmesi",
-        "scope": "Alım satıma aracılıkta toplam hizmet bedeli tavanı; taraf paylaşımı ile KDV ayrıca kontrol edilir."
-      },
-      {
-        "label": "Ticaret Bakanlığı · Konut finansmanı bilgilendirmesi",
-        "url": "https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/konut-finansmani-sozlesmeleri-hakkinda-bilgilendirme",
-        "scope": "Sözleşme öncesi bilgi, ödeme planı ve finansman koşulları; bankanın gerçek teklifi ayrıca alınmalıdır."
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Her masraf için yüzde kullanmalı mıyım?",
-        "a": "Hayır. Bu araç TL tutarlarını toplar; işlem tahakkuku ve yazılı sözleşme/teklif tutarı daha açıklayıcıdır."
-      },
-      {
-        "q": "Tadilatı yıllık kira giderine de yazmalı mıyım?",
-        "a": "Aynı faturayı iki kez yazmayın. Başlangıç tadilatı alım maliyetinde; sonraki dönemin ayrı bakımı yıllık kira giderinde izlenebilir."
-      }
-    ]
-  },
-  "tapu-harci": {
-    "intro": "Harca esas tutar, gerçek devir bedelinden ve emlak vergisi değerinden düşük olanı kullanamaz; hesapta bu iki tutardan yüksek olanı girin. 2026 normal satış varsayımında alıcı ve satıcı için ayrı ayrı binde 20 (%2) tapu harcı uygulanır. Döner sermaye ayrı bir hizmet bedelidir; TKGM’nin 2026 tarifesi ve işlem koşulları ayrıca kontrol edilmelidir.",
-    "exampleTitle": "Örnek: taraf payı ile toplamı ayırın",
-    "exampleSteps": [
-      "5.000.000 TL beyan bedeli ve araçta kullanılan %2 taraf oranıyla alıcı harcı 100.000 TL, satıcı harcı 100.000 TL olur.",
-      "Döner sermaye alanına yalnız aritmetik örnek olarak 5.000 TL girilirse araç alıcı toplamını 105.000 TL gösterir.",
-      "İşlem toplamı iki tarafın harcı ve girilen döner sermayeyle 205.000 TL olur."
-    ],
-    "result": "5.000 TL yalnızca örnek girdidir, 2026 TKGM tarifesi değildir. Harca esas bedeli gerçek satış bedeli ile emlak vergisi değerini karşılaştırarak belirleyin; daha yüksek olan tutarı kullanın. Araç döner sermayeyi alıcı toplamına ekler, ancak işlem talep eden kişi ve özel durumlar tahsilatı değiştirebilir. Randevu öncesi TKGM/tapu müdürlüğü tahakkukunu kontrol edin.",
-    "checks": [
-      "Harca esas tutarın gerçek devir bedelinden ve emlak vergisi değerinden düşük kalmadığını doğrulayın.",
-      "2026 normal satış oranını taraf başına binde 20 (%2), toplamda binde 40 (%4) olarak okuyun; işlem türüne özgü istisna ve uygulamaları ayrıca kontrol edin.",
-      "Döner sermaye tutarını 2026 TKGM tarifesi ve işlem talebi üzerinden teyit edin; tarafların kendi aralarındaki paylaşımı resmî tahakkukla karıştırmayın.",
-      "Gerçeğe aykırı düşük bedel beyanının eksik harç ve vergi ziyaı cezası doğurabileceğini GİB kaynağından kontrol edin."
-    ],
-    "faqs": [
-      {
-        "q": "2026’da tapu harcı oranı kaçtır?",
-        "a": "Normal satış işleminde Harçlar Kanunu’na bağlı (4) sayılı tarifenin 20/a bendi uyarınca alıcıdan binde 20 (%2), satıcıdan binde 20 (%2) alınır. Hesapta taraf başına tutar ve iki tarafın toplamı ayrı gösterilir."
-      },
-      {
-        "q": "Harca esas bedeli nasıl seçmeliyim?",
-        "a": "GİB açıklamasına göre gerçek devir bedelini beyan edin; bu bedel taşınmazın emlak vergisi değerinden düşükse harç emlak vergisi değeri üzerinden hesaplanır. Araçta bu nedenle iki tutardan yüksek olanı girin."
-      },
-      {
-        "q": "Döner sermaye bedeli sabit midir ve kim öder?",
-        "a": "Sabit bir yüzde değildir. TKGM’nin 2026 tarife cetveli işlem türü ve tarifedeki koşullara göre uygulanır. İşlem talep eden taraf ve özel hükümler tahsilatı etkileyebilir; randevu öncesi tapu müdürlüğünün tahakkukunu esas alın."
-      }
-    ],
-    "sources": [
-      {
-        "label": "GİB · Gayrimenkul alım-satımında tapu harcı",
-        "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Ftapuharci.pdf",
-        "scope": "Gerçek devir bedeli, emlak vergisi değerinin taban olması ve alıcı/satıcıdan ayrı ayrı binde 20 harç alınması."
-      },
-      {
-        "label": "TKGM · 2026 yılı döner sermaye ücret tarifesi",
-        "url": "https://tkgm.gov.tr/doner-sermaye-isletme-mudurlugu/duyurular/doner-sermaye-isletme-mudurlugu-2026-yili-doner-sermaye-ucretlerine-iliskin-tarife-cetveli",
-        "scope": "1 Ocak 2026’dan itibaren yürürlükteki döner sermaye tarife cetveli; işlem bedeli işlem türü ve tarifeye göre belirlenir."
-      },
-      {
-        "label": "492 sayılı Harçlar Kanunu · (4) sayılı tarife",
-        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.492.pdf",
-        "scope": "Tapu işlemleri için özellikle 20/a; hesap örneği işlem gününün resmî tahakkuku değildir."
-      }
-    ]
-  },
-  "emlak-komisyonu": {
-    "intro": "Toplam aracılık tavanı ile taraflardan birinin ödeyeceği tutarı ayırın. Eşit paylaşım bir hesap varsayımıdır; yazılı sözleşmede farklı paylaşım olabilir.",
-    "exampleTitle": "Örnek: eşit paylaşım ve örnek KDV",
+        "url": "https://afyon.ticaret.gov.tr/basvurular/tasinmaz-ticareti-…1326 tokens truncated…e örnek KDV",
     "exampleSteps": [
       "5.000.000 TL satışta KDV hariç toplam %4 = 200.000 TL toplam tavan.",
       "Eşit paylaşımda bir taraf 100.000 TL; yalnız hesap örneği olarak %20 KDV seçilirse bu tarafa 20.000 TL KDV eklenir.",
@@ -889,4 +823,38 @@ export const toolEvidence:Record<string,{intro:string;exampleTitle:string;exampl
     "sources": urbanSources,
     "faqs": [{"q":"Araç destek hakkım olup olmadığını belirler mi?","a":"Hayır. Yalnız sizin doğruladığınız tutar ve takvimi senaryoya ekler; hak sahipliği ve başvuru onayı ilgili kurum tarafından değerlendirilir."},{"q":"En yüksek nakit açığı toplam maliyet midir?","a":"Hayır. En yüksek açık, mevcut birikim ve zamanlanmış girişler dikkate alındığında herhangi bir ayda gereken ek nakdi gösterir; toplam gider ayrı sonuçtur."}]
   }
+};
+
+export const toolMethodSteps:Record<string,[string,string,string]>={
+  "kira-carpani":["Satış fiyatını ve aylık sözleşme kirasını aynı konut için yazın; aidat ve vergiyi bu brüt göstergeden düşmeyin.","Fiyatı aylık kiraya bölerek ay, yıllık kiraya bölerek yıl cinsinden çarpanı hesaplayın.","Kira artışı varsayımını ayrı senaryoda değiştirin; sonuçları net kira giderleri ve alternatif ilanlarla karşılaştırın."],
+  "net-kira":["Tahsil edilebilir aylık kirayı, boş kalacak ay sayısını ve yıllık malik giderlerini belge veya makul varsayımla belirleyin.","Girdiğiniz vergi sonrası net kirayı hesaplayıp toplam alım maliyetine bölün; boşluk ve gideri iki kez saymayın.","Vergi ve boş ay varsayımlarını değiştirerek hassasiyet kontrolü yapın; kredi taksidini ayrı nakit akışında değerlendirin."],
+  "metrekare":["İlan bedelini ve kullanılacak alanı belirleyin; net, brüt ve tapu alanını aynı ölçü gibi kabul etmeyin.","Toplam fiyatı seçtiğiniz m² değerine bölün ve birimi açıkça net veya brüt olarak okuyun.","İkinci ilanı aynı alan tanımıyla hesaplayın; konum, bina yaşı ve belge farklarını ayrıca not edin."],
+  "reel-getiri":["Başlangıç ve bitiş konut değerini, kira akışını ve aynı dönem TÜFE değişimini ayrı girdiler olarak hazırlayın.","Nominal toplam getiri ile enflasyondan arındırılmış reel getiriyi ayrı sonuçlarda hesaplayın.","Kira, bakım ve alım-satım giderlerinin dahil olup olmadığını kontrol edin; farklı dönemleri tek seride karıştırmayın."],
+  "alim-maliyeti":["Satış bedeline tapu, aracılık, ekspertiz, finansman ve doğrulanmış tadilat kalemlerini ekleyin.","Her gideri bir kez ve doğru taraf için yazın; toplam başlangıç nakit ihtiyacını satış bedelinden ayrı görün.","Belirsiz kalemleri düşük/temel/yüksek senaryoda değiştirin ve işlem tarihindeki resmî tahakkukla doğrulayın."],
+  "tapu-harci":["Gerçek devir bedelini emlak vergisi değeriyle karşılaştırın ve yüksek olanı harca esas tutar olarak girin.","2026 normal satış varsayımında alıcı ve satıcı için ayrı ayrı binde 20 (%2) tutarı hesaplayın; döner sermayeyi ayrı girin.","İşlem türü, istisna ve resmî tahakkuku tapu müdürlüğü/TKGM ile kontrol edin; aritmetik sonucu ödeme emri saymayın."],
+  "emlak-komisyonu":["Satış veya kira işlem türünü, sözleşmedeki bedeli ve KDV dahil olup olmadığını belirleyin.","Uygulanabilir hizmet bedeli tavanını ve taraflar arasındaki paylaşımı ayrı hesaplayın.","Yetki belgeli işletmenin yazılı sözleşmesi ve faturasındaki tutarla karşılaştırın; tarafların anlaşmasını yasal tavanla karıştırmayın."],
+  "kira-artis-orani":["Mevcut kira tutarını, yenileme tarihini ve sözleşmenin ilgili dönemini kaydedin.","Seçilen resmî TÜFE oranını üst sınır olarak uygulayın; daha düşük sözleşme artışı varsa ayrıca değerlendirin.","Yeni tutarı sözleşme dönemi ve yürürlükteki mevzuatla karşılaştırın; geçmiş geçici sınırlamaları yeni döneme taşımayın."],
+  "altin-bazli-konut":["Altın türünü, saf gram karşılığını ve aynı tarihteki kullanılabilir fiyatı belirleyin.","Altın birikiminin TL karşılığını aynı coğrafya ve dönemdeki konut birim fiyatına bölün.","Sonucu yaklaşık gösterge m² olarak okuyun; alış-satış farkı, masraf ve gerçek ilan koşullarını ayrıca ekleyin."],
+  "hisseli-tapu":["Tapudaki pay/payda bilgisini ve hesaplanacak toplam alanı belge üzerinden doğrulayın.","Toplam alanı tapudaki pay oranıyla çarpıp matematiksel alan karşılığını bulun.","Bu sonucu mülkiyet, kullanım hakkı veya bağımsız bölüm gibi yorumlamayın; hukuki durumu tapu ve uzman incelemesiyle teyit edin."],
+  "kredi":["Kredi tutarı, aylık faiz, vade ve peşin masrafı bankanın yazılı teklifinden alın.","Sabit taksit varsayımıyla taksiti ve toplam geri ödemeyi hesaplayın; aylık faizi yıllık oranla karıştırmayın.","Sigorta ve diğer giderleri ekleyip bankanın ödeme planıyla karşılaştırın; hesap sonucu kredi onayı değildir."],
+  "mevduat":["Faiz işleyecek anaparayı, yıllık brüt oranı, gün sayısını ve doğru stopaj varsayımını belirleyin.","365 gün esaslı brüt faizi hesaplayıp stopajı faiz tutarından düşerek net kazancı bulun.","Valör, faizsiz bakiye, erken kapama ve yenileme koşullarını bankanın güncel teklifiyle teyit edin."],
+  "net-satis":["Satış bedeli, planlanan tarihli borç kapama tutarı ve satıcıya ait giderleri ayrı listeleyin.","Borç ve giderleri satış bedelinden birer kez düşerek elde kalacak nakdi hesaplayın.","Vergi ve komisyonu kişisel durumunuza göre doğrulayın; kalan nakdi yatırım kârı olarak adlandırmayın."],
+  "tcmb-ilan":["İlanın fiyat, alan türü ve il bilgisini kaydedin; kaynağın dönem ve birimini eşleştirin.","İlanın TL/m² değerini hesaplayıp TCMB il göstergesiyle aynı alan ve dönem kapsamı içinde kıyaslayın.","Farkı ekspertiz veya mahalle emsali saymayın; bina ve konum niteliklerini ayrı doğrulayın."],
+  "tuik-karsilastir":["Karşılaştırılacak araçları, başlangıç-bitiş tarihini ve aynı başlangıç tutarını seçin.","Nominal getiriyi ve TÜFE/Yİ-ÜFE ile düzeltilmiş reel sonucu ayrı okuyun; stopajlı kişisel net getiriyle karıştırmayın.","Alış-satış farkı, ücret ve vergi kapsamını kontrol ederek karşılaştırmayı aynı dönem ve ölçüye getirin."],
+  "altinla-konut":["Altın miktarını seçilen ürünün saf gram eşdeğerine çevirin ve fiyatın tarihini not edin.","Referans TL değerini seçilen il konut göstergesinin aynı dönem ve birimine bölün.","Bulduğunuz alanı alım gücü göstergesi sayın; net kullanım alanı, ilan bedeli veya satın alınabilir konut garantisi olarak sunmayın."],
+  "kira-getirisi":["Satış bedeli, kira, tahsil edilebilir ay, malik gideri ve alım masraflarını ayrı girdiler olarak hazırlayın.","Brüt yıllık kirayı ve gider/boşluk sonrası net tutarı farklı sonuçlar halinde hesaplayın.","TCMB göstergesi kullanıldıysa dönem ve kapsamı; bilinen kira kullanıldıysa sözleşme ve tahsilatı doğrulayın."],
+  "kentsel-donusum":["Yazılı yapım bedelini, aşama ödeme tarihlerini ve geçici barınma masraflarını ay bazında girin.","Yalnız kurumdan doğrulanmış destekleri gerçek ödeme zamanlarında nakit akışına ekleyin.","Toplam özkaynak ile en yüksek aylık nakit açığını ayrı okuyun; destek uygunluğunu ve bina riskini araç sonucu kabul etmeyin."]
+};
+
+export const toolDefaultFaqs:Record<string,{q:string;a:string}[]>={
+  "emlak-komisyonu":[{q:"Emlakçı komisyonu hangi tutar üzerinden hesaplanır?",a:"İşlemin türüne ve sözleşmedeki satış/kira bedeline göre hesaplanır. Yasal üst sınırı, KDV durumunu ve taraflar arasındaki paylaşımı işlem tarihindeki mevzuat ve yazılı sözleşmeyle doğrulayın."},{q:"Alıcı ve satıcı komisyonu ayrı mı öder?",a:"Tarafların yükümlülüğü ve paylaşım sözleşmeye ve yürürlükteki kurallara bağlıdır. Araçtaki taraf dağılımını imzalanan sözleşmenin yerine koymayın."}],
+  "kira-artis-orani":[{q:"Kira artış oranı hangi TÜFE verisine göre belirlenir?",a:"Konut kira yenilemelerinde uygulanabilir yasal üst sınır yenileme dönemi ve yürürlükteki mevzuata göre kontrol edilmelidir. Geçmiş geçici sınırları güncel döneme otomatik taşımayın."},{q:"Ev sahibi hesaplanan orandan daha az artış yapabilir mi?",a:"Sözleşme ve mevzuata bağlı olarak daha düşük bir artış kararlaştırılabilir; somut durumunuzu sözleşme ve güncel hukuk kurallarıyla değerlendirin."}],
+  "altin-bazli-konut":[{q:"Altınla kaç metrekare konut alınabileceğini kesin gösterir mi?",a:"Hayır. İl düzeyindeki birim fiyatla yaklaşık gösterge alanı hesaplar; gerçek ilan, masraflar, altın bozdurma farkı ve konut niteliği dahil değildir."},{q:"Çeyrek altın ve gram altın aynı şekilde mi hesaba katılır?",a:"Ürünlerin saf altın miktarı farklıdır. Araçta ürün adedini değil, seçilen ürünün gram eşdeğerini ve güncel fiyatını doğru girmek gerekir."}],
+  "hisseli-tapu":[{q:"Hisse oranı bana o büyüklükte bağımsız bölüm verir mi?",a:"Hayır. Matematiksel alan karşılığı, belirli bir dairenin veya münhasır kullanım hakkının size ait olduğunu göstermez."},{q:"Pay/payda bilgisini nereden doğrulamalıyım?",a:"Güncel tapu kaydındaki pay ve payda bilgilerini kullanın; miras veya ortaklık durumunda yetkili belgeleri ayrıca inceleyin."}],
+  "kredi":[{q:"Hesaplanan taksit bankanın teklifindeki taksitle neden farklı olabilir?",a:"Araç sabit faizli eşit taksit varsayar. Banka tahsis ücreti, sigorta, vergiler, ödeme günü ve farklı ödeme planı uygulayabilir."},{q:"Kredi sonucu başvuru onayı anlamına gelir mi?",a:"Hayır. Kredi değerlendirmesi bankanın gelir, teminat ve güncel koşul incelemesine bağlıdır."}],
+  "mevduat":[{q:"Mevduat hesabındaki sonuç kesin net kazanç mıdır?",a:"Yalnız girilen oran, gün ve stopaj varsayımına göre hesaplanan tahmindir. Bankanın valör, kampanya, faizsiz bakiye ve yenileme koşulları sonucu değiştirir."},{q:"Stopajı hangi oranla girmeliyim?",a:"Hesap açılış ve vade tarihine uygulanacak oranı bankanızdan veya güncel resmî mevzuattan teyit edin."}],
+  "net-satis":[{q:"Net satış tutarı yatırım kârını gösterir mi?",a:"Hayır. Satış bedelinden girilen borç ve giderler düşülerek kalan nakdi gösterir; ilk alış bedeli ve geçmiş maliyetler bu hesapta yer almayabilir."},{q:"Vergi otomatik hesaplanıyor mu?",a:"Hayır. Vergi kişisel koşullara ve ilgili gelir yılı mevzuatına bağlı olduğundan doğrulanmış tutarı ayrıca değerlendirin."}],
+  "tcmb-ilan":[{q:"İl göstergesi dairenin doğru piyasa fiyatını verir mi?",a:"Hayır. İl veya bölge ortalaması tek konutun, mahallenin ya da ekspertiz değerinin yerine geçmez."},{q:"Net ve brüt metrekareyi karıştırırsam ne olur?",a:"Birim fiyat kıyası yanıltıcı olur. İki değeri aynı alan tanımına getirmeden fiyat farkı yorumlanmamalıdır."}],
+  "tuik-karsilastir":[{q:"Reel getiri ile nominal getiri arasındaki fark nedir?",a:"Nominal getiri fiyat değişimini, reel getiri ise seçilen enflasyon ölçütüyle düzeltilmiş satın alma gücü değişimini gösterir."},{q:"TÜİK karşılaştırması kişisel net kazancımı verir mi?",a:"Hayır. Yayımlanan göstergeler kişisel işlem tarihi, vergi, komisyon ve alış-satış farklarını kapsamayabilir."}],
+  "altinla-konut":[{q:"Hesaplanan metrekare gerçek alım alanı mıdır?",a:"Hayır. İl göstergesinden türetilen yaklaşık karşılıktır; gerçek konut alanı veya alınabilir bir daire garantisi değildir."},{q:"Altın ve konut verileri aynı döneme ait olmayabilir mi?",a:"Evet. Altın fiyatı ve konut göstergesinin yayın dönemi farklı olabilir; sonuçta iki tarihin de kontrol edilmesi gerekir."}]
 };
