@@ -1,3 +1,4 @@
+import {regionalBudgetGuide,regionalBudgetEvidence} from './regional-budget-december-2026';
 import {projectProgressGuide,projectProgressEvidence} from './project-progress-december-2026';
 import {buyerInterestGuide,buyerInterestEvidence} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsEvidence} from './rent-receipts-december-2026';
@@ -48,6 +49,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [regionalBudgetGuide.slug]:regionalBudgetEvidence,
  [projectProgressGuide.slug]:projectProgressEvidence,
  [buyerInterestGuide.slug]:buyerInterestEvidence,
  [rentReceiptsGuide.slug]:rentReceiptsEvidence,

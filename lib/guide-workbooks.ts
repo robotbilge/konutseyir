@@ -1,3 +1,4 @@
+import {regionalBudgetGuide,regionalBudgetWorkbook} from './regional-budget-december-2026';
 import {projectProgressGuide,projectProgressWorkbook} from './project-progress-december-2026';
 import {buyerInterestGuide,buyerInterestWorkbook} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsWorkbook} from './rent-receipts-december-2026';
@@ -46,6 +47,7 @@ import {landZoningGuide,landZoningWorkbook} from './land-zoning-guide';
 import {managementPlanGuide,managementPlanWorkbook} from './management-plan-guide';
 export type GuideWorkbook={question:string;deliverable:string;rows:readonly {finding:string;evidence:string;action:string}[]};
 export const guideWorkbooks:Record<string,GuideWorkbook>={
+ [regionalBudgetGuide.slug]:regionalBudgetWorkbook,
  [projectProgressGuide.slug]:projectProgressWorkbook,
  [buyerInterestGuide.slug]:buyerInterestWorkbook,
  [rentReceiptsGuide.slug]:rentReceiptsWorkbook,
