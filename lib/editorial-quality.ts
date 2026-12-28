@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 17326)
-Total output lines: 926
-
 import {projectProgressGuide,projectProgressEvidence} from './project-progress-december-2026';
 import {buyerInterestGuide,buyerInterestEvidence} from './buyer-interest-december-2026';
 import {rentReceiptsGuide,rentReceiptsEvidence} from './rent-receipts-december-2026';
@@ -537,7 +534,76 @@ export const toolEvidence:Record<string,{intro:string;exampleTitle:string;exampl
       },
       {
         "label": "Ticaret Bakanlığı · Taşınmaz ticareti ve hizmet bedeli",
-        "url": "https://afyon.ticaret.gov.tr/basvurular/tasinmaz-ticareti-…1326 tokens truncated…e örnek KDV",
+        "url": "https://afyon.ticaret.gov.tr/basvurular/tasinmaz-ticareti-yetki-belgesi-verilmesi",
+        "scope": "Alım satıma aracılıkta toplam hizmet bedeli tavanı; taraf paylaşımı ile KDV ayrıca kontrol edilir."
+      },
+      {
+        "label": "Ticaret Bakanlığı · Konut finansmanı bilgilendirmesi",
+        "url": "https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/konut-finansmani-sozlesmeleri-hakkinda-bilgilendirme",
+        "scope": "Sözleşme öncesi bilgi, ödeme planı ve finansman koşulları; bankanın gerçek teklifi ayrıca alınmalıdır."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Her masraf için yüzde kullanmalı mıyım?",
+        "a": "Hayır. Bu araç TL tutarlarını toplar; işlem tahakkuku ve yazılı sözleşme/teklif tutarı daha açıklayıcıdır."
+      },
+      {
+        "q": "Tadilatı yıllık kira giderine de yazmalı mıyım?",
+        "a": "Aynı faturayı iki kez yazmayın. Başlangıç tadilatı alım maliyetinde; sonraki dönemin ayrı bakımı yıllık kira giderinde izlenebilir."
+      }
+    ]
+  },
+  "tapu-harci": {
+    "intro": "Harca esas tutar, gerçek devir bedelinden ve emlak vergisi değerinden düşük olanı kullanamaz; hesapta bu iki tutardan yüksek olanı girin. 2026 normal satış varsayımında alıcı ve satıcı için ayrı ayrı binde 20 (%2) tapu harcı uygulanır. Döner sermaye ayrı bir hizmet bedelidir; TKGM’nin 2026 tarifesi ve işlem koşulları ayrıca kontrol edilmelidir.",
+    "exampleTitle": "Örnek: taraf payı ile toplamı ayırın",
+    "exampleSteps": [
+      "5.000.000 TL beyan bedeli ve araçta kullanılan %2 taraf oranıyla alıcı harcı 100.000 TL, satıcı harcı 100.000 TL olur.",
+      "Döner sermaye alanına yalnız aritmetik örnek olarak 5.000 TL girilirse araç alıcı toplamını 105.000 TL gösterir.",
+      "İşlem toplamı iki tarafın harcı ve girilen döner sermayeyle 205.000 TL olur."
+    ],
+    "result": "5.000 TL yalnızca örnek girdidir, 2026 TKGM tarifesi değildir. Harca esas bedeli gerçek satış bedeli ile emlak vergisi değerini karşılaştırarak belirleyin; daha yüksek olan tutarı kullanın. Araç döner sermayeyi alıcı toplamına ekler, ancak işlem talep eden kişi ve özel durumlar tahsilatı değiştirebilir. Randevu öncesi TKGM/tapu müdürlüğü tahakkukunu kontrol edin.",
+    "checks": [
+      "Harca esas tutarın gerçek devir bedelinden ve emlak vergisi değerinden düşük kalmadığını doğrulayın.",
+      "2026 normal satış oranını taraf başına binde 20 (%2), toplamda binde 40 (%4) olarak okuyun; işlem türüne özgü istisna ve uygulamaları ayrıca kontrol edin.",
+      "Döner sermaye tutarını 2026 TKGM tarifesi ve işlem talebi üzerinden teyit edin; tarafların kendi aralarındaki paylaşımı resmî tahakkukla karıştırmayın.",
+      "Gerçeğe aykırı düşük bedel beyanının eksik harç ve vergi ziyaı cezası doğurabileceğini GİB kaynağından kontrol edin."
+    ],
+    "faqs": [
+      {
+        "q": "2026’da tapu harcı oranı kaçtır?",
+        "a": "Normal satış işleminde Harçlar Kanunu’na bağlı (4) sayılı tarifenin 20/a bendi uyarınca alıcıdan binde 20 (%2), satıcıdan binde 20 (%2) alınır. Hesapta taraf başına tutar ve iki tarafın toplamı ayrı gösterilir."
+      },
+      {
+        "q": "Harca esas bedeli nasıl seçmeliyim?",
+        "a": "GİB açıklamasına göre gerçek devir bedelini beyan edin; bu bedel taşınmazın emlak vergisi değerinden düşükse harç emlak vergisi değeri üzerinden hesaplanır. Araçta bu nedenle iki tutardan yüksek olanı girin."
+      },
+      {
+        "q": "Döner sermaye bedeli sabit midir ve kim öder?",
+        "a": "Sabit bir yüzde değildir. TKGM’nin 2026 tarife cetveli işlem türü ve tarifedeki koşullara göre uygulanır. İşlem talep eden taraf ve özel hükümler tahsilatı etkileyebilir; randevu öncesi tapu müdürlüğünün tahakkukunu esas alın."
+      }
+    ],
+    "sources": [
+      {
+        "label": "GİB · Gayrimenkul alım-satımında tapu harcı",
+        "url": "https://cdn.gib.gov.tr/api/gibportal-file/file/getFileResources?objectKey=arsiv%2Fyardim-kaynaklar%2Finfografikler%2Fpdfs%2Ftapuharci.pdf",
+        "scope": "Gerçek devir bedeli, emlak vergisi değerinin taban olması ve alıcı/satıcıdan ayrı ayrı binde 20 harç alınması."
+      },
+      {
+        "label": "TKGM · 2026 yılı döner sermaye ücret tarifesi",
+        "url": "https://tkgm.gov.tr/doner-sermaye-isletme-mudurlugu/duyurular/doner-sermaye-isletme-mudurlugu-2026-yili-doner-sermaye-ucretlerine-iliskin-tarife-cetveli",
+        "scope": "1 Ocak 2026’dan itibaren yürürlükteki döner sermaye tarife cetveli; işlem bedeli işlem türü ve tarifeye göre belirlenir."
+      },
+      {
+        "label": "492 sayılı Harçlar Kanunu · (4) sayılı tarife",
+        "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.492.pdf",
+        "scope": "Tapu işlemleri için özellikle 20/a; hesap örneği işlem gününün resmî tahakkuku değildir."
+      }
+    ]
+  },
+  "emlak-komisyonu": {
+    "intro": "Toplam aracılık tavanı ile taraflardan birinin ödeyeceği tutarı ayırın. Eşit paylaşım bir hesap varsayımıdır; yazılı sözleşmede farklı paylaşım olabilir.",
+    "exampleTitle": "Örnek: eşit paylaşım ve örnek KDV",
     "exampleSteps": [
       "5.000.000 TL satışta KDV hariç toplam %4 = 200.000 TL toplam tavan.",
       "Eşit paylaşımda bir taraf 100.000 TL; yalnız hesap örneği olarak %20 KDV seçilirse bu tarafa 20.000 TL KDV eklenir.",
