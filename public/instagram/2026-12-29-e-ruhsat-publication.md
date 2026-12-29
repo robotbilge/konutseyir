@@ -20,17 +20,20 @@
 - Push hedefi: https://konutseyir.com/rehber/e-ruhsat-2027-iskan-belge-kontrolu/
 - Servis kabulü cihaz teslim garantisi değildir. Ayrı manuel push gönderilmedi.
 
-## Instagram — bekleyen otomatik plan
+## Instagram — yayımlandı ve canlı kontrol edildi
 - Windsor hesabı @konutseyir / 17841471336860196; geçmiş okuması Free plan hesap kotası nedeniyle başarısız.
 - Metricool brand 8076399, networksData.instagramData=konutseyir doğrulandı.
 - Ön kontrol: bugün yayımlanmış veya planlanmış aynı gönderi bulunmadı; canlı profilde son gönderi 28 Aralık DhfpqYLDKIz.
 - Tek createScheduledPost çağrısı. Plan ID: 491925609; UUID: 1178008855431169993.
 - Plan: 2026-12-29 14:53 Europe/Istanbul.
-- Durum: PENDING; henüz yayımlandı olarak sayılmadı.
+- Durum: PUBLISHED. Metricool providers.instagram.status=PUBLISHED ve publicUrl doğrulandı; canlı Instagram sayfasında @konutseyir, tam görsel, açıklama ve AI content etiketi görüldü.
 - Planner: https://app.metricool.com/planner/calendar?blogId=8076399&openWithPostUuid=1178008855431169993
 - JPEG: https://static.metricool.com/planner/202612/8076399-file-7304380202270116851.jpeg (1080×1350); görsel yerelde ve canlı URL üzerinde kontrol edildi.
 - Yeni ev/üç sütun ikonu, #101010 / #0D9488 / #2DD4BF; isAiGenerated=true; reklam bütçesi yok.
-- Medya ID/permalink: henüz yok.
+- Gerçek gönderi URL: https://www.instagram.com/p/DhiA97Sl09u/
+- Gönderi kimliği (shortcode): DhiA97Sl09u. Metricool plan ID 491925609, Instagram sayısal medya ID’si değildir.
+- Sayısal Instagram medya ID’si: mevcut analitik yanıt henüz döndürmedi; uydurulmadı.
+- Yayın kontrolü: 29 Aralık 2026, yaklaşık 14:55 Europe/Istanbul. Tek plan oluşturuldu; Windsor üzerinden ikinci post çağrısı yapılmadı.
 - Organik erişim, profil bağlantısı tıklaması ve GA4 oturumu: bu yeni yayın için henüz doğrulanmış ölçüm yok; sıfır sayılmadı.
 
 ## Açıklama
