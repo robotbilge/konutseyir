@@ -19,3 +19,24 @@ test('invalid page, method and upstream failure',async()=>{
 
 import {snapshotListings} from '../lib/sale-listings-snapshot.mjs';
 test('snapshot filters city and keywords and paginates',()=>{const snap={retrievedAt:'2026-12-29',items:[{...row,title:'Satılık arsa',city:'İstanbul'},{...row,title:'Ev',city:'Antalya'}]};const result=snapshotListings(snap,new URLSearchParams('il=istanbul&q=arsa'));assert.equal(result.total,1);assert.equal(result.snapshot,true);assert.equal(snapshotListings(snap,new URLSearchParams('sayfa=0')),null)});
+
+import {listingSourceGroup} from '../lib/listing-source-groups.mjs';
+test('rental requests use the documented rental category',async()=>{
+ const r=await saleListings(req('?tur=kiralama'),async url=>{const u=new URL(url);assert.equal(u.searchParams.get('kategori'),'gayrimenkul_kira');assert.equal(u.searchParams.get('tur'),'kiralama');return Response.json({toplam:1,sayfa_sayisi:1,ihaleler:[{...row,tur:'kiralama',kategoriler:['gayrimenkul_kira'],kurum_tip:'belediye'}]})});
+ assert.equal(r.status,200);const j=await r.json();assert.equal(j.items[0].listingType,'kiralama');assert.equal(j.items[0].agencyType,'belediye');
+ assert.equal((await saleListings(req('?tur=invalid'))).status,400);
+});
+test('source groups are conservative and old sale-only snapshots still work',()=>{
+ assert.equal(listingSourceGroup({agency:'Ankara Büyükşehir Belediyesi',agencyType:'buyuksehir'}),'belediye');
+ assert.equal(listingSourceGroup({agency:'Milli Emlak Müdürlüğü'}),'hazine');
+ assert.equal(listingSourceGroup({title:'Ankara İcra Dairesi satış ilanı'}),'icra');
+ assert.equal(listingSourceGroup({agency:'Ziraat Bankası A.Ş.'}),'banka');
+ assert.equal(listingSourceGroup({agency:'Toplu Konut İdaresi Başkanlığı'}),'toki');
+ assert.equal(listingSourceGroup({agency:'Orman Genel Müdürlüğü'}),'');
+ const items=[{id:'a',city:'Antalya',agency:'Manavgat Belediyesi',title:'Arsa'},{id:'b',city:'Antalya',agency:'Manavgat Belediyesi',listingType:'kiralama',title:'İşyeri'},{id:'c',city:'Antalya',agency:'Milli Emlak',listingType:'satis',title:'Arsa'}];
+ const snapshot={items,retrievedAt:'2026-12-29'};
+ assert.equal(snapshotListings(snapshot,new URLSearchParams('il=Antalya&kaynak=belediye')).total,1);
+ assert.equal(snapshotListings(snapshot,new URLSearchParams('tur=kiralama&kaynak=belediye')).items[0].id,'b');
+ assert.equal(snapshotListings(snapshot,new URLSearchParams('tur=satis')).total,2);
+ assert.equal(snapshotListings(snapshot,new URLSearchParams('kaynak=unknown')),null);
+});

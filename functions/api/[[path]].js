@@ -13,6 +13,7 @@ export async function onRequest(context){
     }
    }catch{}
   }
+  if(url.searchParams.get('kaynak'))return Response.json({error:'Kurum filtreli liste şu anda alınamıyor.'},{status:503});
   return saleListings(context.request);
  }
  if(!context.env.MARKET_API)return Response.json({error:'Veri servisi bağlı değil',status:'not_configured'},{status:503});
