@@ -1,9 +1,10 @@
 import {useEffect,useState} from 'react';
 import {Header,Footer} from '../../components/site-chrome';
 import './listings.css';
+import {snapshotListings} from '../../lib/sale-listings-snapshot.mjs';
 
 type Listing={id:string;title:string;url:string;agency:string;city:string;district:string;publishedAt:string|null;saleDate:string|null;sourceUrl:string|null};
-type Result={total:number;pages:number;page:number;items:Listing[];retrievedAt:string};
+type Result={total:number;pages:number;page:number;items:Listing[];retrievedAt:string;snapshot?:boolean};
 const provinces='Adana|Adıyaman|Afyonkarahisar|Ağrı|Aksaray|Amasya|Ankara|Antalya|Ardahan|Artvin|Aydın|Balıkesir|Bartın|Batman|Bayburt|Bilecik|Bingöl|Bitlis|Bolu|Burdur|Bursa|Çanakkale|Çankırı|Çorum|Denizli|Diyarbakır|Düzce|Edirne|Elazığ|Erzincan|Erzurum|Eskişehir|Gaziantep|Giresun|Gümüşhane|Hakkari|Hatay|Iğdır|Isparta|İstanbul|İzmir|Kahramanmaraş|Karabük|Karaman|Kars|Kastamonu|Kayseri|Kırıkkale|Kırklareli|Kırşehir|Kilis|Kocaeli|Konya|Kütahya|Malatya|Manisa|Mardin|Mersin|Muğla|Muş|Nevşehir|Niğde|Ordu|Osmaniye|Rize|Sakarya|Samsun|Siirt|Sinop|Sivas|Şanlıurfa|Şırnak|Tekirdağ|Tokat|Trabzon|Tunceli|Uşak|Van|Yalova|Yozgat|Zonguldak'.split('|').sort((a,b)=>a.localeCompare(b,'tr'));
 const fmt=(v:string|null)=>v?new Intl.DateTimeFormat('tr-TR',{dateStyle:'medium',timeZone:'Europe/Istanbul'}).format(new Date(v)):'Belirtilmemiş';
 export default function SaleListings(){
@@ -16,7 +17,7 @@ export default function SaleListings(){
   if(filter.city)params.set('il',filter.city);if(filter.query)params.set('q',filter.query);
   fetch('/api/tasinmaz-satislari?'+params,{signal:ctrl.signal}).then(async response=>{
     if(!response.ok)throw Error();const data=await response.json();if(!Array.isArray(data.items))throw Error();return data as Result;
-  }).then(data=>{if(!ctrl.signal.aborted)setResult(data)}).catch(()=>{if(!ctrl.signal.aborted)setError('Satış ilanları şu anda alınamadı. Lütfen tekrar deneyin.')}).finally(()=>{if(!ctrl.signal.aborted)setLoading(false)});
+  }).catch(async error=>{if(ctrl.signal.aborted)throw error;const response=await fetch('/data/tasinmaz-satislari.json',{signal:ctrl.signal});if(!response.ok)throw error;const data=snapshotListings(await response.json(),params);if(!data)throw error;return data as Result;}).then(data=>{if(!ctrl.signal.aborted)setResult(data)}).catch(()=>{if(!ctrl.signal.aborted)setError('Satış ilanları şu anda alınamadı. Lütfen tekrar deneyin.')}).finally(()=>{if(!ctrl.signal.aborted)setLoading(false)});
   return()=>ctrl.abort();
  },[filter]);
  const apply=(c:string,q:string)=>setFilter(previous=>({city:c,query:q.trim(),page:1,revision:previous.revision+1}));
@@ -35,7 +36,7 @@ export default function SaleListings(){
    <h2 id="sale-results-heading">Satış ilanları{result?' · '+result.total.toLocaleString('tr-TR'):''}</h2>
    <div role="status" aria-live="polite">{loading?'İlanlar yükleniyor…':error||(!result?.items.length?'Bu aramada gösterilecek ilan bulunamadı.':'')}</div>
    {error&&<button className="primary-link" type="button" onClick={()=>setFilter(f=>({...f,revision:f.revision+1}))}>Tekrar dene</button>}
-   {result&&<><p className="sale-update">Kaynak sorgulama: {new Intl.DateTimeFormat('tr-TR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Istanbul'}).format(new Date(result.retrievedAt))}</p>
+   {result&&<><p className="sale-update">{result.snapshot?'Son doğrulanmış kaynak kopyası: ':'Kaynak sorgulama: '}{new Intl.DateTimeFormat('tr-TR',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Istanbul'}).format(new Date(result.retrievedAt))}</p>
    <div className="sale-grid">{result.items.map(item=><article className="sale-card" key={item.id}>
     <p className="sale-location">{[item.city,item.district].filter(Boolean).join(' / ')||'Konum belirtilmemiş'}</p>
     <h3>{item.title}</h3><p className="sale-agency">{item.agency||'Kurum belirtilmemiş'}</p>

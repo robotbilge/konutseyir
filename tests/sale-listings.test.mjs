@@ -16,3 +16,6 @@ test('invalid page, method and upstream failure',async()=>{
  assert.equal((await saleListings(req(),async()=>Response.json({error:'bad'}))).status,502);
  assert.equal((await saleListings(req(),async()=>{throw Error()})).status,502);
 });
+
+import {snapshotListings} from '../lib/sale-listings-snapshot.mjs';
+test('snapshot filters city and keywords and paginates',()=>{const snap={retrievedAt:'2026-12-29',items:[{...row,title:'Satılık arsa',city:'İstanbul'},{...row,title:'Ev',city:'Antalya'}]};const result=snapshotListings(snap,new URLSearchParams('il=istanbul&q=arsa'));assert.equal(result.total,1);assert.equal(result.snapshot,true);assert.equal(snapshotListings(snap,new URLSearchParams('sayfa=0')),null)});

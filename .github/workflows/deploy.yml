@@ -4,6 +4,8 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: '45 3 * * *'
 permissions:
   contents: read
 concurrency:
@@ -49,6 +51,8 @@ jobs:
         run: node scripts/refresh-city-snapshots.mjs
       - name: Refresh verified market snapshot
         run: node scripts/refresh-market-snapshot.mjs
+      - name: Refresh property sale listings
+        run: node scripts/refresh-sale-listings.mjs
       - run: pnpm build
       - name: Ensure Pages project exists
         continue-on-error: true
@@ -66,7 +70,7 @@ jobs:
       - name: Verify live news indexing and critical pages
         run: node scripts/live-seo-check.mjs konutseyir
   deploy-worker:
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event_name != 'schedule'
     needs: [verify, deploy-pages]
     runs-on: ubuntu-latest
     environment: production
