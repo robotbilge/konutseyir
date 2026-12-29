@@ -4,6 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
+ "e-ruhsat-2027-iskan-belge-kontrolu":{src:'/images/articles/e-ruhsat-2027.webp',alt:'Masada dijital belge ekranı, ayrı dosyalar, konut planı ve anahtarlar',caption:'Yapay zekâ ile üretilmiş temsili görsel. Başvuru kaydını, yapı ruhsatını ve kullanım belgesini ayrı kontrol edin.'},
  "insaat-maliyet-endeksi-konut-ilan-fiyati":{src:'/images/articles/housing-market.jpg',alt:'Gün ışığında modern konutların bulunduğu sakin bir sokak',caption:'Temsili fotoğraf. İnşaat maliyetindeki değişimi, aynı dönemin ilan fiyatı ve bina özellikleriyle ayrı karşılaştırın.'},
  "ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi":{src:'/images/articles/housing-budget.jpg',alt:'Konut bütçesi ve ödeme planı belgeleri',caption:'Temsili fotoğraf. Alım sonrası nakit rezervini taahhüt edilmiş giderler ve olası gelir kaybıyla birlikte planlayın.'},
  "gayrimenkul-tercihi-hazir-alici-ilan-talebi":{src:'/images/editorial/sales-radar.webp',alt:'Konut satış hareketini gösteren veri görseli',caption:'Veri görseli. Genel alıcı talebi, belirli bir ilan için yazılı teklif veya ödeme hazırlığı anlamına gelmez.'},
@@ -15,6 +16,7 @@ const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
  'ev-alirken-yonetim-plani-ve-apartman-kararlari':{src:'/images/editorial/management-plan.webp',alt:'Apartman girişinde ortak alan planı ve anahtarlar',caption:'Temsili görsel. Satın alacağınız bağımsız bölüm için yönetim planı ve kararları ayrıca doğrulayın.'}
 };
 const actions:Record<string,{title:string,text:string,href:string,label:string}>={
+ "e-ruhsat-2027-iskan-belge-kontrolu":{title:'İskân ve tapu kontrollerini tamamlayın',text:'Belgenin türünü ve hangi taşınmaza ait olduğunu doğruladıktan sonra iskân ve kat mülkiyeti dosyasını ayrıca inceleyin.',href:'/rehber/iskan-kat-mulkiyeti/',label:'İskân kontrol rehberini aç →'},
  "bolgesel-konut-fiyat-artisi-alim-butcesi":{title:"Şehir göstergelerini ayrı karşılaştırın",text:"Aynı dönemdeki bölgesel verileri inceleyin, ardından gerçek ilan ve kendi bütçe bilgilerinizi değerlendirin.",href:"/sehir-karsilastir/",label:"Şehir karşılaştırma aracını aç →"},
  "insaat-guven-endeksi-proje-teslim-takvimi":{title:'İlerleme kaydını sözleşme ve teminat kontrolüyle tamamlayın',text:'Saha ilerlemesi takibi, ön ödemeli satıştaki belge ve koruma koşullarının yerine geçmez. Kendi sözleşmeniz için ilgili başlıkları ayrıca inceleyin.',href:'/rehber/maketten-ev-alirken-teminat-hakedis/',label:'Ön ödemeli konut kontrolünü aç →'},
  "gayrimenkul-tercihi-hazir-alici-ilan-talebi":{title:'Fiyatı eşit koşullardaki konutlarla karşılaştırın',text:'Teklifin neden oluşmadığını incelerken alanı, konumu ve belge durumunu eşitleyin. Genel anket payından daireniz için fiyat türetmeyin.',href:'/rehber/ev-pahali-mi/',label:'Emsal karşılaştırma rehberini aç →'},
