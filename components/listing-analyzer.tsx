@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
+import {SavedHomes} from './saved-homes';
 import {ArrowUpRight,Info,ShieldCheck} from 'lucide-react';
 import {listingSummary,listingRequestBody} from '../lib/listing-summary.mjs';
 import {provinces} from '../lib/provinces.mjs';
@@ -57,15 +58,15 @@ export function ListingAnalyzer(){
  const comparisonSummary=comparisonDelta==null?'İlan m² fiyatı için karşılaştırılabilir alan verisi yok.':Math.abs(comparisonDelta)<5?`${comparisonBasis} m² fiyatı il göstergesine yakın.`:`İlanın ${comparisonBasis} m² fiyatı TCMB il göstergesinden %${number(Math.abs(comparisonDelta))} ${comparisonDelta>0?'yüksek':'düşük'}.`;
  return <section id="ilan-analizi" className="listing-analyzer tcmb-listing-analyzer" aria-labelledby="listing-analyzer-title">
   <div className="listing-analyzer-copy">
-   <p className="eyebrow">KONUT İLANI · TCMB GÖSTERGESİ</p>
-   <h2 id="listing-analyzer-title">Fiyatı, alanı ve kira getirisini hesaplayın</h2>
-   <p>İlandaki il, toplam fiyat ve net veya brüt alan bilgisini girin. Kendi rakamlarınızın hesabı anında görünür; TCMB il göstergesiyle karşılaştırmayı ayrıca başlatabilirsiniz.</p>
+   
+   <h2 id="listing-analyzer-title">İlan bilgileri</h2>
+   <p>Fiyat ve alan bilgileriyle anlık hesap yapın.</p>
    <div className="tcmb-tool-points"><span><ShieldCheck size={16}/> TCMB EVDS kaynaklı</span><span><Info size={16}/> İl göstergesi, mahalle emsali değildir</span></div>
    <small>İl göstergesi mahalle emsali değildir. TCMB m² birim fiyatı ve birim kira göstergesi brüt kullanım alanı üzerinden tanımlanır.</small>
   </div>
   <div className="listing-analyzer-form">
    <form onSubmit={submit}>
-    <div className="tcmb-feedback" role="note"><strong>İlan bilgilerini kendiniz girin</strong><p>İlan sitelerinden otomatik veri alınmaz. İlandaki il, toplam fiyat, net alan ve brüt alan değerlerini aşağıdaki alanlara yazın. Hesaplama sırasında ilan sitesine veri gönderilmez.</p></div>
+    <p className="ux-input-note">İlan sitelerinden otomatik veri alınmaz; bilgileri kendiniz girin. İlan sitelerine veri gönderilmez.</p>
     <p className="tcmb-input-heading"><b>Konut bilgileri</b> · Fiyat ile net veya brüt alandan en az birini girin.</p><div className="tcmb-form-grid">
      <label>İl<select autoComplete="address-level1" value={form.city} onChange={e=>update('city',e.target.value)}>{provinces.map(city=><option key={city} value={city}>{city}</option>)}</select></label>
      <label>İlan fiyatı (TL)<input id="analysis-price" aria-invalid={!!summary.errors.price} aria-describedby={summary.errors.price?'analysis-input-errors':undefined} type="number" min="1" step="any" inputMode="decimal" placeholder="6.500.000" value={form.price??''} onChange={e=>update('price',e.target.value)}/><small>TL</small></label>
@@ -73,11 +74,13 @@ export function ListingAnalyzer(){
      <label>Brüt alan (m²)<input id="analysis-gross" aria-invalid={!!summary.errors.grossArea} aria-describedby={summary.errors.grossArea?'analysis-input-errors':undefined} type="number" min="1" step="any" inputMode="decimal" placeholder="70" value={form.grossArea??''} onChange={e=>updateArea('grossArea',e.target.value)}/><small>m²</small></label>
      <label className="tcmb-optional-rent">Bilinen aylık kira <span>(isteğe bağlı)</span><input type="number" min="1" step="any" inputMode="decimal" placeholder="30.000" value={form.monthlyRent||''} onChange={e=>update('monthlyRent',e.target.value)}/><small>TL/ay</small></label>
     </div>
-   <p className="tcmb-form-hint">İlan fiyatı toplam fiyattır; m² karşılaştırmasında alan türü önemlidir. Net ve brüt alan birlikte girilirse TCMB’nin brüt göstergesi, bu ilanın brüt/net oranıyla net m² karşılığına çevrilir. Bu oran bilinmiyorsa net alan brüte tahminle çevrilmez.</p>
+   <details className="ux-field-details"><summary>Net ve brüt alan neden önemli?</summary><p className="tcmb-form-hint">İlan fiyatı toplam fiyattır; m² karşılaştırmasında alan türü önemlidir. Net ve brüt alan birlikte girilirse TCMB’nin brüt göstergesi, bu ilanın brüt/net oranıyla net m² karşılığına çevrilir. Bu oran bilinmiyorsa net alan brüte tahminle çevrilmez.</p></details>
     <button className="tcmb-submit" type="submit" disabled={busy}>{busy?'TCMB verisi alınıyor…':'TCMB il verisiyle karşılaştır'}</button>
+    <button type="button" className="ux-secondary" onClick={()=>{invalidate();setForm({...emptyListing,price:5000000,netArea:100,grossArea:125,area:125,areaType:"gross",monthlyRent:30000})}}>Örnek verilerle dene</button>
    </form>
    {Object.keys(summary.errors).length>0&&<div id="analysis-input-errors" className="listing-error" role="alert">{Object.values(summary.errors).map((message,i)=><p key={i}>{String(message)}</p>)}</div>}
    <section className="listing-local-summary" aria-labelledby="listing-local-title" aria-live="polite"><h3 id="listing-local-title">Girdiğiniz bilgilerle anlık hesap</h3><p>Bu hesaplar TCMB bağlantısından bağımsızdır; fiyat ve alanları değiştirdiğinizde yenilenir.</p>{summary.netM2Price!=null||summary.grossM2Price!=null?<div className="tcmb-metric-grid">{summary.netM2Price!=null&&<article><span>Net m² fiyatı</span><strong>{money(summary.netM2Price)} / m²</strong></article>}{summary.grossM2Price!=null&&<article><span>Brüt m² fiyatı</span><strong>{money(summary.grossM2Price)} / m²</strong></article>}{summary.rent&&<><article><span>Girilen kirayla yıllık brüt kira</span><strong>{money(summary.rent.annualRent)}</strong></article><article><span>Yıllık brüt kira getirisi</span><strong>%{number(summary.rent.grossYield)}</strong></article><article><span>Basit amortisman</span><strong>{summary.rent.multiplierYears==null?'Hesaplanamaz':number(summary.rent.multiplierYears)+' yıl'}</strong></article></>}</div>:<p>Başlamak için ilan fiyatını ve net veya brüt alanı girin.</p>}<small>Aylık kira girerseniz brüt getiri ve basit amortisman da hesaplanır. Vergi, gider, boş kalma ve finansman maliyetleri dahil değildir. Bu sonuçlar ekspertiz veya yatırım tavsiyesi değildir.</small></section>
+
    {error&&<p className="listing-error" role="alert">{error}</p>}
    {result?.status==='needs_input'&&<div className="tcmb-feedback" role="status"><strong>Eksik bilgileri tamamlayın</strong><p>{result.message||'TCMB karşılaştırması için zorunlu alanlar eksik.'} {userMissing.length?`Kontrol edilecek alanlar: ${userMissing.map(field=>({city:'il',price:'ilan fiyatı',area:'net veya brüt alan',monthlyRent:'aylık kira'}[field]||field)).join(', ')}.`:'Formdaki bilgileri kontrol edip karşılaştırmayı başlatın.'}</p></div>}
    {result?.status==='no_data'&&<div className="tcmb-feedback tcmb-unavailable" role="status"><strong>TCMB karşılaştırması yapılamadı</strong><p>{result.message||'Bu il için karşılaştırılabilir TCMB verisi bulunamadı.'} Başka bir il veya dönem verisi kullanılmadı.</p></div>}
@@ -109,6 +112,8 @@ export function ListingAnalyzer(){
     <p className="tcmb-disclaimer">Bu sonuçlar TCMB’nin il bazlı değerleme verilerinden üretilen yaklaşık göstergelerdir; belirli bir konut için ekspertiz, gerçekleşmiş satış fiyatı, kira garantisi veya yatırım tavsiyesi değildir. İlan fiyatı gerçekleşen satış fiyatından farklı olabilir. Brüt kira getirisi ve amortisman hesabı vergi, aidat, bakım, boş kalma süresi ve diğer masrafları içermez. İl göstergesi mahalle veya daire özelliklerine göre emsal karşılaştırmasının yerine geçmez.</p>
     <button type="button" className="print-button" onClick={()=>window.print()}>Raporu yazdır / PDF kaydet</button>
    </div>}
+   <SavedHomes current={{city:form.city,price:Number(form.price),net:Number(form.netArea||0),gross:Number(form.grossArea||0),rent:Number(form.monthlyRent||0)}} onLoad={h=>{invalidate();setForm({...emptyListing,city:h.city,price:h.price,netArea:h.net||"",grossArea:h.gross||"",area:h.gross||h.net,areaType:h.gross?"gross":"net",monthlyRent:h.rent||""})}}/>
   </div>
  </section>;
 }
+

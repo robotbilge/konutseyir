@@ -1,0 +1,72 @@
+/* UX v2: common hierarchy, clearer controls, content-first tools */
+:root{--paper:#F6F8F7;--ink:#101010;--ink-2:#203630;--green:#0F766E;--green-2:#0F665F;--muted:#53645E;--line:#DCE5E2}
+body{line-height:1.6}
+main h1,main h2,main h3{font-family:Manrope,Inter,Arial,sans-serif;letter-spacing:-.035em;font-weight:800;line-height:1.18}
+main h2{font-size:clamp(24px,2.6vw,32px)}
+main h3{font-size:clamp(17px,1.7vw,21px)}
+.site-header .topbar{gap:20px}
+.site-header .topbar nav{gap:14px}
+.site-header .topbar nav a{font-size:14px}
+.site-header .network-link{font-size:13px;white-space:nowrap}
+.site-header .menu-button{min-width:44px;min-height:44px}
+.site-header .header-brand-tagline{font-size:11px;line-height:1.2}
+:where(main,header,footer) :is(a,button,input,select,summary):focus-visible{outline:3px solid #0D9488;outline-offset:3px}
+.primary-link,.tcmb-submit{background:#0F766E;color:white;min-height:44px}
+.page-title{padding:24px 0 20px}
+.page-title h1,.article h1{font-size:clamp(30px,3.4vw,44px);line-height:1.16}
+.eyebrow{font-size:12px;letter-spacing:.09em}
+.home-page>.home-hero{padding:28px 32px;gap:28px}
+.home-page>.home-hero h1{font-size:clamp(34px,4vw,52px);line-height:1.12}
+.home-hero .hero-tagline{font-size:18px}
+.hero-analysis-preview{padding:22px}
+.hero-analysis-preview h2{font-size:26px}
+.hero-analysis-preview li small,.hero-analysis-note,.home-value-strip small{font-size:13px;line-height:1.5}
+.home-value-strip{margin-bottom:20px}
+.market-snapshot{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.market-snapshot>div{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;background:transparent;color:var(--ink);border:0;padding:4px 0}
+.market-snapshot>div .eyebrow{display:none}
+.market-snapshot>div h2{font-size:27px;margin:0}
+.market-snapshot>div>a{color:#0F766E;font-size:13px}
+.market-snapshot article{padding:16px;min-width:0;border-radius:16px;gap:5px}
+.market-snapshot article span{font-size:13px;min-height:0;font-weight:700;color:#33463F}
+.market-snapshot article strong{font-family:Manrope,Arial,sans-serif;font-size:clamp(24px,2.4vw,32px);font-variant-numeric:tabular-nums}
+.market-snapshot article small{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.home-user-path-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.home-user-path-grid article{min-width:0;display:flex;flex-direction:column;padding:14px}
+.home-user-path-grid article .home-path-image{height:145px;object-fit:cover}
+.home-user-path-grid article h3{font-size:20px}
+.home-user-path-grid article .home-path-primary{margin-top:auto;min-height:44px;display:flex;align-items:center}
+.home-user-path-grid article>div{line-height:1.5}
+.home-page>.home-top-content{margin-top:22px}
+.latest-articles .latest-article-copy p{font-size:14px}
+.analysis-page .page-title{padding-top:20px;padding-bottom:12px}
+.analysis-page .page-title h1{margin-bottom:7px}
+.analysis-page .tcmb-listing-analyzer{margin-top:0;padding:22px;gap:24px;grid-template-columns:minmax(220px,.68fr) minmax(0,1.32fr)}
+.analysis-page .listing-analyzer-copy h2{font-size:26px}
+.analysis-page .listing-analyzer-copy>small,.analysis-page .tcmb-tool-points{font-size:13px}
+.analysis-page .housing-analysis-steps{margin:0 0 24px}
+.tcmb-form-grid{margin:8px 0 12px}
+.tcmb-form-grid>label{font-size:14px;min-width:0}
+.tcmb-form-grid input,.tcmb-form-grid select{height:48px;font-size:16px;padding-right:40px}
+.tcmb-form-grid label>small{bottom:14px;font-size:12px}
+.ux-input-note,.ux-field-details{font-size:14px;margin:0 0 10px;color:var(--muted)}
+.ux-field-details summary{cursor:pointer;padding:6px 0;color:var(--green-2);font-weight:700}
+.ux-secondary{background:white;color:#0F766E;border:1px solid #0F766E;border-radius:10px;padding:10px 14px;font:inherit;font-weight:700;min-height:44px;cursor:pointer;margin:8px 0}
+.ux-guide-search{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:white;border:1px solid var(--line);border-radius:14px;padding:14px;margin:16px 0}
+.ux-guide-search label{font-weight:700}
+.ux-guide-search input{font:inherit;min-width:0;flex:1 1 220px;border:1px solid var(--line);border-radius:9px;padding:10px;min-height:44px}
+.ux-guide-search span{font-size:13px;color:var(--muted)}
+.ux-guide-search a{color:#0F766E;font-weight:700}
+.ux-guide-grid>a{overflow:hidden}
+.ux-guide-grid>a img{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+.ux-guide-grid>a h2{font-size:21px}
+@media(max-width:1180px){.site-header .topbar{gap:12px}.site-header .topbar nav{gap:2px}}
+@media(max-width:980px){.market-snapshot{grid-template-columns:repeat(3,minmax(0,1fr))}.home-user-path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.analysis-page .tcmb-listing-analyzer{grid-template-columns:1fr;gap:12px;padding:18px}.analysis-page .listing-analyzer-copy>small{display:block}.analysis-page .listing-analyzer-copy h2{font-size:21px}.analysis-page .listing-analyzer-copy p{margin:4px 0}.analysis-page .listing-analyzer-copy .tcmb-tool-points{margin:8px 0}}
+@media(max-width:600px){.site-header .header-brand-tagline{font-size:9px}.home-page>.home-hero{padding:24px 18px;gap:14px}.home-page>.home-hero h1{font-size:34px}.hero-analysis-preview{padding:16px}.hero-analysis-preview h2{font-size:21px}.home-value-strip small{font-size:12px}.market-snapshot{grid-template-columns:repeat(2,minmax(0,1fr));margin-inline:18px}.market-snapshot>div{display:block}.market-snapshot>div h2{font-size:23px;margin-bottom:5px}.market-snapshot article{padding:12px}.market-snapshot article:last-child{grid-column:1/-1}.market-snapshot article strong{font-size:25px}.home-user-path-grid{grid-template-columns:1fr}.home-user-path-grid article .home-path-image{height:180px}.ux-guide-search{align-items:stretch}.ux-guide-search label{width:100%}.analysis-page .page-title h1{font-size:30px}.analysis-page .tcmb-listing-analyzer{margin-inline:0}.tcmb-form-grid select{padding-right:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ux-saved-homes{padding:16px;margin-top:20px;border:1px solid var(--line);border-radius:14px;background:#F6F8F7}
+.ux-saved-homes h3{margin:0 0 6px}.ux-saved-homes p{font-size:14px;margin:6px 0}.ux-secondary:disabled{opacity:.55;cursor:not-allowed}
+.ux-table-scroll{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;background:white}
+.ux-table-scroll table{border-collapse:collapse;width:100%;font-size:13px;min-width:400px}.ux-table-scroll th,.ux-table-scroll td{padding:10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}.ux-table-scroll th{font-weight:700}.ux-table-scroll .ux-secondary{font-size:12px;margin:2px;min-height:40px;padding:6px 9px}
+@media print{.ux-saved-homes button,.ux-secondary{display:none!important}.ux-table-scroll{overflow:visible}.ux-table-scroll table{min-width:0}}
