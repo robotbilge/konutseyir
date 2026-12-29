@@ -4,7 +4,7 @@ import {guideEvidence} from '@/lib/editorial-quality';
 import {EditorialSources,EditorialByline} from '@/components/editorial-evidence';
 import{notFound}from"next/navigation";import{Header,Footer}from"@/components/site-chrome";import{guideExpansions,guides}from"@/lib/content";
 const guideVisuals:Record<string,{src:string;alt:string;caption:string}>={
- "e-ruhsat-2027-iskan-belge-kontrolu":{src:'/images/articles/home-documents.jpg',alt:'Konut belgeleri ve anahtarların bulunduğu temsili fotoğraf',caption:'Temsili fotoğraf. Başvuru kaydını, yapı ruhsatını ve kullanım belgesini ayrı kontrol edin.'},
+ "e-ruhsat-2027-iskan-belge-kontrolu":{src:'/images/articles/e-ruhsat-2027.webp',alt:'Masada dijital belge ekranı, ayrı dosyalar, konut planı ve anahtarlar',caption:'Yapay zekâ ile üretilmiş temsili görsel. Başvuru kaydını, yapı ruhsatını ve kullanım belgesini ayrı kontrol edin.'},
  "insaat-maliyet-endeksi-konut-ilan-fiyati":{src:'/images/articles/housing-market.jpg',alt:'Gün ışığında modern konutların bulunduğu sakin bir sokak',caption:'Temsili fotoğraf. İnşaat maliyetindeki değişimi, aynı dönemin ilan fiyatı ve bina özellikleriyle ayrı karşılaştırın.'},
  "ev-alimi-sonrasi-nakit-rezervi-gelir-kaybi":{src:'/images/articles/housing-budget.jpg',alt:'Konut bütçesi ve ödeme planı belgeleri',caption:'Temsili fotoğraf. Alım sonrası nakit rezervini taahhüt edilmiş giderler ve olası gelir kaybıyla birlikte planlayın.'},
  "gayrimenkul-tercihi-hazir-alici-ilan-talebi":{src:'/images/editorial/sales-radar.webp',alt:'Konut satış hareketini gösteren veri görseli',caption:'Veri görseli. Genel alıcı talebi, belirli bir ilan için yazılı teklif veya ödeme hazırlığı anlamına gelmez.'},
