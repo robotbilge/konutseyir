@@ -18,7 +18,7 @@ verify('hero sonrası üç kullanıcı avantajı görünür',home.includes('clas
 verify('son makaleler ve web push ana sayfada öne çıkar',home.includes('<LatestArticles/>')&&home.includes('<PushSignup variant="home"/>')&&home.includes('Ana ekrana nasıl eklerim?'));
 verify('ana sayfa hero bölümünde görsel arka plan var',home.includes('className="home-hero-image"')&&css.includes(".home-page>.home-hero .home-hero-image")&&home.includes('src="/images/articles/housing-market.jpg"')&&css.includes('.home-page>.home-hero::before'));
 const liveData = readFileSync('components/live-data.tsx','utf8');
-verify('üç kullanıcı yolunda konuyla ilgili görseller var',[...home.matchAll(/className="home-path-image"/g)].length===3&&css.includes('.home-path-image'));
+verify('dört kullanıcı yolunda konuyla ilgili görseller var',[...home.matchAll(/className="home-path-image"/g)].length===4&&css.includes('.home-path-image'));
 verify('Kentsel Dönüşüm alanı görsel ve vurgulu',home.includes('className="home-renewal-image"')&&css.includes('.home-renewal-image')&&css.includes('.home-renewal{border:1px solid #b5d3c2'));
 verify('Konut satış radarı görsel ve vurgulu',home.includes('TÜRKİYE KONUT SATIŞ RADARI')&&home.includes('className="home-sales-radar-image"')&&css.includes('.home-sales-radar-image')&&css.includes('.home-sales-radar.home-sales-radar-compact>div>p:not(.eyebrow)'));
 verify('son gelişmeler kartlarında tematik görseller var',liveData.includes('className="news-card-image"')&&liveData.includes('function newsImageFor')&&liveData.includes('investment-returns.webp')&&css.includes('.news-card-image'));
@@ -56,3 +56,4 @@ if (!local){
   }
 }
 assert.equal(checks.every(x=>x.ok),true,'Denetim başarısız: '+checks.filter(x=>!x.ok).map(x=>x.name).join(', '));
+

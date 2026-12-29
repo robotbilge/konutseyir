@@ -6,7 +6,7 @@ const dateFormat = new Intl.DateTimeFormat('tr-TR', {
   timeZone: 'Europe/Istanbul',
 });
 
-function articleVisual(guide: (typeof guidesByPublication)[number]) {
+export function articleVisual(guide: (typeof guidesByPublication)[number]) {
   if (guide.slug === 'arsa-imar-durumu-nasil-okunur') {
     return {src:'/images/editorial/land-zoning.webp',alt:'Ölçüm kazıkları bulunan arsayı gösteren temsili fotoğraf'};
   }
@@ -48,7 +48,7 @@ export function LatestArticles() {
         <a href="/rehber/">Tüm makaleler <ArrowUpRight aria-hidden="true"/></a>
       </header>
       <div className="latest-article-grid">
-        {latestArticles.map(({guide, date}, index) => {
+        {latestArticles.map(({guide, date}) => {
           const visual = articleVisual(guide);
           return (
             <article key={guide.slug}>
@@ -58,8 +58,8 @@ export function LatestArticles() {
                   alt={visual.alt}
                   width="1200"
                   height="720"
-                  loading={index === 0 ? 'eager' : 'lazy'}
-                  fetchPriority={index === 0 ? 'high' : 'auto'}
+                  loading="lazy"
+                  fetchPriority="auto"
                   decoding="async"
                 />
               </div>
@@ -76,3 +76,4 @@ export function LatestArticles() {
     </section>
   );
 }
+

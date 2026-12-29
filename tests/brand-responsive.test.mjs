@@ -51,8 +51,19 @@ test('actual rendered brand and menu fit mobile, tablet and desktop widths', {ti
      await run('document.querySelector(".menu-button").click()');
      await until(()=>run('document.querySelector(".menu-button").getAttribute("aria-expanded")==="false"'));
     }else{assert.equal(result.nav,true,label);assert.equal(result.menu,false,label);assert.ok(result.items.every(i=>i.left>=result.brand.right&&i.right<=width),label+' navigation fits')}
+    if(path==='/ev-analizi/'){
+ const layout=await run(`(()=>{const p=document.querySelector('#analysis-price'),b=document.querySelector('.tcmb-submit'),r=p.getBoundingClientRect(),s=b.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,buttonLeft:s.left,buttonRight:s.right,buttonTop:s.top}})()`);
+ assert.ok(layout.left>=0&&layout.right<=width&&layout.buttonLeft>=0&&layout.buttonRight<=width,label+' form fits');
+ if(width===1440){assert.ok(layout.top<500&&layout.buttonTop<900,label+' form opens above the fold');
+ await until(async()=>{await run('document.querySelector("button.ux-secondary").click()');return await run('document.querySelector("#analysis-price").value==="5000000"')});
+ await until(async()=>{await run('document.querySelector(".ux-saved-homes button").click()');return await run('document.querySelector(".ux-saved-homes table")!==null')});
+ assert.ok(await run('document.querySelector(".ux-saved-homes table").innerText.includes("40.000")'),label+' saved comparison mathematically correct');
+ await run('localStorage.removeItem("konutseyir:decision-homes:v2")');
+ }
+}
     console.log('Brand responsive:',label,'OK');
    }
   }
  }finally{ws?.close();proc.kill();server.closeAllConnections();await new Promise(r=>server.close(r));await delay(200);rmSync(profile,{recursive:true,force:true})}
 });
+

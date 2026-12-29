@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
 
-test('homepage surfaces photographic articles before user pathways and offers an explicit push opt-in',()=>{
+test('homepage surfaces user pathways and market data before photographic articles and offers an explicit push opt-in',()=>{
   const html=readFileSync('dist/index.html','utf8');
   const pushComponent=readFileSync('components/push-signup.tsx','utf8');
   const home=readFileSync('app/page.tsx','utf8');
@@ -10,9 +10,10 @@ test('homepage surfaces photographic articles before user pathways and offers an
   const articles=html.indexOf('id="latest-articles-title"');
   const notifications=html.indexOf('id="home-push-title"');
   const pathways=html.indexOf('id="home-user-paths-title"');
-  assert.ok(articles>=0&&articles<notifications&&notifications<pathways,'homepage content order');
+  const market=html.indexOf('aria-label="Güncel piyasa göstergeleri"');
+  assert.ok(market>=0&&market<pathways&&pathways<articles&&articles<notifications,'homepage content order');
   assert.match(html,/class="home-hero-image"[^>]*src="\/images\/articles\/housing-market\.jpg"/);
-  assert.equal([...home.matchAll(/className="home-path-image"/g)].length,3,'three user decision cards have imagery');
+  assert.equal([...home.matchAll(/className="home-path-image"/g)].length,4,'four user decision cards have imagery');
   assert.match(home,/className="home-renewal-image"[^>]*src="\/images\/editorial\/urban-renewal\.webp"/);
   assert.match(home,/className="home-sales-radar-image"[^>]*src="\/images\/editorial\/sales-radar\.webp"/);
   assert.match(home,/TÜRKİYE KONUT SATIŞ RADARI/);
@@ -52,3 +53,4 @@ test('homepage surfaces photographic articles before user pathways and offers an
     assert.ok(alt&&alt[1].trim().length>=15,'each article image has descriptive alternative text');
   }
 });
+

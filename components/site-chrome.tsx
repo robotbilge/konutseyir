@@ -5,11 +5,10 @@ import {AnalyticsConsent} from './analytics-consent';
 const navItems=[
  ["Konut Analizi","/ev-analizi/"],
  ["Arsa Analizi","/arsa-analizi/"],
- ["Hesap Araçları","/hesaplama/"],
+ ["Hesaplamalar","/hesaplama/"],
  ["Karşılaştır","/karsilastir/"],
- ["Şehirler","/sehirler/"],
- ["Makaleler","/rehber/"],
- ["Haberler","/haberler"]
+ ["Piyasa Verileri","/sehirler/"],
+ ["Makaleler","/rehber/"]
 ];
 
 function Brand({footer=false}:{footer?:boolean}){
@@ -61,4 +60,5 @@ export function Footer(){return <footer className="site-footer">
  <div className="footer-bottom"><small>© 2026 KonutSeyir</small><nav aria-label="Alt bağlantılar"><a href="/yayin-ilkeleri/">Hesaplama yöntemi</a><a href="/veri/">Veri kaynakları</a><a href="/gizlilik/">Gizlilik</a><a href="/cerez-politikasi/">Çerezler</a><a href="/cerez-politikasi/" data-seyir-preferences>Çerez tercihleri</a><a href="/kullanim-kosullari/">Kullanım koşulları</a><a href="/yatirim-tavsiyesi-degildir/">Yatırım tavsiyesi değildir</a></nav></div>
  <AnalyticsConsent/>
  </footer>}
+
 
