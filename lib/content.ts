@@ -1,3 +1,4 @@
+import {publicHousingRentGuide,publicHousingRentSections} from './public-housing-rent-2027';
 import {ePermitGuide,ePermitSections} from './e-permit-december-2026';
 import {regionalBudgetGuide,regionalBudgetSections} from './regional-budget-december-2026';
 import {projectProgressGuide,projectProgressSections} from './project-progress-december-2026';
@@ -185,6 +186,7 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
+ publicHousingRentGuide,
  ePermitGuide,
  regionalBudgetGuide,
  projectProgressGuide,
@@ -196,6 +198,7 @@ export const guides=[
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [publicHousingRentGuide.slug]:publicHousingRentSections,
  [ePermitGuide.slug]:ePermitSections,
  [regionalBudgetGuide.slug]:regionalBudgetSections,
  [projectProgressGuide.slug]:projectProgressSections,
