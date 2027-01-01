@@ -1,3 +1,4 @@
+import {rentExemptionGuide,rentExemptionSections} from './rent-exemption-january-2027';
 import {valueDataGuide,valueDataSections} from './value-data-december-2026';
 import {publicHousingRentGuide,publicHousingRentSections} from './public-housing-rent-2027';
 import {ePermitGuide,ePermitSections} from './e-permit-december-2026';
@@ -187,6 +188,7 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
+ rentExemptionGuide,
  valueDataGuide,
  publicHousingRentGuide,
  ePermitGuide,
@@ -200,6 +202,7 @@ export const guides=[
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [rentExemptionGuide.slug]:rentExemptionSections,
  [valueDataGuide.slug]:valueDataSections,
  [publicHousingRentGuide.slug]:publicHousingRentSections,
  [ePermitGuide.slug]:ePermitSections,

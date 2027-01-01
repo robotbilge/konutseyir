@@ -1,3 +1,4 @@
+import {rentExemptionGuide,rentExemptionEvidence} from './rent-exemption-january-2027';
 import {valueDataGuide,valueDataEvidence} from './value-data-december-2026';
 import {publicHousingRentGuide,publicHousingRentEvidence} from './public-housing-rent-2027';
 import {ePermitGuide,ePermitEvidence} from './e-permit-december-2026';
@@ -52,6 +53,7 @@ export type EditorialSource={label:string;url:string;scope:string};
 export const editorialUpdatedAt='2026-10-16';
 
 export const guideEvidence:Record<string,{takeaways:readonly string[];sources:readonly EditorialSource[]}>= {
+ [rentExemptionGuide.slug]:rentExemptionEvidence,
  [valueDataGuide.slug]:valueDataEvidence,
  [publicHousingRentGuide.slug]:publicHousingRentEvidence,
  [ePermitGuide.slug]:ePermitEvidence,
