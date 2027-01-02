@@ -1,3 +1,4 @@
+import {valuableHomeGuide,valuableHomeWorkbook} from './valuable-home-tax-2027';
 import {rentExemptionGuide,rentExemptionWorkbook} from './rent-exemption-january-2027';
 import {valueDataGuide,valueDataWorkbook} from './value-data-december-2026';
 import {publicHousingRentGuide,publicHousingRentWorkbook} from './public-housing-rent-2027';
@@ -51,6 +52,7 @@ import {landZoningGuide,landZoningWorkbook} from './land-zoning-guide';
 import {managementPlanGuide,managementPlanWorkbook} from './management-plan-guide';
 export type GuideWorkbook={question:string;deliverable:string;rows:readonly {finding:string;evidence:string;action:string}[]};
 export const guideWorkbooks:Record<string,GuideWorkbook>={
+ [valuableHomeGuide.slug]:valuableHomeWorkbook,
  [rentExemptionGuide.slug]:rentExemptionWorkbook,
  [valueDataGuide.slug]:valueDataWorkbook,
  [publicHousingRentGuide.slug]:publicHousingRentWorkbook,

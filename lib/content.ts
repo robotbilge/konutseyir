@@ -1,3 +1,4 @@
+import {valuableHomeGuide,valuableHomeSections} from './valuable-home-tax-2027';
 import {rentExemptionGuide,rentExemptionSections} from './rent-exemption-january-2027';
 import {valueDataGuide,valueDataSections} from './value-data-december-2026';
 import {publicHousingRentGuide,publicHousingRentSections} from './public-housing-rent-2027';
@@ -188,6 +189,7 @@ export const guides=[
       "KFE fiyat hareketini izler; ilan için otomatik ekspertiz üretmez. Sonuç okumaya başlamadan serinin adını, kapsamını, birimini ve dönemini kontrol edin."
     ]
   },
+ valuableHomeGuide,
  rentExemptionGuide,
  valueDataGuide,
  publicHousingRentGuide,
@@ -202,6 +204,7 @@ export const guides=[
 export type GuideSection={heading:string;paragraphs:readonly string[];bullets?:readonly string[]};
 
 export const guideExpansions:Record<string,readonly GuideSection[]>={
+ [valuableHomeGuide.slug]:valuableHomeSections,
  [rentExemptionGuide.slug]:rentExemptionSections,
  [valueDataGuide.slug]:valueDataSections,
  [publicHousingRentGuide.slug]:publicHousingRentSections,
